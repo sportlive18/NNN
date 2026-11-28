@@ -1,7 +1,7 @@
 {
-  "last_updated": "28/11/2026, 07:56:32 PM",
+  "last_updated": "28/11/2026, 08:01:46 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 68,
+  "total": 69,
   "matches": [
     {
       "category": "Snooker",
@@ -349,11 +349,32 @@
           "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4"
         },
         {
+          "name": "FANCODE HD",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/iwpchve3wl/out/v1/946019f85dc64ae99ff9ce64a9727a62/cenc-sd.mpd",
+          "type": "MPD",
+          "key": "286eb7dc538143790fa9913639531920:e3f5cb08d14d9e9c08438c673819540f",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/iwpchve3wl/out/v1/946019f85dc64ae99ff9ce64a9727a62/cenc-sd.mpd?|drmScheme=clearkey&drmLicense=286eb7dc538143790fa9913639531920:e3f5cb08d14d9e9c08438c673819540f"
+        },
+        {
           "name": "ESPN DEPORTES HD",
           "url": "https://chatgpt.hereisman.net/playlist/61298/load-playlist-multi?|Referer=https://gooz.aapmains.net",
           "type": "DIRECT",
           "key": null,
           "formatted_url": "https://chatgpt.hereisman.net/playlist/61298/load-playlist-multi?|Referer=https://gooz.aapmains.net"
+        },
+        {
+          "name": "BeIN Arabic HD",
+          "url": "https://ylp.akhbarnewscdn.store/cdn/live2/master.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://ylp.akhbarnewscdn.store/cdn/live2/master.m3u8"
+        },
+        {
+          "name": "PlayZ TV HD",
+          "url": "https://www.rtmpcdn.com/live/migu5.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://www.rtmpcdn.com/live/migu5.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
         },
         {
           "name": "LOW SERVER",
@@ -376,6 +397,21 @@
           "type": "MPD",
           "key": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281",
           "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd?|drmScheme=clearkey&drmLicense=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281"
+        }
+      ]
+    },
+    {
+      "category": "Football",
+      "title": "Real Valladolid vs Real Sociedad B",
+      "time": "🔴 TODAY · 01:30 AM",
+      "is_today": true,
+      "streams": [
+        {
+          "name": "LaLiga Hypermotion",
+          "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "type": "MPD",
+          "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
+          "formatted_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd?|drmScheme=clearkey&drmLicense=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
         }
       ]
     },
