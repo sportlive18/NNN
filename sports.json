@@ -1,5 +1,5 @@
 {
-  "last_updated": "28/11/2026, 08:12:04 PM",
+  "last_updated": "28/11/2026, 08:16:53 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 69,
   "matches": [
@@ -354,6 +354,13 @@
           "type": "MPD",
           "key": "286eb7dc538143790fa9913639531920:e3f5cb08d14d9e9c08438c673819540f",
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/iwpchve3wl/out/v1/946019f85dc64ae99ff9ce64a9727a62/cenc-sd.mpd?|drmScheme=clearkey&drmLicense=286eb7dc538143790fa9913639531920:e3f5cb08d14d9e9c08438c673819540f"
+        },
+        {
+          "name": "TAPMAD - AQ",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8"
         },
         {
           "name": "ESPN DEPORTES HD",
