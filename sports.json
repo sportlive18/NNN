@@ -1,7 +1,7 @@
 {
-  "last_updated": "29/11/2026, 03:42:03 PM",
+  "last_updated": "29/11/2026, 03:47:39 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 107,
+  "total": 105,
   "matches": [
     {
       "category": "Boxing",
@@ -915,64 +915,6 @@
       ]
     },
     {
-      "category": "Rugby",
-      "title": "Scotland vs Argentina",
-      "time": "🔴 TODAY · 06:40 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "RUGBYPASS TV AQ ",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/z1mmauev4g/out/v1/40b826b7f7d449559a5e4e3c2ac3fca2/cenc.mpd",
-          "type": "MPD",
-          "key": "63a084a354d126bcd099c9eabf0cbb93:bd2b00bce574c33af46d0538937b3ac3",
-          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/z1mmauev4g/out/v1/40b826b7f7d449559a5e4e3c2ac3fca2/cenc.mpd?|drmScheme=clearkey&drmLicense=63a084a354d126bcd099c9eabf0cbb93:bd2b00bce574c33af46d0538937b3ac3"
-        },
-        {
-          "name": "STARZPLAY RUGBY AQ ",
-          "url": "https://hoast-plm.shop/playztv/links.php?id=starzrugby.mpd",
-          "type": "MPD",
-          "key": "8828eee88101104595dfcfc9a7962afc:446853911ec94183d3a4a673192afd21",
-          "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=starzrugby.mpd?|drmScheme=clearkey&drmLicense=8828eee88101104595dfcfc9a7962afc:446853911ec94183d3a4a673192afd21"
-        },
-        {
-          "name": "SD STREAM",
-          "url": "http://193.47.62.41/hls/D555AAAQQQQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.41/hls/D555AAAQQQQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "Feyenoord vs AFC Ajax",
-      "time": "🔴 TODAY · 07:00 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "SPORTDIGITAL FUSSBALL AQ ",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "type": "MPD",
-          "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
-          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        },
-        {
-          "name": "SD STREAM",
-          "url": "http://193.47.62.41/hls/D555AAAQQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.41/hls/D555AAAQQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "SD STREAM",
-          "url": "https://www.rtmpcdn.com/live/1563f4f7-e59f-481c-b3ef-a3bc97a4678b.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://www.rtmpcdn.com/live/1563f4f7-e59f-481c-b3ef-a3bc97a4678b.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        }
-      ]
-    },
-    {
       "category": "Tennis",
       "title": "Italy vs Spain",
       "time": "🔴 TODAY · 07:30 PM",
@@ -1522,7 +1464,15 @@
       "title": "PEC Zwolle vs AZ Alkmaar",
       "time": "🔴 TODAY · 09:15 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PlayZ TV LIVE",
+          "url": "http://193.47.62.41/hls/H3333A.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.41/hls/H3333A.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
+        }
+      ]
     },
     {
       "category": "Motorsport",
@@ -1567,10 +1517,10 @@
         },
         {
           "name": "AUVIO SPORTS - AQ ",
-          "url": "https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L5/cd1fd9ab/5b82531f.isml/.mpd?t=2026-11-28T17:48:00.000",
+          "url": "https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L5/cd1fd9ab/92ad5cd9.isml/.mpd?t=2026-11-29T15:20:00.000",
           "type": "MPD",
-          "key": "0d5077c4da0c4a0489264261ddf4c16a:6bcf2f3f8db620d8b26e8283f8a70e18",
-          "formatted_url": "https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L5/cd1fd9ab/5b82531f.isml/.mpd?t=2026-11-28T17:48:00.000?|drmScheme=clearkey&drmLicense=0d5077c4da0c4a0489264261ddf4c16a:6bcf2f3f8db620d8b26e8283f8a70e18"
+          "key": "46449038127448aca19613acc83cf1c4:08e79cf886caa0d1015b33f33b43976f",
+          "formatted_url": "https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L5/cd1fd9ab/92ad5cd9.isml/.mpd?t=2026-11-29T15:20:00.000?|drmScheme=clearkey&drmLicense=46449038127448aca19613acc83cf1c4:08e79cf886caa0d1015b33f33b43976f"
         },
         {
           "name": "SETANTA SPORTS AQ ",
@@ -1686,6 +1636,20 @@
           "type": "MPD",
           "key": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
+        },
+        {
+          "name": "SKY SPORTS UK PL AQ ",
+          "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https"
+        },
+        {
+          "name": "SETANTA SPORTS RU AQ ",
+          "url": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8"
         }
       ]
     },
