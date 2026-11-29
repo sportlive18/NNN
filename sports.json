@@ -1,7 +1,7 @@
 {
-  "last_updated": "29/11/2026, 11:37:07 AM",
+  "last_updated": "29/11/2026, 11:42:33 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 86,
+  "total": 108,
   "matches": [
     {
       "category": "Boxing",
@@ -1247,6 +1247,48 @@
       "streams": []
     },
     {
+      "category": "American Football",
+      "title": "Minnesota Vikings vs Atlanta Falcons",
+      "time": "🔴 TODAY · 11:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "American Football",
+      "title": "Jacksonville Jaguars vs Tennessee Titans",
+      "time": "🔴 TODAY · 11:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "American Football",
+      "title": "Cincinnati Bengals vs New Orleans Saints",
+      "time": "🔴 TODAY · 11:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "American Football",
+      "title": "Indianapolis Colts vs New York Giants",
+      "time": "🔴 TODAY · 11:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "American Football",
+      "title": "Houston Texans vs Baltimore Ravens",
+      "time": "🔴 TODAY · 11:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "American Football",
+      "title": "Miami Dolphins vs New York Jets",
+      "time": "🔴 TODAY · 11:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
       "category": "Football",
       "title": "Viking FK vs Vålerenga IF",
       "time": "🔴 TODAY · 11:45 PM",
@@ -1277,6 +1319,13 @@
     {
       "category": "Football",
       "title": "Vitória vs Santos",
+      "time": "30/11/2026 · 12:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Chicago Blackhawks vs Minnesota Wild",
       "time": "30/11/2026 · 12:30 AM",
       "is_today": false,
       "streams": []
@@ -1313,6 +1362,48 @@
       "category": "Football",
       "title": "FC Porto vs Sporting CP",
       "time": "30/11/2026 · 02:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Cleveland Cavaliers vs Miami Heat",
+      "time": "30/11/2026 · 02:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Memphis Grizzlies vs Los Angeles Lakers",
+      "time": "30/11/2026 · 02:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "San Antonio Spurs vs Boston Celtics",
+      "time": "30/11/2026 · 02:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "American Football",
+      "title": "Los Angeles Chargers vs New England Patriots",
+      "time": "30/11/2026 · 02:35 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "American Football",
+      "title": "Arizona Cardinals vs Washington Commanders",
+      "time": "30/11/2026 · 02:55 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "American Football",
+      "title": "San Francisco 49ers vs Seattle Seahawks",
+      "time": "30/11/2026 · 02:55 AM",
       "is_today": false,
       "streams": []
     },
@@ -1416,9 +1507,72 @@
       ]
     },
     {
+      "category": "Basketball",
+      "title": "Utah Jazz vs Phoenix Suns",
+      "time": "30/11/2026 · 03:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Boston Bruins vs Vancouver Canucks",
+      "time": "30/11/2026 · 03:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
       "category": "Football",
       "title": "Atlético Mineiro vs Vasco da Gama",
       "time": "30/11/2026 · 04:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Portland Trail Blazers vs New Orleans Pelicans",
+      "time": "30/11/2026 · 04:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Toronto Raptors vs Denver Nuggets",
+      "time": "30/11/2026 · 04:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Detroit Pistons vs Orlando Magic",
+      "time": "30/11/2026 · 04:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "New York Knicks vs Atlanta Hawks",
+      "time": "30/11/2026 · 04:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "American Football",
+      "title": "Cleveland Browns vs Las Vegas Raiders",
+      "time": "30/11/2026 · 06:50 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Golden State Warriors vs Los Angeles Clippers",
+      "time": "30/11/2026 · 07:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Sacramento Kings vs Minnesota Timberwolves",
+      "time": "30/11/2026 · 07:30 AM",
       "is_today": false,
       "streams": []
     },
