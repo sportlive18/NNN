@@ -1,5 +1,5 @@
 {
-  "last_updated": "29/11/2026, 07:11:48 PM",
+  "last_updated": "29/11/2026, 07:16:24 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 55,
   "matches": [
@@ -130,13 +130,6 @@
           "type": "MPD",
           "key": "56b79c1782b30e6b6fc973b0e8fd4104:fa38aaa865a57eda7c77444697ba8ed3",
           "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc.mpd?|drmScheme=clearkey&drmLicense=56b79c1782b30e6b6fc973b0e8fd4104:fa38aaa865a57eda7c77444697ba8ed3"
-        },
-        {
-          "name": "SPORTDIGITAL FUSSBALL AQ ",
-          "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8"
         },
         {
           "name": "HD SERVER",
