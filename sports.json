@@ -1,5 +1,5 @@
 {
-  "last_updated": "29/11/2026, 03:47:39 PM",
+  "last_updated": "29/11/2026, 03:52:15 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 105,
   "matches": [
@@ -1415,6 +1415,13 @@
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
         },
         {
+          "name": "TAPMAD - AQ",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+        },
+        {
           "name": "ESPN DEPORTES HD",
           "url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61395\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
           "type": "DIRECT",
@@ -1427,6 +1434,13 @@
           "type": "M3U8",
           "key": null,
           "formatted_url": "https://ylp.akhbarnewscdn.store/cdn/master.m3u8"
+        },
+        {
+          "name": "HD SERVER",
+          "url": "https://play.aarray.cn/rrty/hd-zh-1-4565629_gqzm.m3u8?auth_key=1795968090-0-0-feb0f8054504ae4b7bd936008c4e2510&token=068888d528c6fc61&device=4&platform=rrty|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://play.aarray.cn/rrty/hd-zh-1-4565629_gqzm.m3u8?auth_key=1795968090-0-0-feb0f8054504ae4b7bd936008c4e2510&token=068888d528c6fc61&device=4&platform=rrty|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
         },
         {
           "name": "LOW SERVER",
