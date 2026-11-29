@@ -1,5 +1,5 @@
 {
-  "last_updated": "29/11/2026, 02:27:06 PM",
+  "last_updated": "29/11/2026, 02:32:45 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 107,
   "matches": [
@@ -1338,10 +1338,10 @@
       "streams": [
         {
           "name": "WILLOW - AQ",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xglb5v11g7/out/v1/4cb44758b0d9416687220af679b0f6b8/cenc.mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xnbxqhbwxy/out/v1/645c17084c7641e5be28111ba80d63c3/cenc.mpd",
           "type": "MPD",
-          "key": "28e9ba662d3bd7186890bd87e9645d6c:d578f8b8b305687ec77544a7a7081df5",
-          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xglb5v11g7/out/v1/4cb44758b0d9416687220af679b0f6b8/cenc.mpd?|drmScheme=clearkey&drmLicense=28e9ba662d3bd7186890bd87e9645d6c:d578f8b8b305687ec77544a7a7081df5"
+          "key": "8a3760700764c7ec2b666fe60d9e1afa:4a8304da04c679d8e7ce96d85c92fa8f",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xnbxqhbwxy/out/v1/645c17084c7641e5be28111ba80d63c3/cenc.mpd?|drmScheme=clearkey&drmLicense=8a3760700764c7ec2b666fe60d9e1afa:4a8304da04c679d8e7ce96d85c92fa8f"
         },
         {
           "name": "TNT SPORTS - AQ",
@@ -1380,10 +1380,10 @@
         },
         {
           "name": "FANCODE [IND]",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4251060_english_hls_019900125550056_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251059_english_hls_a22f13544c18835_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
           "type": "M3U8",
           "key": null,
-          "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251060_english_hls_019900125550056_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
+          "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251059_english_hls_a22f13544c18835_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
         }
       ]
     },
