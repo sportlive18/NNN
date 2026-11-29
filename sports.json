@@ -1,5 +1,5 @@
 {
-  "last_updated": "29/11/2026, 04:47:09 PM",
+  "last_updated": "29/11/2026, 04:52:23 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 107,
   "matches": [
@@ -470,10 +470,10 @@
       "streams": [
         {
           "name": "WILLOW - AQ",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/djwe6cwk1a/out/v1/b0b35ef9835b4a27a6139d9ff1e767ab/cenc.mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3uxhuzodcn/out/v1/8f53b7480cd745f7ac57af55fe7d9e3a/cenc.mpd",
           "type": "MPD",
           "key": "cbcc2465ade5919a6cbefaf47da4007f:1ca03cfc98b6f57369be83fa93a47906",
-          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/djwe6cwk1a/out/v1/b0b35ef9835b4a27a6139d9ff1e767ab/cenc.mpd?|drmScheme=clearkey&drmLicense=cbcc2465ade5919a6cbefaf47da4007f:1ca03cfc98b6f57369be83fa93a47906"
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3uxhuzodcn/out/v1/8f53b7480cd745f7ac57af55fe7d9e3a/cenc.mpd?|drmScheme=clearkey&drmLicense=cbcc2465ade5919a6cbefaf47da4007f:1ca03cfc98b6f57369be83fa93a47906"
         },
         {
           "name": "SONYLIV PPV AQ [Multi Audio] ",
@@ -1727,13 +1727,6 @@
           "type": "DIRECT",
           "key": null,
           "formatted_url": "https://chatgpt.hereisman.net/playlist/61415/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "HD SERVER",
-          "url": "https://pl.playlist6.space/playlist/61415/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": "https://pl.playlist6.space/playlist/61415/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
         },
         {
           "name": "PlayZ TV HD",
