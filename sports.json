@@ -1,7 +1,7 @@
 {
-  "last_updated": "30/11/2026, 07:28:02 AM",
+  "last_updated": "30/11/2026, 07:32:48 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 129,
+  "total": 128,
   "matches": [
     {
       "category": "Darts",
@@ -91,14 +91,14 @@
     },
     {
       "category": "Football",
-      "title": "Al Orobah vs Al-Okhdood",
+      "title": "Al Jabalin vs Al-Ittihad",
       "time": "🔴 TODAY · 06:55 PM",
       "is_today": true,
       "streams": []
     },
     {
       "category": "Football",
-      "title": "Al Jabalin vs Al-Ittihad",
+      "title": "Al Orobah vs Al-Okhdood",
       "time": "🔴 TODAY · 06:55 PM",
       "is_today": true,
       "streams": []
@@ -211,14 +211,14 @@
     },
     {
       "category": "Football",
-      "title": "Al-Riyadh vs Al-Fayha",
+      "title": "Al-Hilal vs Al-Hazem",
       "time": "🔴 TODAY · 10:30 PM",
       "is_today": true,
       "streams": []
     },
     {
       "category": "Football",
-      "title": "Al-Hilal vs Al-Hazem",
+      "title": "Al-Riyadh vs Al-Fayha",
       "time": "🔴 TODAY · 10:30 PM",
       "is_today": true,
       "streams": []
@@ -749,13 +749,6 @@
       "category": "Football",
       "title": "Serbia U17 vs China U17",
       "time": "01/12/2026 · 07:00 PM",
-      "is_today": false,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Al Ula vs Al-Ahli",
-      "time": "01/12/2026 · 07:10 PM",
       "is_today": false,
       "streams": []
     },
