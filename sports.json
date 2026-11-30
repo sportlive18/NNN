@@ -1,466 +1,13 @@
 {
-  "last_updated": "30/11/2026, 06:27:58 PM",
+  "last_updated": "30/11/2026, 06:32:50 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 112,
+  "total": 100,
   "matches": [
-    {
-      "category": "Darts",
-      "title": "Darts vs Darts",
-      "time": "🔴 TODAY · 12:30 AM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "SD STREAM",
-          "url": "http://193.47.62.55/hls/TFFF.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.55/hls/TFFF.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "Italy U17 vs Tajikistan U17",
-      "time": "🔴 TODAY · 06:00 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "HD STREAM ",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8"
-        },
-        {
-          "name": "SD STREAM",
-          "url": "http://193.47.62.41/hls/ZJJJJAAAQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.41/hls/ZJJJJAAAQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        }
-      ]
-    },
-    {
-      "category": "Snooker",
-      "title": "SNOOKER  vs SNOOKER",
-      "time": "🔴 TODAY · 06:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "TNT SPORTS - AQ ",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "type": "MPD",
-          "key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd?|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
-        },
-        {
-          "name": "EUROSPORT EN - AQ ",
-          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/kbjpsludyv/out/v1/a2cf27ad758a47449c083e3166f1c3a5/cenc.mpd",
-          "type": "MPD",
-          "key": "9ada9d51e521ee51230960ef875b6f42:a8d895925ccabb044a2c9fa636a764f3",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/kbjpsludyv/out/v1/a2cf27ad758a47449c083e3166f1c3a5/cenc.mpd?|drmScheme=clearkey&drmLicense=9ada9d51e521ee51230960ef875b6f42:a8d895925ccabb044a2c9fa636a764f3"
-        },
-        {
-          "name": "EUROSPORT CZ - AQ ",
-          "url": "https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd|user-agent=Mozilla/5.0",
-          "type": "MPD",
-          "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-          "formatted_url": "https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd|user-agent=Mozilla/5.0?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "name": "EUROSPORT RU - AQ ",
-          "url": "https://spovt.ru/bpk-tv/000002478/tve/index.m3u8|referer=https://spovt.ru",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://spovt.ru/bpk-tv/000002478/tve/index.m3u8|referer=https://spovt.ru"
-        },
-        {
-          "name": "SD STREAM",
-          "url": "http://193.47.62.41/hls/SASASAAQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.41/hls/SASASAAQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "SD STREAM",
-          "url": "http://193.47.62.41/hls/SASASAAQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.41/hls/SASASAAQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "Brazil U17 vs Mozambique U17",
-      "time": "🔴 TODAY · 06:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "FOX SPORTS - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-          "type": "MPD",
-          "key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd?|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
-        },
-        {
-          "name": "SPORTV BR - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd",
-          "type": "MPD",
-          "key": "9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd?|drmScheme=clearkey&drmLicense=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3"
-        },
-        {
-          "name": "HD STREAM ",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8"
-        },
-        {
-          "name": "SD STREAM",
-          "url": "http://193.47.62.41/hls/ZJJJJAAAQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.41/hls/ZJJJJAAAQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "Belgium U17 vs Saudi Arabia U17",
-      "time": "🔴 TODAY · 07:00 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "AUVIO SPORTS AQ ",
-          "url": "https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L3/fc35c395/ffa29180.isml/.mpd?t=2026-11-30T13:15:00.000",
-          "type": "MPD",
-          "key": "50e1c4ff028e4064b9d8ee54a6b275e5:127e456c4fe93279b3e071ea12442613",
-          "formatted_url": "https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L3/fc35c395/ffa29180.isml/.mpd?t=2026-11-30T13:15:00.000?|drmScheme=clearkey&drmLicense=50e1c4ff028e4064b9d8ee54a6b275e5:127e456c4fe93279b3e071ea12442613"
-        },
-        {
-          "name": "HD SERVER",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8?|Referer=https://xlz.domainkqt.cc/",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8?|Referer=https://xlz.domainkqt.cc/"
-        },
-        {
-          "name": "SD STREAM",
-          "url": "http://193.47.62.41/hls/ZJJJJAAAQQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.41/hls/ZJJJJAAAQQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "NorthEast United FC vs Punjab FC",
-      "time": "🔴 TODAY · 07:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "SONYLIV PPV - AQ",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/alaxtguvaq/out/v1/ef3b0edd6a594ed8b5d48a84adedf21e/cenc.mpd",
-          "type": "MPD",
-          "key": "9f40d7ddc80108f6ff24ff364250e833:a4092d0abde84345a91b1ec7bfbeac2a",
-          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/alaxtguvaq/out/v1/ef3b0edd6a594ed8b5d48a84adedf21e/cenc.mpd?|drmScheme=clearkey&drmLicense=9f40d7ddc80108f6ff24ff364250e833:a4092d0abde84345a91b1ec7bfbeac2a"
-        },
-        {
-          "name": "SONYLIV ENG - AQ",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive3011/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796090488~acl=/*~id=79526423666161602751934531362309~hmac=a8707faef054109120c52568dfe6f2cccf613b0178cb65626ad4a1a355e042e5",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive3011/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796090488~acl=/*~id=79526423666161602751934531362309~hmac=a8707faef054109120c52568dfe6f2cccf613b0178cb65626ad4a1a355e042e5"
-        },
-        {
-          "name": "SONYLIV HIN - AQ",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive3011/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796090488~acl=/*~id=79526423666161602751934531362309~hmac=a8707faef054109120c52568dfe6f2cccf613b0178cb65626ad4a1a355e042e5",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive3011/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796090488~acl=/*~id=79526423666161602751934531362309~hmac=a8707faef054109120c52568dfe6f2cccf613b0178cb65626ad4a1a355e042e5"
-        },
-        {
-          "name": "SD STREAM",
-          "url": "http://193.47.62.41/hls/GTTTT.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.41/hls/GTTTT.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        }
-      ]
-    },
-    {
-      "category": "Cricket",
-      "title": "ILT T20 vs ILT T20",
-      "time": "🔴 TODAY · 08:00 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "WILLOW - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pmsdyytxdo/out/v1/75de9f2b0eca4126841e37a79de349d9/cenc.mpd",
-          "type": "MPD",
-          "key": "7b77922064cbf2fd7bfd04485096a79b:6fbe6b06db70ac74342d78fa231ce9d5",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pmsdyytxdo/out/v1/75de9f2b0eca4126841e37a79de349d9/cenc.mpd?|drmScheme=clearkey&drmLicense=7b77922064cbf2fd7bfd04485096a79b:6fbe6b06db70ac74342d78fa231ce9d5"
-        },
-        {
-          "name": "TNT SPORTS - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "type": "MPD",
-          "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd?|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
-        },
-        {
-          "name": "TAMASHA PRO AQ ",
-          "url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8"
-        },
-        {
-          "name": "UNITE8 HIN HD",
-          "url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8"
-        },
-        {
-          "name": "ZEE ZEST IN",
-          "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
-          "type": "MPD",
-          "key": "ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735",
-          "formatted_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd?|drmScheme=clearkey&drmLicense=ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735"
-        },
-        {
-          "name": "UNITE8 SPORTS IN",
-          "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
-          "type": "MPD",
-          "key": "d5859726f4804398b37aa6eb9d571a4f:11c43967054ad1765d919f854889912f",
-          "formatted_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd?|drmScheme=clearkey&drmLicense=d5859726f4804398b37aa6eb9d571a4f:11c43967054ad1765d919f854889912f"
-        },
-        {
-          "name": "FANCODE [IND]",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4251061_english_hls_432a3a1af868705_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251061_english_hls_432a3a1af868705_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "Ireland U17 vs Côte d'Ivoire U17",
-      "time": "🔴 TODAY · 08:00 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "HD STREAM ",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel13.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel13.m3u8"
-        },
-        {
-          "name": "SD STREAM",
-          "url": "http://193.47.62.41/hls/GTTTTQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.41/hls/GTTTTQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "Lecce vs Atalanta",
-      "time": "🔴 TODAY · 11:00 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "DAZN SPORTS - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r1sx9ernbc/out/v1/2953869322f4430e8d75d128c2b1e5cc/cenc.mpd",
-          "type": "MPD",
-          "key": "005745feb151803e3f373622d2c38095:2356f7cf4bf9f9fb6f626cbc9a7f4f64",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r1sx9ernbc/out/v1/2953869322f4430e8d75d128c2b1e5cc/cenc.mpd?|drmScheme=clearkey&drmLicense=005745feb151803e3f373622d2c38095:2356f7cf4bf9f9fb6f626cbc9a7f4f64"
-        },
-        {
-          "name": "PARAMOUNT+ - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lnxwopjvgy/out/v1/193366453907480384374d04a9960562/cenc.mpd",
-          "type": "MPD",
-          "key": "1492ad31c48297f3b7bad9f0df76e30f:a773e62920eceeeaf23ba9471ed75f5b",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lnxwopjvgy/out/v1/193366453907480384374d04a9960562/cenc.mpd?|drmScheme=clearkey&drmLicense=1492ad31c48297f3b7bad9f0df76e30f:a773e62920eceeeaf23ba9471ed75f5b"
-        },
-        {
-          "name": "FUBO SPORTS - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
-          "type": "MPD",
-          "key": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd?|drmScheme=clearkey&drmLicense=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298"
-        },
-        {
-          "name": "beIN SPORTS - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "type": "MPD",
-          "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd?|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-        },
-        {
-          "name": "PEACOCK ES - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ipmsik7y9r/out/v1/2b94d495372c40a6bb32515f18cf3365/cenc.mpd",
-          "type": "MPD",
-          "key": "73dbd872f97962b5a1959ae2bf3d4831:af208a9c5cc7b92e734f5c9678b0d179",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ipmsik7y9r/out/v1/2b94d495372c40a6bb32515f18cf3365/cenc.mpd?|drmScheme=clearkey&drmLicense=73dbd872f97962b5a1959ae2bf3d4831:af208a9c5cc7b92e734f5c9678b0d179"
-        },
-        {
-          "name": "DAZN ITALIA - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xq6xhojksn/out/v1/2e29694062574fea9f9cad0e745f3883/cenc.mpd",
-          "type": "MPD",
-          "key": "273fed049ac760849c82f0fd277e93f2:e4d7a6e4c725aa1375da154e90a94e9a",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xq6xhojksn/out/v1/2e29694062574fea9f9cad0e745f3883/cenc.mpd?|drmScheme=clearkey&drmLicense=273fed049ac760849c82f0fd277e93f2:e4d7a6e4c725aa1375da154e90a94e9a"
-        },
-        {
-          "name": "CBS SPORTS AQ ",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-          "type": "MPD",
-          "key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd?|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-        },
-        {
-          "name": "Sport CZ - AQ",
-          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-          "type": "MPD",
-          "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-          "formatted_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "name": "HD SERVER",
-          "url": "https://chatgpt.hereisman.net/playlist/61517/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": "https://chatgpt.hereisman.net/playlist/61517/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "HD SERVER",
-          "url": "https://pl.playlist6.space/playlist/61517/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": "https://pl.playlist6.space/playlist/61517/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "HD SERVER",
-          "url": "https://www.rtmpcdn.com/live/4bc7b4f4-28ba-4184-9e9f-00e9a6fdfdf1.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://www.rtmpcdn.com/live/4bc7b4f4-28ba-4184-9e9f-00e9a6fdfdf1.m3u8"
-        },
-        {
-          "name": "LOW SERVER",
-          "url": "http://193.47.62.50/hls/E222AAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.50/hls/E222AAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "Beşiktaş JK vs Galatasaray",
-      "time": "🔴 TODAY · 11:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "beIN SPORTS - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "type": "MPD",
-          "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
-        },
-        {
-          "name": "beIN SPANISH - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "type": "MPD",
-          "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
-        },
-        {
-          "name": "beIN SPORTS 3 - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "type": "MPD",
-          "key": "4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c"
-        }
-      ]
-    },
-    {
-      "category": "Hockey",
-      "title": "Nashville Predators vs Ottawa Senators",
-      "time": "🔴 TODAY · 11:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "TSN SPORTS - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "type": "MPD",
-          "key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd?|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        },
-        {
-          "name": "SKY SPORTS MIX AQ ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "type": "MPD",
-          "key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
-        },
-        {
-          "name": "HD SERVER",
-          "url": "https://chatgpt.hereisman.net/playlist/61518/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": "https://chatgpt.hereisman.net/playlist/61518/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "HD SERVER",
-          "url": "https://pl.playlist6.space/playlist/61518/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": "https://pl.playlist6.space/playlist/61518/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "SD STREAM",
-          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/97cd97ad-ba12-42c3-b64b-46ab254da98e/master.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/97cd97ad-ba12-42c3-b64b-46ab254da98e/master.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "MKS Korona Kielce vs KS Cracovia",
-      "time": "🔴 TODAY · 11:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "BEIN SPORTS XTRA AQ",
-          "url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8"
-        },
-        {
-          "name": "SD STREAM",
-          "url": "http://193.47.62.59/hls/OOOOqqq.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.59/hls/OOOOqqq.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        }
-      ]
-    },
     {
       "category": "Football",
       "title": "Real Oviedo vs Celta Fortuna",
-      "time": "01/12/2026 · 01:00 AM",
-      "is_today": false,
+      "time": "🔴 TODAY · 01:00 AM",
+      "is_today": true,
       "streams": [
         {
           "name": "LALIGA HYPEMOTION ES - AQ ",
@@ -474,8 +21,8 @@
     {
       "category": "Football",
       "title": "Cagliari vs AC Milan",
-      "time": "01/12/2026 · 01:15 AM",
-      "is_today": false,
+      "time": "🔴 TODAY · 01:15 AM",
+      "is_today": true,
       "streams": [
         {
           "name": "TNT SPORTS - AQ",
@@ -510,8 +57,8 @@
     {
       "category": "Football",
       "title": "Espanyol vs Getafe",
-      "time": "01/12/2026 · 01:30 AM",
-      "is_today": false,
+      "time": "🔴 TODAY · 01:30 AM",
+      "is_today": true,
       "streams": [
         {
           "name": "beIN SPORTS - AQ",
@@ -532,8 +79,8 @@
     {
       "category": "Football",
       "title": "Benfica vs Famalicão",
-      "time": "01/12/2026 · 01:45 AM",
-      "is_today": false,
+      "time": "🔴 TODAY · 01:45 AM",
+      "is_today": true,
       "streams": [
         {
           "name": "beIN SPORTS - AQ",
@@ -561,8 +108,8 @@
     {
       "category": "Football",
       "title": "Casa Pia vs Sporting Braga",
-      "time": "01/12/2026 · 01:45 AM",
-      "is_today": false,
+      "time": "🔴 TODAY · 01:45 AM",
+      "is_today": true,
       "streams": [
         {
           "name": "SPORTDIGITAL FUSSBALL 2 AQ",
@@ -576,8 +123,8 @@
     {
       "category": "Cricket",
       "title": "New Zealand vs India",
-      "time": "01/12/2026 · 03:30 AM",
-      "is_today": false,
+      "time": "🔴 TODAY · 03:30 AM",
+      "is_today": true,
       "streams": [
         {
           "name": "WILLOW - AQ",
@@ -654,8 +201,8 @@
     {
       "category": "Wwe",
       "title": "WWE RAW vs WWE RAW",
-      "time": "01/12/2026 · 05:30 AM",
-      "is_today": false,
+      "time": "🔴 TODAY · 05:30 AM",
+      "is_today": true,
       "streams": [
         {
           "name": "PLAYZ TV",
@@ -690,99 +237,99 @@
     {
       "category": "Basketball",
       "title": "Detroit Pistons vs Denver Nuggets",
-      "time": "01/12/2026 · 05:30 AM",
-      "is_today": false,
+      "time": "🔴 TODAY · 05:30 AM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Basketball",
       "title": "Charlotte Hornets vs Washington Wizards",
-      "time": "01/12/2026 · 05:30 AM",
-      "is_today": false,
+      "time": "🔴 TODAY · 05:30 AM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Hockey",
       "title": "Pittsburgh Penguins vs Columbus Blue Jackets",
-      "time": "01/12/2026 · 05:30 AM",
-      "is_today": false,
+      "time": "🔴 TODAY · 05:30 AM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Hockey",
       "title": "New York Rangers vs Carolina Hurricanes",
-      "time": "01/12/2026 · 05:30 AM",
-      "is_today": false,
+      "time": "🔴 TODAY · 05:30 AM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Basketball",
       "title": "Houston Rockets vs Los Angeles Lakers",
-      "time": "01/12/2026 · 06:00 AM",
-      "is_today": false,
+      "time": "🔴 TODAY · 06:00 AM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Basketball",
       "title": "Brooklyn Nets vs Oklahoma City Thunder",
-      "time": "01/12/2026 · 06:00 AM",
-      "is_today": false,
+      "time": "🔴 TODAY · 06:00 AM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Hockey",
       "title": "Toronto Maple Leafs vs Philadelphia Flyers",
-      "time": "01/12/2026 · 06:00 AM",
-      "is_today": false,
+      "time": "🔴 TODAY · 06:00 AM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Hockey",
       "title": "Winnipeg Jets vs Chicago Blackhawks",
-      "time": "01/12/2026 · 06:00 AM",
-      "is_today": false,
+      "time": "🔴 TODAY · 06:00 AM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Basketball",
       "title": "Dallas Mavericks vs Boston Celtics",
-      "time": "01/12/2026 · 06:30 AM",
-      "is_today": false,
+      "time": "🔴 TODAY · 06:30 AM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Basketball",
       "title": "Milwaukee Bucks vs San Antonio Spurs",
-      "time": "01/12/2026 · 06:30 AM",
-      "is_today": false,
+      "time": "🔴 TODAY · 06:30 AM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "American Football",
       "title": "Tampa Bay Buccaneers vs Carolina Panthers",
-      "time": "01/12/2026 · 06:45 AM",
-      "is_today": false,
+      "time": "🔴 TODAY · 06:45 AM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Hockey",
       "title": "Utah Mammoth vs Montréal Canadiens",
-      "time": "01/12/2026 · 08:00 AM",
-      "is_today": false,
+      "time": "🔴 TODAY · 08:00 AM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Basketball",
       "title": "Sacramento Kings vs New Orleans Pelicans",
-      "time": "01/12/2026 · 08:30 AM",
-      "is_today": false,
+      "time": "🔴 TODAY · 08:30 AM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Cricket",
       "title": "Melbourne Renegades Women vs Brisbane Heat Women",
-      "time": "01/12/2026 · 01:40 PM",
-      "is_today": false,
+      "time": "🔴 TODAY · 01:40 PM",
+      "is_today": true,
       "streams": [
         {
           "name": "WILLOW - AQ",
@@ -824,29 +371,29 @@
     {
       "category": "Football",
       "title": "Vissel Kobe vs Newcastle Jets",
-      "time": "01/12/2026 · 03:30 PM",
-      "is_today": false,
+      "time": "🔴 TODAY · 03:30 PM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Football",
       "title": "Kashiwa Reysol vs Công An Hà Nội",
-      "time": "01/12/2026 · 03:30 PM",
-      "is_today": false,
+      "time": "🔴 TODAY · 03:30 PM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Football",
       "title": "Pohang Steelers vs Shanghai Port",
-      "time": "01/12/2026 · 03:30 PM",
-      "is_today": false,
+      "time": "🔴 TODAY · 03:30 PM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Cricket",
       "title": "South Africa vs Bangladesh",
-      "time": "01/12/2026 · 05:00 PM",
-      "is_today": false,
+      "time": "🔴 TODAY · 05:00 PM",
+      "is_today": true,
       "streams": [
         {
           "name": "WILLOW - AQ",
@@ -944,127 +491,127 @@
     {
       "category": "Football",
       "title": "Sabah FK vs İmişli FK",
-      "time": "01/12/2026 · 05:30 PM",
-      "is_today": false,
+      "time": "🔴 TODAY · 05:30 PM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Football",
       "title": "Johor Darul Ta'zim vs Daejeon Hana Citizen",
-      "time": "01/12/2026 · 05:45 PM",
-      "is_today": false,
+      "time": "🔴 TODAY · 05:45 PM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Football",
       "title": "Beijing Guoan vs Ratchaburi",
-      "time": "01/12/2026 · 05:45 PM",
-      "is_today": false,
+      "time": "🔴 TODAY · 05:45 PM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Football",
       "title": "Buriram United vs Kyoto Sanga FC",
-      "time": "01/12/2026 · 05:45 PM",
-      "is_today": false,
+      "time": "🔴 TODAY · 05:45 PM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Football",
       "title": "South Korea U17 vs Japan U17",
-      "time": "01/12/2026 · 06:30 PM",
-      "is_today": false,
+      "time": "🔴 TODAY · 06:30 PM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Football",
       "title": "Al-Taawoun vs Al Wehda",
-      "time": "01/12/2026 · 06:50 PM",
-      "is_today": false,
+      "time": "🔴 TODAY · 06:50 PM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Football",
       "title": "Serbia U17 vs China U17",
-      "time": "01/12/2026 · 07:00 PM",
-      "is_today": false,
+      "time": "🔴 TODAY · 07:00 PM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Football",
       "title": "Al Ula vs Al-Ahli",
-      "time": "01/12/2026 · 07:10 PM",
-      "is_today": false,
+      "time": "🔴 TODAY · 07:10 PM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Football",
       "title": "Greece U17 vs Ecuador U17",
-      "time": "01/12/2026 · 08:00 PM",
-      "is_today": false,
+      "time": "🔴 TODAY · 08:00 PM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Football",
       "title": "Egypt U17 vs Colombia U17",
-      "time": "01/12/2026 · 08:30 PM",
-      "is_today": false,
+      "time": "🔴 TODAY · 08:30 PM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Football",
       "title": "France U17 vs Uganda U17",
-      "time": "01/12/2026 · 09:00 PM",
-      "is_today": false,
+      "time": "🔴 TODAY · 09:00 PM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Football",
       "title": "Venezuela U17 vs Algeria U17",
-      "time": "01/12/2026 · 09:00 PM",
-      "is_today": false,
+      "time": "🔴 TODAY · 09:00 PM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Football",
       "title": "VfB Stuttgart vs SG Dynamo Dresden",
-      "time": "01/12/2026 · 10:30 PM",
-      "is_today": false,
+      "time": "🔴 TODAY · 10:30 PM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Football",
       "title": "Al-Nassr vs Al-Kholood",
-      "time": "01/12/2026 · 10:30 PM",
-      "is_today": false,
+      "time": "🔴 TODAY · 10:30 PM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Football",
       "title": "Holstein Kiel vs 1. FC Köln",
-      "time": "01/12/2026 · 10:30 PM",
-      "is_today": false,
+      "time": "🔴 TODAY · 10:30 PM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Football",
       "title": "Al-Qadsiah vs Neom SC",
-      "time": "01/12/2026 · 10:30 PM",
-      "is_today": false,
+      "time": "🔴 TODAY · 10:30 PM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Football",
       "title": "Antequera vs Levante UD",
-      "time": "01/12/2026 · 11:30 PM",
-      "is_today": false,
+      "time": "🔴 TODAY · 11:30 PM",
+      "is_today": true,
       "streams": []
     },
     {
       "category": "Football",
       "title": "Reus FC Reddis vs Real Racing Club",
-      "time": "01/12/2026 · 11:30 PM",
-      "is_today": false,
+      "time": "🔴 TODAY · 11:30 PM",
+      "is_today": true,
       "streams": []
     },
     {
