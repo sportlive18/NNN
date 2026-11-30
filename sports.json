@@ -1,5 +1,5 @@
 {
-  "last_updated": "30/11/2026, 11:52:25 AM",
+  "last_updated": "30/11/2026, 11:58:03 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 127,
   "matches": [
@@ -217,7 +217,15 @@
       "title": "Mexico U17 vs Argentina U17",
       "time": "🔴 TODAY · 08:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "HD STREAM ",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -231,7 +239,15 @@
       "title": "Spain U17 vs Uzbekistan U17",
       "time": "🔴 TODAY · 09:00 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "HD STREAM ",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8"
+        }
+      ]
     },
     {
       "category": "Football",
