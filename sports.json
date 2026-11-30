@@ -1,7 +1,7 @@
 {
-  "last_updated": "30/11/2026, 07:12:27 AM",
+  "last_updated": "30/11/2026, 07:18:32 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 118,
+  "total": 132,
   "matches": [
     {
       "category": "Darts",
@@ -252,6 +252,13 @@
       "streams": []
     },
     {
+      "category": "Hockey",
+      "title": "Nashville Predators vs Ottawa Senators",
+      "time": "🔴 TODAY · 11:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
       "category": "Football",
       "title": "Real Oviedo vs Celta Fortuna",
       "time": "01/12/2026 · 01:00 AM",
@@ -413,6 +420,97 @@
           "formatted_url": "okOkja "
         }
       ]
+    },
+    {
+      "category": "Basketball",
+      "title": "Detroit Pistons vs Denver Nuggets",
+      "time": "01/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Charlotte Hornets vs Washington Wizards",
+      "time": "01/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Pittsburgh Penguins vs Columbus Blue Jackets",
+      "time": "01/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "New York Rangers vs Carolina Hurricanes",
+      "time": "01/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Houston Rockets vs Los Angeles Lakers",
+      "time": "01/12/2026 · 06:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Brooklyn Nets vs Oklahoma City Thunder",
+      "time": "01/12/2026 · 06:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Toronto Maple Leafs vs Philadelphia Flyers",
+      "time": "01/12/2026 · 06:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Winnipeg Jets vs Chicago Blackhawks",
+      "time": "01/12/2026 · 06:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Dallas Mavericks vs Boston Celtics",
+      "time": "01/12/2026 · 06:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Milwaukee Bucks vs San Antonio Spurs",
+      "time": "01/12/2026 · 06:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "American Football",
+      "title": "Tampa Bay Buccaneers vs Carolina Panthers",
+      "time": "01/12/2026 · 06:45 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Utah Mammoth vs Montréal Canadiens",
+      "time": "01/12/2026 · 08:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Sacramento Kings vs New Orleans Pelicans",
+      "time": "01/12/2026 · 08:30 AM",
+      "is_today": false,
+      "streams": []
     },
     {
       "category": "Cricket",
