@@ -1,7 +1,7 @@
 {
-  "last_updated": "30/11/2026, 07:22:33 AM",
+  "last_updated": "30/11/2026, 07:28:02 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 130,
+  "total": 129,
   "matches": [
     {
       "category": "Darts",
@@ -100,13 +100,6 @@
       "category": "Football",
       "title": "Al Jabalin vs Al-Ittihad",
       "time": "🔴 TODAY · 06:55 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Belgium U17 vs Saudi Arabia U17",
-      "time": "🔴 TODAY · 07:00 PM",
       "is_today": true,
       "streams": []
     },
