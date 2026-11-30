@@ -1,7 +1,7 @@
 {
-  "last_updated": "30/11/2026, 07:18:32 AM",
+  "last_updated": "30/11/2026, 07:22:33 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 132,
+  "total": 130,
   "matches": [
     {
       "category": "Darts",
@@ -269,20 +269,6 @@
       "category": "Football",
       "title": "Cagliari vs AC Milan",
       "time": "01/12/2026 · 01:15 AM",
-      "is_today": false,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Cagliari vs AC Milan",
-      "time": "01/12/2026 · 01:15 AM",
-      "is_today": false,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Espanyol vs Getafe",
-      "time": "01/12/2026 · 01:30 AM",
       "is_today": false,
       "streams": []
     },
