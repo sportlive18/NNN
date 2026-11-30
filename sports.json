@@ -1,5 +1,5 @@
 {
-  "last_updated": "30/11/2026, 09:37:14 PM",
+  "last_updated": "30/11/2026, 09:42:42 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 102,
   "matches": [
@@ -366,7 +366,15 @@
       "title": "Detroit Pistons vs Denver Nuggets",
       "time": "🔴 TODAY · 05:30 AM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PlayZ TV Live",
+          "url": "https://live-pull.aisports.mobi/moviebox/3335387980671378472/playlist.m3u8?sign=0f5d00d11648c5b0993e7041c953dd64&t=1796035365|referer=https://sportslivenow.top/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live-pull.aisports.mobi/moviebox/3335387980671378472/playlist.m3u8?sign=0f5d00d11648c5b0993e7041c953dd64&t=1796035365|referer=https://sportslivenow.top/"
+        }
+      ]
     },
     {
       "category": "Basketball",
