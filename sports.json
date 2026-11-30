@@ -1,5 +1,5 @@
 {
-  "last_updated": "30/11/2026, 10:07:06 PM",
+  "last_updated": "30/11/2026, 10:12:19 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 101,
   "matches": [
@@ -331,15 +331,7 @@
       "title": "Charlotte Hornets vs Washington Wizards",
       "time": "🔴 TODAY · 05:30 AM",
       "is_today": true,
-      "streams": [
-        {
-          "name": "NBA 02",
-          "url": "https://la18hd.su/vivo/canales.php?stream=nba02",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": "https://la18hd.su/vivo/canales.php?stream=nba02"
-        }
-      ]
+      "streams": []
     },
     {
       "category": "Hockey",
@@ -440,7 +432,15 @@
       "title": "Sacramento Kings vs New Orleans Pelicans",
       "time": "🔴 TODAY · 08:30 AM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PlayZ TV Live",
+          "url": "https://live-pull.aisports.mobi/moviebox/2182466476064531496/playlist.m3u8?sign=6107a003dfed194cdfdd1d28108ce674&t=1796035365|referer=https://sportslivenow.top/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live-pull.aisports.mobi/moviebox/2182466476064531496/playlist.m3u8?sign=6107a003dfed194cdfdd1d28108ce674&t=1796035365|referer=https://sportslivenow.top/"
+        }
+      ]
     },
     {
       "category": "Cricket",
