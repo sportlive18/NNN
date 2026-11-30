@@ -1,7 +1,7 @@
 {
-  "last_updated": "30/11/2026, 06:51:17 AM",
+  "last_updated": "30/11/2026, 06:56:19 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 26,
+  "total": 50,
   "matches": [
     {
       "category": "Darts",
@@ -91,8 +91,36 @@
     },
     {
       "category": "Football",
+      "title": "Al Orobah vs Al-Okhdood",
+      "time": "🔴 TODAY · 06:55 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Al Jabalin vs Al-Ittihad",
+      "time": "🔴 TODAY · 06:55 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
       "title": "Belgium U17 vs Saudi Arabia U17",
       "time": "🔴 TODAY · 07:00 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Belgium U17 vs Saudi Arabia U17",
+      "time": "🔴 TODAY · 07:00 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "NorthEast United FC vs Punjab FC",
+      "time": "🔴 TODAY · 07:30 PM",
       "is_today": true,
       "streams": []
     },
@@ -152,6 +180,104 @@
           "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251059_english_hls_a22f13544c18835_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
         }
       ]
+    },
+    {
+      "category": "Football",
+      "title": "Ireland U17 vs Côte d'Ivoire U17",
+      "time": "🔴 TODAY · 08:00 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Mexico U17 vs Argentina U17",
+      "time": "🔴 TODAY · 08:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Chile U17 vs Morocco U17",
+      "time": "🔴 TODAY · 09:00 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Spain U17 vs Uzbekistan U17",
+      "time": "🔴 TODAY · 09:00 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Göztepe vs Trabzonspor",
+      "time": "🔴 TODAY · 09:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Al-Riyadh vs Al-Fayha",
+      "time": "🔴 TODAY · 10:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Al-Hilal vs Al-Hazem",
+      "time": "🔴 TODAY · 10:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Lecce vs Atalanta",
+      "time": "🔴 TODAY · 11:00 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Beşiktaş JK vs Galatasaray",
+      "time": "🔴 TODAY · 11:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Real Oviedo vs Celta Fortuna",
+      "time": "01/12/2026 · 01:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Cagliari vs AC Milan",
+      "time": "01/12/2026 · 01:15 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Espanyol vs Getafe",
+      "time": "01/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Benfica vs Famalicão",
+      "time": "01/12/2026 · 01:45 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Casa Pia vs Sporting Braga",
+      "time": "01/12/2026 · 01:45 AM",
+      "is_today": false,
+      "streams": []
     },
     {
       "category": "Cricket",
@@ -408,6 +534,48 @@
           "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4250651_english_hls_d4285d152438599_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
         }
       ]
+    },
+    {
+      "category": "Football",
+      "title": "Australia U17 vs Senegal U17",
+      "time": "01/12/2026 · 06:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Mali U17 vs Dominican Republic U17",
+      "time": "01/12/2026 · 06:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "South Korea U17 vs Japan U17",
+      "time": "01/12/2026 · 06:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Al-Taawoun vs Al Wehda",
+      "time": "01/12/2026 · 06:50 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Serbia U17 vs China U17",
+      "time": "01/12/2026 · 07:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Al Ula vs Al-Ahli",
+      "time": "01/12/2026 · 07:10 PM",
+      "is_today": false,
+      "streams": []
     },
     {
       "category": "Wwe",
