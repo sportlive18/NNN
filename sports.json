@@ -1,7 +1,7 @@
 {
-  "last_updated": "30/11/2026, 10:12:19 PM",
+  "last_updated": "30/11/2026, 10:17:10 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 101,
+  "total": 100,
   "matches": [
     {
       "category": "Snooker",
@@ -792,13 +792,6 @@
       "category": "Football",
       "title": "Huesca vs Girona FC",
       "time": "02/12/2026 · 12:00 AM",
-      "is_today": false,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "CR Belouizdad vs AS Douanes",
-      "time": "02/12/2026 · 12:30 AM",
       "is_today": false,
       "streams": []
     },
