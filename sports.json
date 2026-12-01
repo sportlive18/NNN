@@ -1,5 +1,5 @@
 {
-  "last_updated": "01/12/2026, 06:22:19 PM",
+  "last_updated": "01/12/2026, 06:31:24 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 96,
   "matches": [
@@ -518,7 +518,15 @@
       "title": "Huesca vs Girona FC",
       "time": "02/12/2026 · 12:00 AM",
       "is_today": false,
-      "streams": []
+      "streams": [
+        {
+          "name": "HD STREAM ",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel21.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel21.m3u8"
+        }
+      ]
     },
     {
       "category": "Football",
