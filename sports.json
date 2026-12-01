@@ -1,7 +1,7 @@
 {
-  "last_updated": "01/12/2026, 02:02:50 PM",
+  "last_updated": "01/12/2026, 02:07:22 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 108,
+  "total": 107,
   "matches": [
     {
       "category": "Cricket",
@@ -511,13 +511,6 @@
           "formatted_url": "http://193.47.62.55/hls/G555AAAAQQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
         }
       ]
-    },
-    {
-      "category": "Football",
-      "title": "Al Ula vs Al-Ahli",
-      "time": "🔴 TODAY · 07:10 PM",
-      "is_today": true,
-      "streams": []
     },
     {
       "category": "Cricket",
