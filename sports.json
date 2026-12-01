@@ -1,7 +1,7 @@
 {
-  "last_updated": "01/12/2026, 09:27:13 PM",
+  "last_updated": "01/12/2026, 09:36:42 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 72,
+  "total": 111,
   "matches": [
     {
       "category": "Football",
@@ -959,6 +959,27 @@
     },
     {
       "category": "Football",
+      "title": "1. FC Kaiserslautern vs SC Freiburg",
+      "time": "🔴 TODAY · 10:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Bayer 04 Leverkusen vs RB Leipzig",
+      "time": "🔴 TODAY · 10:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "AD Ceuta vs Cádiz",
+      "time": "🔴 TODAY · 11:00 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
       "title": "Real Sociedad vs Real Madrid",
       "time": "🔴 TODAY · 11:30 PM",
       "is_today": true,
@@ -966,7 +987,77 @@
     },
     {
       "category": "Football",
+      "title": "UE Sant Andreu vs Eibar",
+      "time": "🔴 TODAY · 11:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Club Portugalete vs Deportivo de A Coruña",
+      "time": "🔴 TODAY · 11:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Cultural Leonesa vs CD Castellón",
+      "time": "03/12/2026 · 12:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Almería vs Granada",
+      "time": "03/12/2026 · 12:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "CE Sabadell vs Sporting Gijón",
+      "time": "03/12/2026 · 12:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "CD Eldense vs CD Tenerife",
+      "time": "03/12/2026 · 12:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Zamora CF vs Real Valladolid",
+      "time": "03/12/2026 · 12:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Mirandés vs Leganés",
+      "time": "03/12/2026 · 12:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Hull City vs Nottingham Forest",
+      "time": "03/12/2026 · 01:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
       "title": "Manchester City vs Leeds United",
+      "time": "03/12/2026 · 01:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Chelsea vs Crystal Palace",
       "time": "03/12/2026 · 01:00 AM",
       "is_today": false,
       "streams": []
@@ -980,28 +1071,84 @@
     },
     {
       "category": "Football",
-      "title": "Hull City vs Nottingham Forest",
-      "time": "03/12/2026 · 01:00 AM",
+      "title": "St. Johnstone vs St. Mirren",
+      "time": "03/12/2026 · 01:15 AM",
       "is_today": false,
       "streams": []
     },
     {
       "category": "Football",
-      "title": "Chelsea vs Crystal Palace",
-      "time": "03/12/2026 · 01:00 AM",
+      "title": "Kilmarnock vs Hibernian",
+      "time": "03/12/2026 · 01:15 AM",
       "is_today": false,
       "streams": []
     },
     {
       "category": "Football",
-      "title": "Chelsea vs Crystal Palace",
-      "time": "03/12/2026 · 01:00 AM",
+      "title": "Dundee FC vs Celtic",
+      "time": "03/12/2026 · 01:15 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Eintracht Frankfurt vs Borussia Dortmund",
+      "time": "03/12/2026 · 01:15 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Heart of Midlothian vs Aberdeen",
+      "time": "03/12/2026 · 01:15 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Rangers vs Dundee United",
+      "time": "03/12/2026 · 01:15 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Falkirk FC vs Motherwell",
+      "time": "03/12/2026 · 01:15 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "VfL Bochum 1848 vs FC Augsburg",
+      "time": "03/12/2026 · 01:15 AM",
       "is_today": false,
       "streams": []
     },
     {
       "category": "Football",
       "title": "Como vs Cremonese",
+      "time": "03/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Sestao River vs Villarreal",
+      "time": "03/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Rayo Majadahonda vs Mallorca",
+      "time": "03/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Arosa SC vs Celta Vigo",
       "time": "03/12/2026 · 01:30 AM",
       "is_today": false,
       "streams": []
@@ -1022,6 +1169,13 @@
     },
     {
       "category": "Football",
+      "title": "Brentford vs Arsenal",
+      "time": "03/12/2026 · 01:45 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
       "title": "Newcastle United vs Manchester United",
       "time": "03/12/2026 · 01:45 AM",
       "is_today": false,
@@ -1029,7 +1183,7 @@
     },
     {
       "category": "Football",
-      "title": "Brentford vs Arsenal",
+      "title": "Bournemouth vs Brighton & Hove Albion",
       "time": "03/12/2026 · 01:45 AM",
       "is_today": false,
       "streams": []
@@ -1038,6 +1192,111 @@
       "category": "Football",
       "title": "FC Barcelona vs Atlético Madrid",
       "time": "03/12/2026 · 02:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Boca Juniors vs Club Atlético Platense",
+      "time": "03/12/2026 · 04:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Cricket",
+      "title": "New South Wales vs Western Australia",
+      "time": "03/12/2026 · 05:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Cricket",
+      "title": "Victoria vs Queensland",
+      "time": "03/12/2026 · 05:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "New England Revolution vs Philadelphia Union",
+      "time": "03/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Cricket",
+      "title": "South Australia vs Tasmania",
+      "time": "03/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Red Bull Bragantino vs Fluminense",
+      "time": "03/12/2026 · 06:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Santos vs Botafogo",
+      "time": "03/12/2026 · 06:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Vasco da Gama vs Vitória",
+      "time": "03/12/2026 · 06:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Palmeiras vs Coritiba",
+      "time": "03/12/2026 · 06:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Cruzeiro vs Internacional",
+      "time": "03/12/2026 · 06:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Grêmio vs Mirassol",
+      "time": "03/12/2026 · 06:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Flamengo vs Chapecoense",
+      "time": "03/12/2026 · 06:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Remo vs Corinthians",
+      "time": "03/12/2026 · 06:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Bahia vs Atlético Mineiro",
+      "time": "03/12/2026 · 06:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Athletico vs São Paulo",
+      "time": "03/12/2026 · 06:00 AM",
       "is_today": false,
       "streams": []
     },
@@ -1090,6 +1349,20 @@
           "formatted_url": "https://chatgpt.hereisman.net/playlist/54227/load-playlist?|Referer=https://gooz.aapmains.net"
         }
       ]
+    },
+    {
+      "category": "Football",
+      "title": "CD Toluca vs Cruz Azul",
+      "time": "03/12/2026 · 07:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Cricket",
+      "title": "Perth Scorchers Women vs Brisbane Heat Women",
+      "time": "03/12/2026 · 01:40 PM",
+      "is_today": false,
+      "streams": []
     },
     {
       "category": "Boxing",
