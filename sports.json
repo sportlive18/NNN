@@ -1,7 +1,7 @@
 {
-  "last_updated": "01/12/2026, 09:16:56 PM",
+  "last_updated": "01/12/2026, 09:24:45 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 73,
+  "total": 72,
   "matches": [
     {
       "category": "Football",
@@ -974,13 +974,6 @@
     {
       "category": "Football",
       "title": "Liverpool FC vs Sunderland",
-      "time": "03/12/2026 · 01:00 AM",
-      "is_today": false,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Chelsea vs Crystal Palace",
       "time": "03/12/2026 · 01:00 AM",
       "is_today": false,
       "streams": []
