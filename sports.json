@@ -1,7 +1,7 @@
 {
-  "last_updated": "01/12/2026, 12:32:43 PM",
+  "last_updated": "01/12/2026, 12:37:08 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 109,
+  "total": 108,
   "matches": [
     {
       "category": "Snooker",
@@ -315,13 +315,6 @@
           "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251332_english_hls_0c3421d8cf1652_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
         }
       ]
-    },
-    {
-      "category": "Football",
-      "title": "Sabah FK vs İmişli FK",
-      "time": "🔴 TODAY · 05:30 PM",
-      "is_today": true,
-      "streams": []
     },
     {
       "category": "Football",
