@@ -1,7 +1,7 @@
 {
-  "last_updated": "01/12/2026, 05:02:09 PM",
+  "last_updated": "01/12/2026, 05:07:27 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 98,
+  "total": 97,
   "matches": [
     {
       "category": "Cricket",
@@ -432,13 +432,6 @@
           "formatted_url": "http://193.47.62.59/hls/LOOOA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
         }
       ]
-    },
-    {
-      "category": "Football",
-      "title": "Al-Nassr vs Al-Kholood",
-      "time": "🔴 TODAY · 10:30 PM",
-      "is_today": true,
-      "streams": []
     },
     {
       "category": "Football",
