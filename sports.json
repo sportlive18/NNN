@@ -1,5 +1,5 @@
 {
-  "last_updated": "01/12/2026, 08:15:09 PM",
+  "last_updated": "01/12/2026, 08:26:50 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 73,
   "matches": [
@@ -453,11 +453,25 @@
           "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8"
         },
         {
+          "name": "SETANTA SPORTS - AQ",
+          "url": "https://t5.ultrastream.vip/Setanta1_La_Liga/index.m3u8?|Referer=https://foottime.top/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://t5.ultrastream.vip/Setanta1_La_Liga/index.m3u8?|Referer=https://foottime.top/"
+        },
+        {
           "name": "STAN SPORTS AQ (AUS) ",
           "url": "https://awslive.stan.video/out/v1/live/live-8553964B/CENCxHD/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a5a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b0f207e061a6b0f197607509cea37a9359948058434e9d9c4e799e4190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178222f6f75742f76312f6c6976652f6c6976652d38353533393634422f43454e437848443a00011170005820523b5f1aede740702b3f2239be17e3f77bf27f7321948e0f93e425919000bb7c",
           "type": "MPD",
           "key": "844a5141ab7636a6b91ba19b6d790fe6:ca5b8457584c6d459592b741001f7e74",
           "formatted_url": "https://awslive.stan.video/out/v1/live/live-8553964B/CENCxHD/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a5a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b0f207e061a6b0f197607509cea37a9359948058434e9d9c4e799e4190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178222f6f75742f76312f6c6976652f6c6976652d38353533393634422f43454e437848443a00011170005820523b5f1aede740702b3f2239be17e3f77bf27f7321948e0f93e425919000bb7c?|drmScheme=clearkey&drmLicense=844a5141ab7636a6b91ba19b6d790fe6:ca5b8457584c6d459592b741001f7e74"
+        },
+        {
+          "name": "HD SERVER",
+          "url": "https://play.aarray.cn/rrty/hd-zh-1-4558559_gqzm.m3u8?auth_key=1796158746-0-0-88a0239d6ddc93d5ef0bb0f768447d55&token=61053f07f5183a93&device=4&platform=rrty",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://play.aarray.cn/rrty/hd-zh-1-4558559_gqzm.m3u8?auth_key=1796158746-0-0-88a0239d6ddc93d5ef0bb0f768447d55&token=61053f07f5183a93&device=4&platform=rrty"
         },
         {
           "name": "LOW SERVER",
@@ -475,6 +489,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "HD STREAM   ",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8"
+        },
+        {
           "name": "SD STREAM",
           "url": "http://193.47.62.44/hls/HYYYAAQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "type": "M3U8",
@@ -490,6 +511,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "HD STREAM ",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8"
+        },
+        {
           "name": "SD STREAM",
           "url": "http://193.47.62.44/hls/HYYYAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "type": "M3U8",
@@ -504,6 +532,13 @@
       "time": "🔴 TODAY · 01:30 AM",
       "is_today": true,
       "streams": [
+        {
+          "name": "HD STREAM ",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8"
+        },
         {
           "name": "SD STREAM",
           "url": "http://193.47.62.44/hls/HYYYAAQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
@@ -534,6 +569,13 @@
       "time": "🔴 TODAY · 01:30 AM",
       "is_today": true,
       "streams": [
+        {
+          "name": "PlayZ TV [FHD]",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel20.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel20.m3u8"
+        },
         {
           "name": "SD STREAM",
           "url": "http://193.47.62.44/hls/HYYYAAQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
