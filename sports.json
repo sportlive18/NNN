@@ -1,7 +1,7 @@
 {
-  "last_updated": "01/12/2026, 06:02:19 PM",
+  "last_updated": "01/12/2026, 06:11:11 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 97,
+  "total": 96,
   "matches": [
     {
       "category": "Cricket",
@@ -481,14 +481,37 @@
       "title": "Antequera vs Levante UD",
       "time": "🔴 TODAY · 11:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "HD STREAM CHARGED ",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel22.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel22.m3u8"
+        },
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.50/hls/ruuuAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.50/hls/ruuuAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Football",
       "title": "Reus FC Reddis vs Real Racing Club",
       "time": "🔴 TODAY · 11:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "HD STREAM ",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel10.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel10.m3u8"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -732,13 +755,6 @@
     {
       "category": "Football",
       "title": "Inter vs Genoa",
-      "time": "02/12/2026 · 01:30 AM",
-      "is_today": false,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Reading vs Doncaster Rovers",
       "time": "02/12/2026 · 01:30 AM",
       "is_today": false,
       "streams": []
