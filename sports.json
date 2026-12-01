@@ -1,7 +1,7 @@
 {
-  "last_updated": "01/12/2026, 04:22:32 PM",
+  "last_updated": "01/12/2026, 04:30:46 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 99,
+  "total": 98,
   "matches": [
     {
       "category": "Cricket",
@@ -393,13 +393,6 @@
     {
       "category": "Football",
       "title": "Holstein Kiel vs 1. FC Köln",
-      "time": "🔴 TODAY · 10:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Al-Qadsiah vs Neom SC",
       "time": "🔴 TODAY · 10:30 PM",
       "is_today": true,
       "streams": []
