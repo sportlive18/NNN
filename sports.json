@@ -1,7 +1,7 @@
 {
-  "last_updated": "02/12/2026, 08:45:00 PM",
+  "last_updated": "02/12/2026, 08:46:59 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 56,
+  "total": 72,
   "matches": [
     {
       "category": "Snooker",
@@ -755,6 +755,20 @@
       "streams": []
     },
     {
+      "category": "Hockey",
+      "title": "Montréal Canadiens vs Tampa Bay Lightning",
+      "time": "🔴 TODAY · 06:00 AM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Montréal Canadiens vs Tampa Bay Lightning",
+      "time": "🔴 TODAY · 06:00 AM",
+      "is_today": true,
+      "streams": []
+    },
+    {
       "category": "Wwe",
       "title": "DYNAMITE vs DYNAMITE",
       "time": "🔴 TODAY · 06:30 AM",
@@ -847,6 +861,20 @@
       "streams": []
     },
     {
+      "category": "Hockey",
+      "title": "St. Louis Blues vs Pittsburgh Penguins",
+      "time": "🔴 TODAY · 06:30 AM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "St. Louis Blues vs Pittsburgh Penguins",
+      "time": "🔴 TODAY · 06:30 AM",
+      "is_today": true,
+      "streams": []
+    },
+    {
       "category": "Football",
       "title": "CD Toluca vs Cruz Azul",
       "time": "🔴 TODAY · 07:30 AM",
@@ -857,6 +885,13 @@
       "category": "Basketball",
       "title": "Phoenix Suns vs Sacramento Kings",
       "time": "🔴 TODAY · 07:30 AM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Utah Mammoth vs Winnipeg Jets",
+      "time": "🔴 TODAY · 08:00 AM",
       "is_today": true,
       "streams": []
     },
@@ -954,8 +989,50 @@
       ]
     },
     {
+      "category": "Hockey",
+      "title": "Ottawa Senators vs New Jersey Devils",
+      "time": "04/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Detroit Red Wings vs Colorado Avalanche",
+      "time": "04/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Carolina Hurricanes vs Columbus Blue Jackets",
+      "time": "04/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "New York Rangers vs San Jose Sharks",
+      "time": "04/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Toronto Maple Leafs vs Florida Panthers",
+      "time": "04/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
       "category": "Basketball",
       "title": "Miami Heat vs Washington Wizards",
+      "time": "04/12/2026 · 06:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Philadelphia Flyers vs New York Islanders",
       "time": "04/12/2026 · 06:00 AM",
       "is_today": false,
       "streams": []
@@ -968,8 +1045,58 @@
       "streams": []
     },
     {
+      "category": "Hockey",
+      "title": "Edmonton Oilers vs Washington Capitals",
+      "time": "04/12/2026 · 06:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Nashville Predators vs Chicago Blackhawks",
+      "time": "04/12/2026 · 06:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Calgary Flames vs Buffalo Sabres",
+      "time": "04/12/2026 · 06:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "American Football",
+      "title": "Los Angeles Rams vs Kansas City Chiefs",
+      "time": "04/12/2026 · 06:45 AM",
+      "is_today": false,
+      "streams": [
+        {
+          "name": "TSN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "type": "MPD",
+          "key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd?|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "name": "Sky Top Event- AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "type": "MPD",
+          "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+        }
+      ]
+    },
+    {
       "category": "Basketball",
       "title": "Portland Trail Blazers vs Utah Jazz",
+      "time": "04/12/2026 · 08:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Los Angeles Kings vs Minnesota Wild",
       "time": "04/12/2026 · 08:30 AM",
       "is_today": false,
       "streams": []
