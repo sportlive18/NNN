@@ -1,7 +1,7 @@
 {
-  "last_updated": "02/12/2026, 10:41:38 PM",
+  "last_updated": "02/12/2026, 10:47:03 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 55,
+  "total": 64,
   "matches": [
     {
       "category": "Snooker",
@@ -717,6 +717,34 @@
     },
     {
       "category": "Football",
+      "title": "Adelaide United vs BG Pathum United",
+      "time": "🔴 TODAY · 03:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Shanghai Shenhua vs Preah Khan Reach Svay Rieng FC",
+      "time": "🔴 TODAY · 03:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Adelaide United vs BG Pathum United",
+      "time": "🔴 TODAY · 03:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Shanghai Shenhua vs Preah Khan Reach Svay Rieng FC",
+      "time": "🔴 TODAY · 03:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
       "title": "Italy U17 vs Belgium U17",
       "time": "🔴 TODAY · 06:30 PM",
       "is_today": true,
@@ -808,6 +836,13 @@
       "streams": []
     },
     {
+      "category": "Football",
+      "title": "CD Atlético Paso vs Sevilla",
+      "time": "🔴 TODAY · 11:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
       "category": "Boxing",
       "title": "GROMDA vs GROMDA",
       "time": "04/12/2026 · 12:30 AM",
@@ -821,6 +856,34 @@
           "formatted_url": "https://messi.damitv.st/live-hls/channel/gromda-26/playlist.m3u8?tk=Qs7Wg_MbnM2lVs-dzOAlvQ&e=1788586257|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0"
         }
       ]
+    },
+    {
+      "category": "Football",
+      "title": "Real Zaragoza vs Burgos Club de Fútbol",
+      "time": "04/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Real Zaragoza vs Burgos Club de Fútbol",
+      "time": "04/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "CD Coria vs Málaga CF",
+      "time": "04/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "AFC Ajax vs FC Den Bosch",
+      "time": "04/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
     },
     {
       "category": "American Football",
