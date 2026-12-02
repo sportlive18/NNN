@@ -1,5 +1,5 @@
 {
-  "last_updated": "02/12/2026, 08:21:27 PM",
+  "last_updated": "02/12/2026, 08:26:34 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 42,
   "matches": [
@@ -560,6 +560,13 @@
           "type": "MPD",
           "key": "82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca",
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd?|drmScheme=clearkey&drmLicense=82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca"
+        },
+        {
+          "name": "DAZN DE - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1ealoi7maj/out/v1/5501bfb868c4482b9306f3c2a5ef5ee8/cenc.mpd",
+          "type": "MPD",
+          "key": "8b92d142ab56a05f1b7d78381435ce44:0ed3529900dac498e78f5b959bdabf4c",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1ealoi7maj/out/v1/5501bfb868c4482b9306f3c2a5ef5ee8/cenc.mpd?|drmScheme=clearkey&drmLicense=8b92d142ab56a05f1b7d78381435ce44:0ed3529900dac498e78f5b959bdabf4c"
         },
         {
           "name": "D Sports ES - AQ",
