@@ -1,7 +1,7 @@
 {
-  "last_updated": "02/12/2026, 06:02:07 PM",
+  "last_updated": "02/12/2026, 06:06:41 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 66,
+  "total": 67,
   "matches": [
     {
       "category": "Wwe",
@@ -458,7 +458,7 @@
           "formatted_url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8"
         },
         {
-          "name": "ESPN SPORTS ES",
+          "name": "ESPN SPORTS HD",
           "url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61657\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
           "type": "DIRECT",
           "key": null,
@@ -480,10 +480,10 @@
         },
         {
           "name": "ARABIC SD",
-          "url": "https://a.korax90.co/my/111/index.m3u8|referer=https://p.korax90.co/origin=https://p.korax90.co",
+          "url": "https://a.korax90.co/my/111/index.m3u8|referer=https://p.korax90.co/&origin=https://p.korax90.co",
           "type": "M3U8",
           "key": null,
-          "formatted_url": "https://a.korax90.co/my/111/index.m3u8|referer=https://p.korax90.co/origin=https://p.korax90.co"
+          "formatted_url": "https://a.korax90.co/my/111/index.m3u8|referer=https://p.korax90.co/&origin=https://p.korax90.co"
         },
         {
           "name": "SD STREAM ",
@@ -499,14 +499,66 @@
       "title": "UE Sant Andreu vs Eibar",
       "time": "🔴 TODAY · 11:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "HD STREAM ",
+          "url": "https://live1.quickscoreboardz.com/live/channel10/playlist.m3u8?wsSecret=2cc0c75e312c2cc387a987abc9ca7110&wsABSTime=1796277591|referer=https://soco.domainkqt.cc/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live1.quickscoreboardz.com/live/channel10/playlist.m3u8?wsSecret=2cc0c75e312c2cc387a987abc9ca7110&wsABSTime=1796277591|referer=https://soco.domainkqt.cc/"
+        },
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.41/hls/TOOOAAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.41/hls/TOOOAAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Football",
       "title": "Club Portugalete vs Deportivo de A Coruña",
       "time": "🔴 TODAY · 11:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "HD STREAM ",
+          "url": "https://live1.quickscoreboardz.com/live/channel6/playlist.m3u8?wsSecret=0ed59325bdea393fc0b73e48bf4f3de3&wsABSTime=1796277514|referer=https://soco.domainkqt.cc/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live1.quickscoreboardz.com/live/channel6/playlist.m3u8?wsSecret=0ed59325bdea393fc0b73e48bf4f3de3&wsABSTime=1796277514|referer=https://soco.domainkqt.cc/"
+        },
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.41/hls/TOOOA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.41/hls/TOOOA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
+    },
+    {
+      "category": "Tennis",
+      "title": "ISCHGL vs ISCHGL",
+      "time": "🔴 TODAY · 11:30 PM",
+      "is_today": true,
+      "streams": [
+        {
+          "name": "SKY TENNIS DE AQ ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "type": "MPD",
+          "key": "e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f"
+        },
+        {
+          "name": "TENNIS TV AQ ",
+          "url": "https://hoast-plm.shop/playztv/links.php?id=tennistv1.mpd",
+          "type": "MPD",
+          "key": "2b8cd782fe332547063317b3f58de936:98c9c8f4e23e3a7a083d26857d5881ab",
+          "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=tennistv1.mpd?|drmScheme=clearkey&drmLicense=2b8cd782fe332547063317b3f58de936:98c9c8f4e23e3a7a083d26857d5881ab"
+        }
+      ]
     },
     {
       "category": "Snooker",
