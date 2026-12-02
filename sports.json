@@ -1,7 +1,7 @@
 {
-  "last_updated": "02/12/2026, 08:36:23 PM",
+  "last_updated": "02/12/2026, 08:45:00 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 42,
+  "total": 56,
   "matches": [
     {
       "category": "Snooker",
@@ -648,6 +648,20 @@
       "streams": []
     },
     {
+      "category": "Basketball",
+      "title": "Detroit Pistons vs Memphis Grizzlies",
+      "time": "🔴 TODAY · 05:30 AM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Philadelphia 76ers vs Denver Nuggets",
+      "time": "🔴 TODAY · 05:30 AM",
+      "is_today": true,
+      "streams": []
+    },
+    {
       "category": "Football",
       "title": "Red Bull Bragantino vs Fluminense",
       "time": "🔴 TODAY · 06:00 AM",
@@ -734,6 +748,13 @@
       "streams": []
     },
     {
+      "category": "Basketball",
+      "title": "Boston Celtics vs Charlotte Hornets",
+      "time": "🔴 TODAY · 06:00 AM",
+      "is_today": true,
+      "streams": []
+    },
+    {
       "category": "Wwe",
       "title": "DYNAMITE vs DYNAMITE",
       "time": "🔴 TODAY · 06:30 AM",
@@ -784,9 +805,65 @@
       ]
     },
     {
+      "category": "Basketball",
+      "title": "Oklahoma City Thunder vs Brooklyn Nets",
+      "time": "🔴 TODAY · 06:30 AM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "New Orleans Pelicans vs Los Angeles Lakers",
+      "time": "🔴 TODAY · 06:30 AM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Milwaukee Bucks vs New York Knicks",
+      "time": "🔴 TODAY · 06:30 AM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "San Antonio Spurs vs Toronto Raptors",
+      "time": "🔴 TODAY · 06:30 AM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Atlanta Hawks vs Indiana Pacers",
+      "time": "🔴 TODAY · 06:30 AM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Dallas Mavericks vs Orlando Magic",
+      "time": "🔴 TODAY · 06:30 AM",
+      "is_today": true,
+      "streams": []
+    },
+    {
       "category": "Football",
       "title": "CD Toluca vs Cruz Azul",
       "time": "🔴 TODAY · 07:30 AM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Phoenix Suns vs Sacramento Kings",
+      "time": "🔴 TODAY · 07:30 AM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Los Angeles Clippers vs Minnesota Timberwolves",
+      "time": "🔴 TODAY · 09:00 AM",
       "is_today": true,
       "streams": []
     },
@@ -875,6 +952,27 @@
           "formatted_url": "https://messi.damitv.st/live-hls/channel/gromda-26/playlist.m3u8?tk=Qs7Wg_MbnM2lVs-dzOAlvQ&e=1788586257|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0"
         }
       ]
+    },
+    {
+      "category": "Basketball",
+      "title": "Miami Heat vs Washington Wizards",
+      "time": "04/12/2026 · 06:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Chicago Bulls vs Cleveland Cavaliers",
+      "time": "04/12/2026 · 06:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Portland Trail Blazers vs Utah Jazz",
+      "time": "04/12/2026 · 08:30 AM",
+      "is_today": false,
+      "streams": []
     },
     {
       "category": "Cricket",
