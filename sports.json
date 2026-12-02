@@ -1,5 +1,5 @@
 {
-  "last_updated": "02/12/2026, 05:15:06 PM",
+  "last_updated": "02/12/2026, 05:22:05 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 66,
   "matches": [
@@ -364,7 +364,15 @@
       "title": "AD Ceuta vs Cádiz",
       "time": "🔴 TODAY · 11:00 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "HD STREAM ",
+          "url": "https://live1.quickscoreboardz.com/live/channel4/playlist.m3u8?wsSecret=a29972f747a22ba58ae36f210f4da3bf&wsABSTime=1796274816|referer=https://soco.domainkqt.cc/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live1.quickscoreboardz.com/live/channel4/playlist.m3u8?wsSecret=a29972f747a22ba58ae36f210f4da3bf&wsABSTime=1796274816|referer=https://soco.domainkqt.cc/"
+        }
+      ]
     },
     {
       "category": "Football",
