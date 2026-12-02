@@ -1,5 +1,5 @@
 {
-  "last_updated": "02/12/2026, 03:12:11 AM",
+  "last_updated": "02/12/2026, 03:17:29 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 111,
   "matches": [
@@ -1087,7 +1087,15 @@
       "title": "Anaheim Ducks vs Minnesota Wild",
       "time": "🔴 TODAY · 08:30 AM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "NOVA SPORT CZ AQ ",
+          "url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+          "type": "MPD",
+          "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+          "formatted_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        }
+      ]
     },
     {
       "category": "Hockey",
