@@ -1,5 +1,5 @@
 {
-  "last_updated": "02/12/2026, 06:46:35 PM",
+  "last_updated": "02/12/2026, 06:52:24 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 56,
   "matches": [
@@ -51,28 +51,81 @@
       "title": "Cultural Leonesa vs CD Castellón",
       "time": "🔴 TODAY · 12:30 AM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "HD STREAM ",
+          "url": "https://live1.quickscoreboardz.com/live/channel20/playlist.m3u8?wsSecret=b3690f250b3906a4a86325bc85475f85&wsABSTime=1796280250|referer=https://soco.domainkqt.cc/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live1.quickscoreboardz.com/live/channel20/playlist.m3u8?wsSecret=b3690f250b3906a4a86325bc85475f85&wsABSTime=1796280250|referer=https://soco.domainkqt.cc/"
+        },
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.41/hls/fiiiaaa.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.41/hls/fiiiaaa.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Football",
       "title": "Almería vs Granada",
       "time": "🔴 TODAY · 12:30 AM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "HD STREAM ",
+          "url": "https://live1.quickscoreboardz.com/live/channel18/playlist.m3u8?wsSecret=743caf6425b2f9f553b92d9a28d0fb00&wsABSTime=1796280246|referer=https://soco.domainkqt.cc/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live1.quickscoreboardz.com/live/channel18/playlist.m3u8?wsSecret=743caf6425b2f9f553b92d9a28d0fb00&wsABSTime=1796280246|referer=https://soco.domainkqt.cc/"
+        },
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.41/hls/fiiiaa.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.41/hls/fiiiaa.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Football",
       "title": "CE Sabadell vs Sporting Gijón",
       "time": "🔴 TODAY · 12:30 AM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "HD STREAM ",
+          "url": "https://live1.quickscoreboardz.com/live/channel15/playlist.m3u8?wsSecret=f4f8af4fddf4c868e475b71ff9bb055b&wsABSTime=1796280239|referer=https://soco.domainkqt.cc/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live1.quickscoreboardz.com/live/channel15/playlist.m3u8?wsSecret=f4f8af4fddf4c868e475b71ff9bb055b&wsABSTime=1796280239|referer=https://soco.domainkqt.cc/"
+        }
+      ]
     },
     {
       "category": "Football",
       "title": "CD Eldense vs CD Tenerife",
       "time": "🔴 TODAY · 12:30 AM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "HD STREAM ",
+          "url": "https://live1.quickscoreboardz.com/live/channel19/playlist.m3u8?wsSecret=b5f324a9dd4764d0b4f51c5846f64f37&wsABSTime=1796280248|referer=https://soco.domainkqt.cc/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live1.quickscoreboardz.com/live/channel19/playlist.m3u8?wsSecret=b5f324a9dd4764d0b4f51c5846f64f37&wsABSTime=1796280248|referer=https://soco.domainkqt.cc/"
+        },
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.41/hls/fiiiaaaa.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.41/hls/fiiiaaaa.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -86,7 +139,22 @@
       "title": "Mirandés vs Leganés",
       "time": "🔴 TODAY · 12:30 AM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "HD STREAM ",
+          "url": "https://live1.quickscoreboardz.com/live/channel17/playlist.m3u8?wsSecret=18ef4da88ca794f5325c20afdbcc15ce&wsABSTime=1796280243|referer=https://soco.domainkqt.cc/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live1.quickscoreboardz.com/live/channel17/playlist.m3u8?wsSecret=18ef4da88ca794f5325c20afdbcc15ce&wsABSTime=1796280243|referer=https://soco.domainkqt.cc/"
+        },
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.41/hls/fiiiaaaaq.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.41/hls/fiiiaaaaq.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Football",
