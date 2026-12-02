@@ -1,7 +1,7 @@
 {
-  "last_updated": "02/12/2026, 10:36:57 PM",
+  "last_updated": "02/12/2026, 10:41:38 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 50,
+  "total": 55,
   "matches": [
     {
       "category": "Snooker",
@@ -716,6 +716,20 @@
       "streams": []
     },
     {
+      "category": "Football",
+      "title": "Italy U17 vs Belgium U17",
+      "time": "🔴 TODAY · 06:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Croatia U17 vs Argentina U17",
+      "time": "🔴 TODAY · 07:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
       "category": "Cricket",
       "title": "ILT T20 vs ILT T20",
       "time": "🔴 TODAY · 08:00 PM",
@@ -778,6 +792,20 @@
           "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251064_english_hls_3e3ab8dabb50277_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
         }
       ]
+    },
+    {
+      "category": "Football",
+      "title": "Brazil U17 vs Morocco U17",
+      "time": "🔴 TODAY · 08:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Spain U17 vs Ireland U17",
+      "time": "🔴 TODAY · 09:30 PM",
+      "is_today": true,
+      "streams": []
     },
     {
       "category": "Boxing",
@@ -907,6 +935,13 @@
           "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4250652_english_hls_f13b811eed34290_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
         }
       ]
+    },
+    {
+      "category": "Football",
+      "title": "Mali U17 vs Venezuela U17",
+      "time": "04/12/2026 · 06:30 PM",
+      "is_today": false,
+      "streams": []
     },
     {
       "category": "Mixed Martial Arts",
