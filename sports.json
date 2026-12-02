@@ -1,5 +1,5 @@
 {
-  "last_updated": "02/12/2026, 12:37:07 PM",
+  "last_updated": "02/12/2026, 12:42:56 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 67,
   "matches": [
@@ -622,7 +622,15 @@
       "title": "Newcastle United vs Manchester United",
       "time": "03/12/2026 · 01:45 AM",
       "is_today": false,
-      "streams": []
+      "streams": [
+        {
+          "name": "SKY SPORTS PL - AQ",
+          "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https"
+        }
+      ]
     },
     {
       "category": "Football",
