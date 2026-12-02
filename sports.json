@@ -1,5 +1,5 @@
 {
-  "last_updated": "02/12/2026, 05:22:07 AM",
+  "last_updated": "02/12/2026, 05:27:54 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 111,
   "matches": [
@@ -1103,13 +1103,6 @@
       "time": "🔴 TODAY · 08:30 AM",
       "is_today": true,
       "streams": [
-        {
-          "name": "beIN SPORTS ",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
-          "type": "MPD",
-          "key": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd?|drmScheme=clearkey&drmLicense=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281"
-        },
         {
           "name": "HD SERVER",
           "url": "https://chatgpt.hereisman.net/playlist/61642/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
