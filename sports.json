@@ -1,7 +1,7 @@
 {
-  "last_updated": "02/12/2026, 05:36:52 AM",
+  "last_updated": "02/12/2026, 05:41:44 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 72,
+  "total": 73,
   "matches": [
     {
       "category": "Snooker",
@@ -358,6 +358,13 @@
       "category": "Football",
       "title": "FC Seoul vs Melbourne Victory",
       "time": "🔴 TODAY · 03:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Port FC vs Kashima Antlers",
+      "time": "🔴 TODAY · 05:45 PM",
       "is_today": true,
       "streams": []
     },
