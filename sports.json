@@ -1,5 +1,5 @@
 {
-  "last_updated": "03/12/2026, 09:41:24 AM",
+  "last_updated": "03/12/2026, 09:47:00 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 47,
   "matches": [
@@ -80,7 +80,15 @@
       "title": "Lion City Sailors vs Tai Po",
       "time": "🔴 TODAY · 03:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "MEWATCH AQ ",
+          "url": "https://hoast-plm.shop/playztv/links.php?id=mewatch5.mpd",
+          "type": "MPD",
+          "key": "91b9592c819246c68b3b08a1fe08ba22:fa0d80dfd865b34077bae44cd4a0c5e6",
+          "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=mewatch5.mpd?|drmScheme=clearkey&drmLicense=91b9592c819246c68b3b08a1fe08ba22:fa0d80dfd865b34077bae44cd4a0c5e6"
+        }
+      ]
     },
     {
       "category": "Football",
