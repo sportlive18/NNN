@@ -1,7 +1,7 @@
 {
-  "last_updated": "03/12/2026, 08:41:22 AM",
+  "last_updated": "03/12/2026, 08:46:30 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 44,
+  "total": 47,
   "matches": [
     {
       "category": "Cricket",
@@ -45,6 +45,13 @@
           "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4250428_english_hls_ff85c8c0b063956_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
         }
       ]
+    },
+    {
+      "category": "Basketball",
+      "title": "Brisbane Bullets vs Perth Wildcats",
+      "time": "🔴 TODAY · 02:30 PM",
+      "is_today": true,
+      "streams": []
     },
     {
       "category": "Football",
@@ -427,6 +434,20 @@
           "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
         }
       ]
+    },
+    {
+      "category": "Basketball",
+      "title": "New Zealand Breakers vs Melbourne United",
+      "time": "04/12/2026 · 12:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Illawarra Hawks vs Sydney Kings",
+      "time": "04/12/2026 · 02:00 PM",
+      "is_today": false,
+      "streams": []
     },
     {
       "category": "Cricket",
