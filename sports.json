@@ -1,5 +1,5 @@
 {
-  "last_updated": "03/12/2026, 12:56:42 PM",
+  "last_updated": "03/12/2026, 01:01:27 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 43,
   "matches": [
@@ -166,6 +166,13 @@
           "type": "MPD",
           "key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
+        },
+        {
+          "name": "AUVIO SPORTS FR AQ ",
+          "url": "https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L3/fc35c395/da226e04.isml/.mpd?t=2026-12-03T12:45:00.000",
+          "type": "MPD",
+          "key": "e67f11abcff44cce85cd6eb8acf6afc1:2dfa7bd44fa93307bf54cdc92640f06f",
+          "formatted_url": "https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L3/fc35c395/da226e04.isml/.mpd?t=2026-12-03T12:45:00.000?|drmScheme=clearkey&drmLicense=e67f11abcff44cce85cd6eb8acf6afc1:2dfa7bd44fa93307bf54cdc92640f06f"
         }
       ]
     },
@@ -347,15 +354,7 @@
       "title": "GROMDA vs GROMDA",
       "time": "04/12/2026 · 12:30 AM",
       "is_today": false,
-      "streams": [
-        {
-          "name": "PLAYZTV FHD ",
-          "url": "https://messi.damitv.st/live-hls/channel/gromda-26/playlist.m3u8?tk=Qs7Wg_MbnM2lVs-dzOAlvQ&e=1788586257|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://messi.damitv.st/live-hls/channel/gromda-26/playlist.m3u8?tk=Qs7Wg_MbnM2lVs-dzOAlvQ&e=1788586257|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0"
-        }
-      ]
+      "streams": []
     },
     {
       "category": "Football",
@@ -369,22 +368,7 @@
       "title": "Tottenham Hotspur vs Fulham",
       "time": "04/12/2026 · 01:30 AM",
       "is_today": false,
-      "streams": [
-        {
-          "name": "SKY SPORTS PL - AQ",
-          "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https"
-        },
-        {
-          "name": "Sky Top Event- AQ",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "type": "MPD",
-          "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-        }
-      ]
+      "streams": []
     },
     {
       "category": "Football",
