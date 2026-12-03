@@ -1,5 +1,5 @@
 {
-  "last_updated": "03/12/2026, 06:11:15 PM",
+  "last_updated": "03/12/2026, 06:17:02 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 39,
   "matches": [
@@ -298,6 +298,13 @@
       "time": "🔴 TODAY · 11:30 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "SHAHID AR - AQ",
+          "url": "https://shahid-sports-2-enc.edgenextcdn.net/out/v1/589aa6b16ce942388695b5b214f4ae93/index.mpd",
+          "type": "MPD",
+          "key": "50a7f3afc00a40b38face4db639d0e4c:ad7000691326064706281a700b7d6714",
+          "formatted_url": "https://shahid-sports-2-enc.edgenextcdn.net/out/v1/589aa6b16ce942388695b5b214f4ae93/index.mpd?|drmScheme=clearkey&drmLicense=50a7f3afc00a40b38face4db639d0e4c:ad7000691326064706281a700b7d6714"
+        },
         {
           "name": "HD STREAM",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8",
