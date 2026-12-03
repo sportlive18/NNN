@@ -1,5 +1,5 @@
 {
-  "last_updated": "03/12/2026, 02:51:17 PM",
+  "last_updated": "03/12/2026, 02:56:15 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 43,
   "matches": [
@@ -195,6 +195,13 @@
           "type": "MPD",
           "key": "83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f",
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd?|drmScheme=clearkey&drmLicense=83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f"
+        },
+        {
+          "name": "FOX SOCCER PLUS HD",
+          "url": "https://hoast-plm.shop/playztv/links.php?id=foxsoccer.mpd",
+          "type": "MPD",
+          "key": "f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f",
+          "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=foxsoccer.mpd?|drmScheme=clearkey&drmLicense=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f"
         },
         {
           "name": "SD STREAM",
