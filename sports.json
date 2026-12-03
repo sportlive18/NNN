@@ -1,5 +1,5 @@
 {
-  "last_updated": "03/12/2026, 09:36:31 AM",
+  "last_updated": "03/12/2026, 09:41:24 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 47,
   "matches": [
@@ -87,7 +87,15 @@
       "title": "Machida Zelvia vs Tampines Rovers",
       "time": "🔴 TODAY · 03:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "MEWATCH AQ",
+          "url": "https://hoast-plm.shop/playztv/links.php?id=mewatch6.mpd",
+          "type": "MPD",
+          "key": "d418f733ed224f9bb9c2b1589db22a20:6ed6fe26daa4b926810869ff60254ebb",
+          "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=mewatch6.mpd?|drmScheme=clearkey&drmLicense=d418f733ed224f9bb9c2b1589db22a20:6ed6fe26daa4b926810869ff60254ebb"
+        }
+      ]
     },
     {
       "category": "Football",
