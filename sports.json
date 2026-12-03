@@ -1,5 +1,5 @@
 {
-  "last_updated": "03/12/2026, 10:26:42 AM",
+  "last_updated": "03/12/2026, 10:31:36 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 47,
   "matches": [
@@ -95,6 +95,13 @@
       "time": "🔴 TODAY · 03:30 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "PLAYZTV AQ ",
+          "url": "https://x-hls.selina4.workers.dev/vidx4/index.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaGFubmVsIjoidmlkeDQiLCJpYXQiOjE3OTYyOTM1NTksImV4cCI6MTc5NjQwMTU1OX0%3D.mVWBl48Roz1tP2Hrio6Q4emBdZnK7dJmP-KBmxbfS2o",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://x-hls.selina4.workers.dev/vidx4/index.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaGFubmVsIjoidmlkeDQiLCJpYXQiOjE3OTYyOTM1NTksImV4cCI6MTc5NjQwMTU1OX0%3D.mVWBl48Roz1tP2Hrio6Q4emBdZnK7dJmP-KBmxbfS2o"
+        },
         {
           "name": "TAPMAD - AQ",
           "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8",
