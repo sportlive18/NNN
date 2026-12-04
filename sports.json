@@ -1,7 +1,7 @@
 {
-  "last_updated": "04/12/2026, 08:19:08 PM",
+  "last_updated": "04/12/2026, 08:23:40 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 139,
+  "total": 133,
   "matches": [
     {
       "category": "Snooker",
@@ -763,27 +763,6 @@
     },
     {
       "category": "Football",
-      "title": "1. FC Kaiserslautern vs SpVgg Greuther Fürth",
-      "time": "🔴 TODAY · 05:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Karlsruher SC vs Holstein Kiel",
-      "time": "🔴 TODAY · 05:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "1. FC Nürnberg vs VfL Bochum 1848",
-      "time": "🔴 TODAY · 05:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
       "title": "Karlsruher SC vs Holstein Kiel",
       "time": "🔴 TODAY · 05:30 PM",
       "is_today": true,
@@ -800,13 +779,6 @@
       "category": "Football",
       "title": "Al-Fayha vs Al-Fateh",
       "time": "🔴 TODAY · 05:45 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Chelsea vs Liverpool FC",
-      "time": "🔴 TODAY · 06:00 PM",
       "is_today": true,
       "streams": []
     },
@@ -842,20 +814,6 @@
       "category": "Football",
       "title": "Bristol City vs Swansea City",
       "time": "🔴 TODAY · 06:00 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Real Racing Club vs Deportivo de A Coruña",
-      "time": "🔴 TODAY · 06:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Real Sociedad B vs Leganés",
-      "time": "🔴 TODAY · 06:30 PM",
       "is_today": true,
       "streams": []
     },
