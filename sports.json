@@ -1,7 +1,7 @@
 {
-  "last_updated": "04/12/2026, 06:31:35 PM",
+  "last_updated": "04/12/2026, 06:37:10 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 46,
+  "total": 48,
   "matches": [
     {
       "category": "Snooker",
@@ -137,6 +137,20 @@
     {
       "category": "Rugby",
       "title": "Nottingham vs Caldy RFC",
+      "time": "🔴 TODAY · 01:15 AM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Rugby",
+      "title": "Bath Rugby vs Bristol Bears",
+      "time": "🔴 TODAY · 01:15 AM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Rugby",
+      "title": "Ospreys vs Leinster Rugby",
       "time": "🔴 TODAY · 01:15 AM",
       "is_today": true,
       "streams": []
