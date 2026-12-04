@@ -1,7 +1,7 @@
 {
-  "last_updated": "04/12/2026, 06:37:10 PM",
+  "last_updated": "04/12/2026, 06:44:15 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 48,
+  "total": 49,
   "matches": [
     {
       "category": "Snooker",
@@ -43,6 +43,36 @@
           "type": "M3U8",
           "key": null,
           "formatted_url": "http://193.47.62.41/hls/SASASAAQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
+    },
+    {
+      "category": "Football",
+      "title": "SC Telstar vs FC Groningen",
+      "time": "🔴 TODAY · 12:30 AM",
+      "is_today": true,
+      "streams": [
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.59/hls/GUUUAAAAAQQQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.59/hls/GUUUAAAAAQQQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
+    },
+    {
+      "category": "Football",
+      "title": "MC Alger vs Zamalek SC",
+      "time": "🔴 TODAY · 12:30 AM",
+      "is_today": true,
+      "streams": [
+        {
+          "name": "BEIN SPORTS XTRA AQ ",
+          "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
         }
       ]
     },
@@ -146,21 +176,30 @@
       "title": "Bath Rugby vs Bristol Bears",
       "time": "🔴 TODAY · 01:15 AM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "TNT SPORTS AQ ",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "type": "MPD",
+          "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd?|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+        }
+      ]
     },
     {
       "category": "Rugby",
       "title": "Ospreys vs Leinster Rugby",
       "time": "🔴 TODAY · 01:15 AM",
       "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Rugby",
-      "title": "Bath Rugby vs Bristol Bears",
-      "time": "🔴 TODAY · 01:15 AM",
-      "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PREMIER SPORTS AQ ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "type": "MPD",
+          "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd?|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+        }
+      ]
     },
     {
       "category": "Football",
