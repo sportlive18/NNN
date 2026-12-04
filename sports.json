@@ -1,5 +1,5 @@
 {
-  "last_updated": "04/12/2026, 01:56:31 PM",
+  "last_updated": "04/12/2026, 02:01:45 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 52,
   "matches": [
@@ -469,14 +469,51 @@
       "title": "East Bengal FC vs Punjab FC",
       "time": "🔴 TODAY · 07:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SONYLIV ENG - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796434892~acl=/*~id=37783818793174583414549230266161~hmac=9f17c1169e071803e21d14cded5750efaf07f9eb96d7eea5eef193e0a2860d99",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796434892~acl=/*~id=37783818793174583414549230266161~hmac=9f17c1169e071803e21d14cded5750efaf07f9eb96d7eea5eef193e0a2860d99"
+        },
+        {
+          "name": "SONYLIV HIN - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive0412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796434892~acl=/*~id=37783818793174583414549230266161~hmac=9f17c1169e071803e21d14cded5750efaf07f9eb96d7eea5eef193e0a2860d99",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive0412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796434892~acl=/*~id=37783818793174583414549230266161~hmac=9f17c1169e071803e21d14cded5750efaf07f9eb96d7eea5eef193e0a2860d99"
+        },
+        {
+          "name": "SONYLIV BEN - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive0412/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796434892~acl=/*~id=37783818793174583414549230266161~hmac=9f17c1169e071803e21d14cded5750efaf07f9eb96d7eea5eef193e0a2860d99",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive0412/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796434892~acl=/*~id=37783818793174583414549230266161~hmac=9f17c1169e071803e21d14cded5750efaf07f9eb96d7eea5eef193e0a2860d99"
+        }
+      ]
     },
     {
       "category": "Football",
       "title": "Greece U17 vs Senegal U17",
       "time": "🔴 TODAY · 07:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "HD SERVER",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?|Referer=https://xlz.domainkqt.cc/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?|Referer=https://xlz.domainkqt.cc/"
+        },
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.50/hls/H666Q.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.50/hls/H666Q.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Cricket",
