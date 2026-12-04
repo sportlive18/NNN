@@ -1,5 +1,5 @@
 {
-  "last_updated": "04/12/2026, 06:17:39 PM",
+  "last_updated": "04/12/2026, 06:22:12 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 66,
   "matches": [
@@ -654,6 +654,13 @@
           "type": "MPD",
           "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
           "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        },
+        {
+          "name": "SETANTA SPORTS RU AQ ",
+          "url": "https://hoast-plm.shop/playztv/links.php?id=setanta2.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=setanta2.m3u8"
         },
         {
           "name": "TAPMAD - AQ",
