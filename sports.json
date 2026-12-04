@@ -1,7 +1,7 @@
 {
-  "last_updated": "04/12/2026, 04:36:48 PM",
+  "last_updated": "04/12/2026, 04:41:53 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 59,
+  "total": 68,
   "matches": [
     {
       "category": "Boxing",
@@ -1169,6 +1169,13 @@
       ]
     },
     {
+      "category": "Cricket",
+      "title": "South Africa vs Bangladesh",
+      "time": "07/12/2026 · 05:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
       "category": "Wwe",
       "title": "WWE RAW vs WWE RAW",
       "time": "08/12/2026 · 05:30 AM",
@@ -1205,6 +1212,20 @@
       ]
     },
     {
+      "category": "Cricket",
+      "title": "West Indies Women vs Pakistan Women",
+      "time": "09/12/2026 · 04:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Cricket",
+      "title": "West Indies Women vs Pakistan Women",
+      "time": "09/12/2026 · 04:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
       "category": "Wwe",
       "title": "WWE NXT vs WWE NXT",
       "time": "09/12/2026 · 05:30 AM",
@@ -1239,6 +1260,34 @@
           "formatted_url": "https://admin2.formaturamaxi.com.br/wwe.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA=\"Chromium\";v=\"143\", \"Not?A_Brand\";v=\"8\"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform=\"Android\"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site"
         }
       ]
+    },
+    {
+      "category": "Cricket",
+      "title": "Australia vs New Zealand",
+      "time": "09/12/2026 · 07:50 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Cricket",
+      "title": "Australia vs New Zealand",
+      "time": "09/12/2026 · 07:50 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Cricket",
+      "title": "South Africa Women vs India Women",
+      "time": "09/12/2026 · 01:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Cricket",
+      "title": "South Africa Women vs India Women",
+      "time": "09/12/2026 · 01:30 PM",
+      "is_today": false,
+      "streams": []
     },
     {
       "category": "Wwe",
@@ -1289,6 +1338,20 @@
           "formatted_url": "https://chatgpt.hereisman.net/playlist/54227/load-playlist?|Referer=https://gooz.aapmains.net"
         }
       ]
+    },
+    {
+      "category": "Cricket",
+      "title": "New Zealand Women vs Bangladesh Women",
+      "time": "10/12/2026 · 08:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Cricket",
+      "title": "New Zealand Women vs Bangladesh Women",
+      "time": "10/12/2026 · 08:30 AM",
+      "is_today": false,
+      "streams": []
     },
     {
       "category": "Mixed Martial Arts",
