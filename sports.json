@@ -1,5 +1,5 @@
 {
-  "last_updated": "05/12/2026, 02:27:47 PM",
+  "last_updated": "05/12/2026, 02:32:30 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 127,
   "matches": [
@@ -519,10 +519,10 @@
         },
         {
           "name": "AUVIO SPORTS FR - AQ ",
-          "url": "https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L5/cd1fd9ab/92ad5cd9.isml/.mpd?t=2026-11-29T15:20:00.000",
+          "url": "https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L5/cd1fd9ab/fac8caa8.isml/.mpd?t=2026-12-05T13:48:00.000",
           "type": "MPD",
-          "key": "46449038127448aca19613acc83cf1c4:08e79cf886caa0d1015b33f33b43976f",
-          "formatted_url": "https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L5/cd1fd9ab/92ad5cd9.isml/.mpd?t=2026-11-29T15:20:00.000?|drmScheme=clearkey&drmLicense=46449038127448aca19613acc83cf1c4:08e79cf886caa0d1015b33f33b43976f"
+          "key": "e6d0f25855d74d0c858faa053d27f032:4910c06b5c5736c5fd11fadc3849e48b",
+          "formatted_url": "https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L5/cd1fd9ab/fac8caa8.isml/.mpd?t=2026-12-05T13:48:00.000?|drmScheme=clearkey&drmLicense=e6d0f25855d74d0c858faa053d27f032:4910c06b5c5736c5fd11fadc3849e48b"
         },
         {
           "name": "SETANTA SPORTS RU AQ ",
@@ -1219,6 +1219,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttwokh61j9/out/v1/fe4d484461d0423cbe6218f01613620f/cenc.mpd",
+          "type": "MPD",
+          "key": "d3163dd3cdab3068fc321e84785352e0:0a9fa03c5f7556428c3c8c3ed980d063",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttwokh61j9/out/v1/fe4d484461d0423cbe6218f01613620f/cenc.mpd?|drmScheme=clearkey&drmLicense=d3163dd3cdab3068fc321e84785352e0:0a9fa03c5f7556428c3c8c3ed980d063"
+        },
+        {
           "name": "PlayZTV Live",
           "url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61847\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
           "type": "DIRECT",
@@ -1232,7 +1239,15 @@
       "title": "FC Augsburg vs 1. FC Köln",
       "time": "🔴 TODAY · 08:00 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/np2p3pgfad/out/v1/e3c8a4d71c1a44a09513f1b82effaed1/cenc.mpd",
+          "type": "MPD",
+          "key": "40366c13cc360c049957ba328791b193:12ebcab5fb3816bf67a9c8d36ccf728a",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/np2p3pgfad/out/v1/e3c8a4d71c1a44a09513f1b82effaed1/cenc.mpd?|drmScheme=clearkey&drmLicense=40366c13cc360c049957ba328791b193:12ebcab5fb3816bf67a9c8d36ccf728a"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -1240,6 +1255,13 @@
       "time": "🔴 TODAY · 08:00 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xtqpfnhwgm/out/v1/1c4788811ddb4e44a7ed0983d74d6e8a/cenc.mpd",
+          "type": "MPD",
+          "key": "80d78fc967d76eed42b993ce417f83c1:c2481349157e44efb54d3cf409855a4b",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xtqpfnhwgm/out/v1/1c4788811ddb4e44a7ed0983d74d6e8a/cenc.mpd?|drmScheme=clearkey&drmLicense=80d78fc967d76eed42b993ce417f83c1:c2481349157e44efb54d3cf409855a4b"
+        },
         {
           "name": "PEACOCK - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w7t5cub6o9/out/v1/3220eb45bdb34b1e907d32677b5f5412/cenc.mpd",
@@ -1254,7 +1276,15 @@
       "title": "Bayer 04 Leverkusen vs Borussia M'gladbach",
       "time": "🔴 TODAY · 08:00 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vt6hqxo7q8/out/v1/99c686b6d5f541d88d3ae11aaf245ff2/cenc.mpd",
+          "type": "MPD",
+          "key": "7323c8bf49efe20e972bf54a0592fdce:fbcff82e23e12d72df471e9768b04881",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vt6hqxo7q8/out/v1/99c686b6d5f541d88d3ae11aaf245ff2/cenc.mpd?|drmScheme=clearkey&drmLicense=7323c8bf49efe20e972bf54a0592fdce:fbcff82e23e12d72df471e9768b04881"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -1434,7 +1464,15 @@
       "title": "Cardiff Rugby vs Ulster Rugby",
       "time": "🔴 TODAY · 08:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PREMIER SPORTS AQ ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "type": "MPD",
+          "key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd?|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+        }
+      ]
     },
     {
       "category": "Rugby",
