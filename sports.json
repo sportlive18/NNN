@@ -1,5 +1,5 @@
 {
-  "last_updated": "05/12/2026, 03:22:29 PM",
+  "last_updated": "05/12/2026, 03:27:25 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 123,
   "matches": [
@@ -1616,6 +1616,13 @@
       "time": "🔴 TODAY · 08:30 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b8kewgnsj0/out/v1/45b2d5dac7894765baaa2ceaa872a010/cenc.mpd",
+          "type": "MPD",
+          "key": "03883a99174f7f407d48cc9464929721:9df2eb15ad5efdfd846323d4eb7d3528",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b8kewgnsj0/out/v1/45b2d5dac7894765baaa2ceaa872a010/cenc.mpd?|drmScheme=clearkey&drmLicense=03883a99174f7f407d48cc9464929721:9df2eb15ad5efdfd846323d4eb7d3528"
+        },
         {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1oui4okdov/out/v1/314a74451a4f4043bdf588804f83d783/cenc.mpd",
