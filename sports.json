@@ -1,5 +1,5 @@
 {
-  "last_updated": "05/12/2026, 02:47:36 PM",
+  "last_updated": "05/12/2026, 02:52:50 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 126,
   "matches": [
@@ -1393,6 +1393,13 @@
           "formatted_url": "https://live-pull.aisports.mobi/moviebox/device01/playlist.m3u8?sign=39b7a402b70985798cb02756a45c43c6&t=1796459660|referer=https://sportslivenow.top/"
         },
         {
+          "name": "PLAYZ TV HD",
+          "url": "https://chatgpt.hereisman.net/playlist/61852/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https://chatgpt.hereisman.net/playlist/61852/load-playlist-multi?|Referer=https://gooz.aapmains.net"
+        },
+        {
           "name": "SETANTA SPORTS RU AQ ",
           "url": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8",
           "type": "M3U8",
@@ -1422,6 +1429,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "SKY SPORTS MIX AQ ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "type": "MPD",
+          "key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
+        },
+        {
           "name": "SETANTA SPORTS RU AQ ",
           "url": "https://hoast-plm.shop/playztv/links.php?id=setanta-kz.m3u8",
           "type": "M3U8",
@@ -1442,7 +1456,22 @@
       "title": "Aston Villa vs Crystal Palace",
       "time": "🔴 TODAY · 08:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PlayZ TV Live",
+          "url": "https://chatgpt.hereisman.net/playlist/61853/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https://chatgpt.hereisman.net/playlist/61853/load-playlist-multi?|Referer=https://gooz.aapmains.net"
+        },
+        {
+          "name": "SETANTA SPORTS RU AQ ",
+          "url": "https://hoast-plm.shop/playztv/links.php?id=setanta2.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=setanta2.m3u8"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -1470,7 +1499,15 @@
       "title": "Wolverhampton vs Southampton",
       "time": "🔴 TODAY · 08:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.50/hls/kfffAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.50/hls/kfffAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -1499,21 +1536,45 @@
       "title": "Leeds United vs Ipswich Town",
       "time": "🔴 TODAY · 08:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PLAYZ TV LIVE ",
+          "url": "https://chatgpt.hereisman.net/playlist/61854/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https://chatgpt.hereisman.net/playlist/61854/load-playlist-multi?|Referer=https://gooz.aapmains.net"
+        }
+      ]
     },
     {
       "category": "Football",
       "title": "Norwich City vs Wrexham",
       "time": "🔴 TODAY · 08:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.55/hls/nssssAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.55/hls/nssssAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Football",
       "title": "Cardiff City vs Lincoln City",
       "time": "🔴 TODAY · 08:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.59/hls/tkkkAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.59/hls/tkkkAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Rugby",
