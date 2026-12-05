@@ -1,5 +1,5 @@
 {
-  "last_updated": "05/12/2026, 08:01:51 PM",
+  "last_updated": "05/12/2026, 08:07:00 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 57,
   "matches": [
@@ -393,7 +393,7 @@
       "is_today": true,
       "streams": [
         {
-          "name": "DAZN SPORTS - AQ",
+          "name": "DAZN SPORTS - AQ {Multi Audio}",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xgqkufxwxf/out/v1/1b2dbf7f19354f5195f7d2b7b9ecee8d/cenc.mpd",
           "type": "MPD",
           "key": "fdbe0ec9a888ee45c1f09aa879b482f1:375c0d322ecac293c3047cf693600c3f",
@@ -449,11 +449,18 @@
           "formatted_url": "https://y.kkkooora1.com/cdn/live3/master.m3u8|referer=https://26.shootinggames1.com/"
         },
         {
-          "name": "HD SERVER CN",
+          "name": "PLAYZ SERVER CN",
           "url": "https://live01-cn-ali.kdptepw.cn/live/92977782_tsc.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "type": "M3U8",
           "key": null,
           "formatted_url": "https://live01-cn-ali.kdptepw.cn/live/92977782_tsc.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
+        },
+        {
+          "name": "HD STREAM CN",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565656_gqzm.m3u8?auth_key=1796503880-0-0-3af2df40d18c9e7bdf3685d8fd04e052&token=b9a6a7b1e9c7c4eb&device=4&platform=rrty|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565656_gqzm.m3u8?auth_key=1796503880-0-0-3af2df40d18c9e7bdf3685d8fd04e052&token=b9a6a7b1e9c7c4eb&device=4&platform=rrty|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
         },
         {
           "name": "LOW SERVER",
