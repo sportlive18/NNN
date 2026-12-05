@@ -1,5 +1,5 @@
 {
-  "last_updated": "05/12/2026, 11:37:49 AM",
+  "last_updated": "05/12/2026, 11:43:13 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 115,
   "matches": [
@@ -595,21 +595,59 @@
       "title": "FC Goa vs Mumbai City FC",
       "time": "🔴 TODAY · 05:00 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SONYLIV PPV - AQ",
+          "url": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/v5breunnmj/out/v1/4754f79e69694f478310d1b7dec0364c/cenc.mpd",
+          "type": "MPD",
+          "key": "f539ce8d883c5300cc0dd4a424f2282c:b58213a232234085b125bbfd3599fe1f",
+          "formatted_url": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/v5breunnmj/out/v1/4754f79e69694f478310d1b7dec0364c/cenc.mpd?|drmScheme=clearkey&drmLicense=f539ce8d883c5300cc0dd4a424f2282c:b58213a232234085b125bbfd3599fe1f"
+        },
+        {
+          "name": "SONYLIV ENG - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796513673~acl=/*~id=48627635398342061640893478400200~hmac=03c87183803b40d9cc8be2abb9dc72d8a4dcef55205e25c2ad4ec65cb9dcdb58",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796513673~acl=/*~id=48627635398342061640893478400200~hmac=03c87183803b40d9cc8be2abb9dc72d8a4dcef55205e25c2ad4ec65cb9dcdb58"
+        },
+        {
+          "name": "SONYLIV HIN - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796513673~acl=/*~id=48627635398342061640893478400200~hmac=03c87183803b40d9cc8be2abb9dc72d8a4dcef55205e25c2ad4ec65cb9dcdb58",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796513673~acl=/*~id=48627635398342061640893478400200~hmac=03c87183803b40d9cc8be2abb9dc72d8a4dcef55205e25c2ad4ec65cb9dcdb58"
+        }
+      ]
     },
     {
       "category": "Football",
       "title": "1. FC Nürnberg vs VfL Bochum 1848",
       "time": "🔴 TODAY · 05:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "LOW SERVER",
+          "url": "http://193.47.62.41/hls/htttAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.41/hls/htttAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
+        }
+      ]
     },
     {
       "category": "Football",
       "title": "Karlsruher SC vs Holstein Kiel",
       "time": "🔴 TODAY · 05:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.41/hls/htttAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.41/hls/htttAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Football",
