@@ -1,5 +1,5 @@
 {
-  "last_updated": "05/12/2026, 01:27:45 PM",
+  "last_updated": "05/12/2026, 01:32:45 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 128,
   "matches": [
@@ -749,6 +749,20 @@
           "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8"
         },
         {
+          "name": "STAN SPORTS AQ (AUS) ",
+          "url": "https://awslive.stan.video/out/v1/live/live-8557288B/CENCxHD/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a5a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b13ff5b061a6b13f85307505f9c4017933c4a43be38ec9795e31c31190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178222f6f75742f76312f6c6976652f6c6976652d38353537323838422f43454e437848443a000111700058209a9571d33442d161a653688198157df642001693d264ef93a540ad66d26ce3fc",
+          "type": "MPD",
+          "key": "3837eec14cf2344b9b2eb5aaee5496a8:088034e3bafd7173e0e70e5aa8c44434",
+          "formatted_url": "https://awslive.stan.video/out/v1/live/live-8557288B/CENCxHD/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a5a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b13ff5b061a6b13f85307505f9c4017933c4a43be38ec9795e31c31190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178222f6f75742f76312f6c6976652f6c6976652d38353537323838422f43454e437848443a000111700058209a9571d33442d161a653688198157df642001693d264ef93a540ad66d26ce3fc?|drmScheme=clearkey&drmLicense=3837eec14cf2344b9b2eb5aaee5496a8:088034e3bafd7173e0e70e5aa8c44434"
+        },
+        {
+          "name": "STAN SPORTS 4K (AUS) ",
+          "url": "https://akalive.stan.video/out/v1/live/live-8557289B/CENCxHD/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a5a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b140b02061a6b1403fa07509e36f3a6412040e2baa6124db216d50c190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178222f6f75742f76312f6c6976652f6c6976652d38353537323839422f43454e437848443a000111700058202a976d06fe46509bb1dfbb3a4d70d03575c4e525793654d5c648d1c7f7b3abcc",
+          "type": "MPD",
+          "key": "3e9dcaeac4043afa9e9af3aef5410460:d807fda9050594286e1e970087f8093a",
+          "formatted_url": "https://akalive.stan.video/out/v1/live/live-8557289B/CENCxHD/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a5a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b140b02061a6b1403fa07509e36f3a6412040e2baa6124db216d50c190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178222f6f75742f76312f6c6976652f6c6976652d38353537323839422f43454e437848443a000111700058202a976d06fe46509bb1dfbb3a4d70d03575c4e525793654d5c648d1c7f7b3abcc?|drmScheme=clearkey&drmLicense=3e9dcaeac4043afa9e9af3aef5410460:d807fda9050594286e1e970087f8093a"
+        },
+        {
           "name": "TNT SPORTS HD",
           "url": "https://chatgpt.hereisman.net/playlist/61838/load-playlist-multi?|Referer=https://gooz.aapmains.net",
           "type": "DIRECT",
@@ -967,6 +981,20 @@
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
         },
         {
+          "name": "TAPMAD - AQ",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8|referer=https://tapmad.com/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8|referer=https://tapmad.com/"
+        },
+        {
+          "name": "TAPMAD S2 - AQ",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8|referer=https://tapmad.com/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8|referer=https://tapmad.com/"
+        },
+        {
           "name": "HD SERVER",
           "url": "https://chatgpt.hereisman.net/playlist/61840/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
           "type": "DIRECT",
@@ -982,10 +1010,10 @@
         },
         {
           "name": "FANCODE [IND]",
-          "url": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247714_english_251202/ad-drm-h264/master.mpd|user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&referer=https://fancode.com/",
+          "url": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247714_english_251202/ad-drm-h264/master.mpd",
           "type": "MPD",
-          "key": null,
-          "formatted_url": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247714_english_251202/ad-drm-h264/master.mpd|user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&referer=https://fancode.com/"
+          "key": "{\"keys\":[{\"k\":\"oyXV6PeK5g7KuEyG3-Rlyw\",\"kid\":\"g2wMYWQ4PS2LHpWJN6DPLA\",\"kty\":\"oct\"}],\"type\":\"temporary\"}",
+          "formatted_url": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247714_english_251202/ad-drm-h264/master.mpd?|drmScheme=clearkey&drmLicense={\"keys\":[{\"k\":\"oyXV6PeK5g7KuEyG3-Rlyw\",\"kid\":\"g2wMYWQ4PS2LHpWJN6DPLA\",\"kty\":\"oct\"}],\"type\":\"temporary\"}"
         }
       ]
     },
