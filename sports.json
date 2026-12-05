@@ -1,5 +1,5 @@
 {
-  "last_updated": "05/12/2026, 02:37:44 PM",
+  "last_updated": "05/12/2026, 02:42:44 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 127,
   "matches": [
@@ -1204,6 +1204,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tcytfo0rha/out/v1/251c364741054258a7fb90cc7f7f322e/cenc.mpd",
+          "type": "MPD",
+          "key": "74be7394259e9ab795790353c23b80a0:77cfe0140f954613725ea67ce583f316",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tcytfo0rha/out/v1/251c364741054258a7fb90cc7f7f322e/cenc.mpd?|drmScheme=clearkey&drmLicense=74be7394259e9ab795790353c23b80a0:77cfe0140f954613725ea67ce583f316"
+        },
+        {
           "name": "SD STREAM",
           "url": "http://193.47.62.41/hls/Q555AAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "type": "M3U8",
@@ -1246,6 +1253,13 @@
           "type": "MPD",
           "key": "40366c13cc360c049957ba328791b193:12ebcab5fb3816bf67a9c8d36ccf728a",
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/np2p3pgfad/out/v1/e3c8a4d71c1a44a09513f1b82effaed1/cenc.mpd?|drmScheme=clearkey&drmLicense=40366c13cc360c049957ba328791b193:12ebcab5fb3816bf67a9c8d36ccf728a"
+        },
+        {
+          "name": "SKY SPORT DE - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ubiowncrej/out/v1/def874d66d3b4dfa99c354ee7d0855c0/cenc.mpd",
+          "type": "MPD",
+          "key": "f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ubiowncrej/out/v1/def874d66d3b4dfa99c354ee7d0855c0/cenc.mpd?|drmScheme=clearkey&drmLicense=f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f"
         }
       ]
     },
