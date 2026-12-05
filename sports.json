@@ -1,7 +1,7 @@
 {
-  "last_updated": "05/12/2026, 07:31:34 PM",
+  "last_updated": "05/12/2026, 07:37:01 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 58,
+  "total": 57,
   "matches": [
     {
       "category": "Football",
@@ -139,14 +139,22 @@
       "title": "RC Strasbourg vs Lorient",
       "time": "🔴 TODAY · 01:15 AM",
       "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Saint-Étienne vs Nancy",
-      "time": "🔴 TODAY · 01:15 AM",
-      "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "beIN XTRA",
+          "url": "https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=hwQ5xTdvvKa3RjqhBJbFQQ&e=2095137026&scheme=https|user-agent=Mozilla",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=hwQ5xTdvvKa3RjqhBJbFQQ&e=2095137026&scheme=https|user-agent=Mozilla"
+        },
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.41/hls/AA444AAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.41/hls/AA444AAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Rugby",
@@ -181,6 +189,13 @@
           "type": "M3U8",
           "key": null,
           "formatted_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
+        },
+        {
+          "name": "BeIN Arabic HD",
+          "url": "https://y3.kkkooora1.com/cdn/live3/master.m3u8|referer=https://26.shootinggames1.com/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://y3.kkkooora1.com/cdn/live3/master.m3u8|referer=https://26.shootinggames1.com/"
         }
       ]
     },
@@ -224,6 +239,13 @@
           "type": "M3U8",
           "key": null,
           "formatted_url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8"
+        },
+        {
+          "name": "BeIN Arabic HD",
+          "url": "https://y.kkkooora1.com/cdn/live3/master.m3u8|referer=https://26.shootinggames1.com/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://y.kkkooora1.com/cdn/live3/master.m3u8|referer=https://26.shootinggames1.com/"
         }
       ]
     },
@@ -269,7 +291,15 @@
       "title": "Pittsburgh Penguins vs New Jersey Devils",
       "time": "🔴 TODAY · 01:30 AM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PlayZTV Live",
+          "url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61893\\/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61893\\/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Football",
