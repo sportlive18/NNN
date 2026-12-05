@@ -1,5 +1,5 @@
 {
-  "last_updated": "05/12/2026, 01:32:45 PM",
+  "last_updated": "05/12/2026, 01:37:38 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 128,
   "matches": [
@@ -1216,7 +1216,15 @@
       "title": "Manchester United vs Coventry City",
       "time": "🔴 TODAY · 08:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SETANTA SPORTS RU AQ ",
+          "url": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -1237,7 +1245,15 @@
       "title": "Bournemouth vs Hull City",
       "time": "🔴 TODAY · 08:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SETANTA SPORTS RU AQ ",
+          "url": "https://hoast-plm.shop/playztv/links.php?id=setanta-kz.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=setanta-kz.m3u8"
+        }
+      ]
     },
     {
       "category": "Football",
