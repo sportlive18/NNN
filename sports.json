@@ -1,7 +1,7 @@
 {
-  "last_updated": "05/12/2026, 05:47:49 PM",
+  "last_updated": "05/12/2026, 05:52:52 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 111,
+  "total": 124,
   "matches": [
     {
       "category": "Football",
@@ -375,13 +375,6 @@
           "formatted_url": "https://pl.playlist6.space/playlist/61822/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
         }
       ]
-    },
-    {
-      "category": "Basketball",
-      "title": "Dallas Mavericks vs San Antonio Spurs",
-      "time": "🔴 TODAY · 08:00 AM",
-      "is_today": true,
-      "streams": []
     },
     {
       "category": "Cricket",
@@ -2187,6 +2180,20 @@
       ]
     },
     {
+      "category": "Hockey",
+      "title": "Montréal Canadiens vs Florida Panthers",
+      "time": "🔴 TODAY · 11:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Boston Bruins vs Detroit Red Wings",
+      "time": "🔴 TODAY · 11:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
       "category": "Football",
       "title": "AZ Alkmaar vs PSV Eindhoven",
       "time": "06/12/2026 · 12:30 AM",
@@ -2204,6 +2211,13 @@
     {
       "category": "Football",
       "title": "Al Ahli Tripoli vs AS FAR Rabat",
+      "time": "06/12/2026 · 12:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Nashville Predators vs Columbus Blue Jackets",
       "time": "06/12/2026 · 12:30 AM",
       "is_today": false,
       "streams": []
@@ -2398,9 +2412,51 @@
       ]
     },
     {
+      "category": "Hockey",
+      "title": "Pittsburgh Penguins vs New Jersey Devils",
+      "time": "06/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
       "category": "Football",
       "title": "Sporting Braga vs FC Arouca",
       "time": "06/12/2026 · 02:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Calgary Flames vs Washington Capitals",
+      "time": "06/12/2026 · 02:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Vegas Golden Knights vs Winnipeg Jets",
+      "time": "06/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Carolina Hurricanes vs Toronto Maple Leafs",
+      "time": "06/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Ottawa Senators vs Tampa Bay Lightning",
+      "time": "06/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "New York Rangers vs Colorado Avalanche",
+      "time": "06/12/2026 · 05:30 AM",
       "is_today": false,
       "streams": []
     },
@@ -2420,6 +2476,20 @@
       ]
     },
     {
+      "category": "Basketball",
+      "title": "Detroit Pistons vs Boston Celtics",
+      "time": "06/12/2026 · 06:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Minnesota Wild vs Philadelphia Flyers",
+      "time": "06/12/2026 · 06:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
       "category": "Football",
       "title": "Wellington Phoenix vs Adelaide United",
       "time": "06/12/2026 · 07:30 AM",
@@ -2437,6 +2507,27 @@
     {
       "category": "Football",
       "title": "Cruz Azul vs CD Toluca",
+      "time": "06/12/2026 · 08:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Portland Trail Blazers vs Memphis Grizzlies",
+      "time": "06/12/2026 · 08:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Vancouver Canucks vs Dallas Stars",
+      "time": "06/12/2026 · 08:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Los Angeles Kings vs Utah Mammoth",
       "time": "06/12/2026 · 08:30 AM",
       "is_today": false,
       "streams": []
