@@ -1,5 +1,5 @@
 {
-  "last_updated": "05/12/2026, 02:17:41 PM",
+  "last_updated": "05/12/2026, 02:22:44 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 127,
   "matches": [
@@ -1148,10 +1148,10 @@
       "streams": [
         {
           "name": "WILLOW - AQ",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rxwrzbqvhd/out/v1/658390730ffa4c1eba07eb1bb42a2e5a/cenc.mpd",
+          "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/akbjp9zrv1/out/v1/0ce8f3f5ae754fc788f76e4426fb5ae9/cenc.mpd",
           "type": "MPD",
-          "key": "cae87571dc1c5934c75f2babf333a4cb:14a5c4d6d3539c2cfe24cf498b9da4b6",
-          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rxwrzbqvhd/out/v1/658390730ffa4c1eba07eb1bb42a2e5a/cenc.mpd?|drmScheme=clearkey&drmLicense=cae87571dc1c5934c75f2babf333a4cb:14a5c4d6d3539c2cfe24cf498b9da4b6"
+          "key": "dd92bce775a85a38a6b48f79f0f25890:4c33db536d4c230a7e8127994ce8561b",
+          "formatted_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/akbjp9zrv1/out/v1/0ce8f3f5ae754fc788f76e4426fb5ae9/cenc.mpd?|drmScheme=clearkey&drmLicense=dd92bce775a85a38a6b48f79f0f25890:4c33db536d4c230a7e8127994ce8561b"
         },
         {
           "name": "FANCODE - AQ",
@@ -1190,10 +1190,10 @@
         },
         {
           "name": "FANCODE [IND]",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4251066_english_hls_4c344897481406_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251067_english_hls_2970bc51d028590_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
           "type": "M3U8",
           "key": null,
-          "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251066_english_hls_4c344897481406_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
+          "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251067_english_hls_2970bc51d028590_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
         }
       ]
     },
@@ -1202,14 +1202,30 @@
       "title": "1. FC Union Berlin vs Hamburger SV",
       "time": "🔴 TODAY · 08:00 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.41/hls/Q555AAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.41/hls/Q555AAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Football",
       "title": "SC Freiburg vs TSG Hoffenheim",
       "time": "🔴 TODAY · 08:00 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PlayZTV Live",
+          "url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61847\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61847\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -1223,7 +1239,15 @@
       "title": "RB Leipzig vs 1. FSV Mainz 05",
       "time": "🔴 TODAY · 08:00 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PEACOCK - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w7t5cub6o9/out/v1/3220eb45bdb34b1e907d32677b5f5412/cenc.mpd",
+          "type": "MPD",
+          "key": "17320ded9e99c85e4a2db3754effc6c9:9c985ae7e2e99b77b148ca6c26fb3e31",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w7t5cub6o9/out/v1/3220eb45bdb34b1e907d32677b5f5412/cenc.mpd?|drmScheme=clearkey&drmLicense=17320ded9e99c85e4a2db3754effc6c9:9c985ae7e2e99b77b148ca6c26fb3e31"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -1237,14 +1261,30 @@
       "title": "Al-Riyadh vs Al-Hazem",
       "time": "🔴 TODAY · 08:10 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.41/hls/Q555AAAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.41/hls/Q555AAAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Football",
       "title": "Portsmouth vs West Bromwich Albion",
       "time": "🔴 TODAY · 08:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.44/hls/spppAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.44/hls/spppAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -1252,6 +1292,13 @@
       "time": "🔴 TODAY · 08:30 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "PlayZ TV Live",
+          "url": "https://live-pull.aisports.mobi/moviebox/device01/playlist.m3u8?sign=39b7a402b70985798cb02756a45c43c6&t=1796459660|referer=https://sportslivenow.top/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live-pull.aisports.mobi/moviebox/device01/playlist.m3u8?sign=39b7a402b70985798cb02756a45c43c6&t=1796459660|referer=https://sportslivenow.top/"
+        },
         {
           "name": "SETANTA SPORTS RU AQ ",
           "url": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8",
