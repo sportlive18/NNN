@@ -1,7 +1,7 @@
 {
-  "last_updated": "05/12/2026, 08:03:55 AM",
+  "last_updated": "05/12/2026, 08:08:55 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 111,
+  "total": 114,
   "matches": [
     {
       "category": "Football",
@@ -425,6 +425,13 @@
           "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4250426_english_hls_755ab186bb6096_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
         }
       ]
+    },
+    {
+      "category": "Football",
+      "title": "Western Sydney Wanderers vs Perth Glory",
+      "time": "🔴 TODAY · 02:10 PM",
+      "is_today": true,
+      "streams": []
     },
     {
       "category": "Motorsport",
@@ -1177,8 +1184,22 @@
     },
     {
       "category": "Football",
+      "title": "Wellington Phoenix vs Adelaide United",
+      "time": "06/12/2026 · 07:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
       "title": "Cruz Azul vs CD Toluca",
       "time": "06/12/2026 · 08:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Sydney FC vs Melbourne Victory",
+      "time": "06/12/2026 · 11:30 AM",
       "is_today": false,
       "streams": []
     },
