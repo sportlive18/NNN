@@ -1,5 +1,5 @@
 {
-  "last_updated": "05/12/2026, 05:52:52 PM",
+  "last_updated": "05/12/2026, 05:57:54 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 124,
   "matches": [
@@ -1596,6 +1596,13 @@
           "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd??|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
         },
         {
+          "name": "SONYLIV PPV - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/p8f9gx285e/out/v1/d898566de2774640a5eceb98668b8d30/cenc.mpd",
+          "type": "MPD",
+          "key": "bc7db16dc62e0d90ebd24a234656e9ec:05470a55ce999f4c70f3332712ca46eb",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/p8f9gx285e/out/v1/d898566de2774640a5eceb98668b8d30/cenc.mpd?|drmScheme=clearkey&drmLicense=bc7db16dc62e0d90ebd24a234656e9ec:05470a55ce999f4c70f3332712ca46eb"
+        },
+        {
           "name": "PlayZTV Live",
           "url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61845\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
           "type": "DIRECT",
@@ -1636,6 +1643,41 @@
           "type": "M3U8",
           "key": null,
           "formatted_url": "http://193.47.62.41/hls/frfrfr.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        },
+        {
+          "name": "SONYLIV ENG - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796536125~acl=/*~id=03113850633199755305078520848518~hmac=57cc63df063be3fb132d1b50f03c674c3a67ec689692ef33ccfe228ec80a852b",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796536125~acl=/*~id=03113850633199755305078520848518~hmac=57cc63df063be3fb132d1b50f03c674c3a67ec689692ef33ccfe228ec80a852b"
+        },
+        {
+          "name": "SONYLIV HIN - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796536125~acl=/*~id=03113850633199755305078520848518~hmac=57cc63df063be3fb132d1b50f03c674c3a67ec689692ef33ccfe228ec80a852b",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796536125~acl=/*~id=03113850633199755305078520848518~hmac=57cc63df063be3fb132d1b50f03c674c3a67ec689692ef33ccfe228ec80a852b"
+        },
+        {
+          "name": "SONYLIV TAM - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796536125~acl=/*~id=03113850633199755305078520848518~hmac=57cc63df063be3fb132d1b50f03c674c3a67ec689692ef33ccfe228ec80a852b",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796536125~acl=/*~id=03113850633199755305078520848518~hmac=57cc63df063be3fb132d1b50f03c674c3a67ec689692ef33ccfe228ec80a852b"
+        },
+        {
+          "name": "SONYLIV TEL - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796536125~acl=/*~id=03113850633199755305078520848518~hmac=57cc63df063be3fb132d1b50f03c674c3a67ec689692ef33ccfe228ec80a852b",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796536125~acl=/*~id=03113850633199755305078520848518~hmac=57cc63df063be3fb132d1b50f03c674c3a67ec689692ef33ccfe228ec80a852b"
+        },
+        {
+          "name": "SONYLIV KAN - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796536125~acl=/*~id=03113850633199755305078520848518~hmac=57cc63df063be3fb132d1b50f03c674c3a67ec689692ef33ccfe228ec80a852b",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796536125~acl=/*~id=03113850633199755305078520848518~hmac=57cc63df063be3fb132d1b50f03c674c3a67ec689692ef33ccfe228ec80a852b"
         }
       ]
     },
@@ -1955,6 +1997,13 @@
           "formatted_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
         },
         {
+          "name": "STAN SPORTS AQ (AUS) ",
+          "url": "https://akalive.stan.video/out/v1/live/live-8557296C/CENCxHD/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a5a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b1453b2061a6b144caa0750a9b8764869ec498597e96fccf4684942190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178222f6f75742f76312f6c6976652f6c6976652d38353537323936432f43454e437848443a000111700058202c28a5b4ad5f2383b548c1ae8905663ed292ed2c75cea9b09895cc4888ae5247",
+          "type": "MPD",
+          "key": "9e633d74da3a37d9ab50acf6dc633455:1fc464acfc5456f22cffc6dc1ee360db",
+          "formatted_url": "https://akalive.stan.video/out/v1/live/live-8557296C/CENCxHD/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a5a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b1453b2061a6b144caa0750a9b8764869ec498597e96fccf4684942190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178222f6f75742f76312f6c6976652f6c6976652d38353537323936432f43454e437848443a000111700058202c28a5b4ad5f2383b548c1ae8905663ed292ed2c75cea9b09895cc4888ae5247?|drmScheme=clearkey&drmLicense=9e633d74da3a37d9ab50acf6dc633455:1fc464acfc5456f22cffc6dc1ee360db"
+        },
+        {
           "name": "HD SERVER",
           "url": "https://chatgpt.hereisman.net/playlist/61871/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
           "type": "DIRECT",
@@ -2121,10 +2170,10 @@
         },
         {
           "name": "STAN SPORTS AQ (AUS) ",
-          "url": "https://fastlylive.stan.video/out/v1/live/live-7472580B/CENCxALL/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b1320a1061a6b13199907503b2b7ee7a0144fa19b44128bf451a8e1190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d37343732353830422f43454e4378414c4c3a0001117000582034d640977774b8bea724d695ab6fc039de0c9f05daea8edd0300c1eefa03845f",
+          "url": "https://awslive.stan.video/out/v1/live/live-7472606B/CENCxALL/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b145169061a6b144a610750063bcd52b4f844cf957cb03b4aacd866190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d37343732363036422f43454e4378414c4c3a00011170005820320d1901989e0931ec7eb6952d3b73b80ae6212b8e88e3797ce56d415d78885d",
           "type": "MPD",
-          "key": "61bfe4de64ac3486a9bbec2d5cc07c37:f49c50669f419c2b3d5f0f26c338add7",
-          "formatted_url": "https://fastlylive.stan.video/out/v1/live/live-7472580B/CENCxALL/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b1320a1061a6b13199907503b2b7ee7a0144fa19b44128bf451a8e1190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d37343732353830422f43454e4378414c4c3a0001117000582034d640977774b8bea724d695ab6fc039de0c9f05daea8edd0300c1eefa03845f?|drmScheme=clearkey&drmLicense=61bfe4de64ac3486a9bbec2d5cc07c37:f49c50669f419c2b3d5f0f26c338add7"
+          "key": "be2a8609e33e35e7b76f40d4bca4714c:355eb30bedd38cbadec706fb0b37480f",
+          "formatted_url": "https://awslive.stan.video/out/v1/live/live-7472606B/CENCxALL/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b145169061a6b144a610750063bcd52b4f844cf957cb03b4aacd866190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d37343732363036422f43454e4378414c4c3a00011170005820320d1901989e0931ec7eb6952d3b73b80ae6212b8e88e3797ce56d415d78885d?|drmScheme=clearkey&drmLicense=be2a8609e33e35e7b76f40d4bca4714c:355eb30bedd38cbadec706fb0b37480f"
         }
       ]
     },
@@ -2164,18 +2213,18 @@
       "is_today": true,
       "streams": [
         {
-          "name": "D SPORTS - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "type": "MPD",
-          "key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
-        },
-        {
           "name": "beIN SPORTS - AQ",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "type": "MPD",
           "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
           "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "name": "D SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "type": "MPD",
+          "key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
         }
       ]
     },
@@ -2184,7 +2233,15 @@
       "title": "Montréal Canadiens vs Florida Panthers",
       "time": "🔴 TODAY · 11:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PlayZTV Live",
+          "url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61880\\/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61880\\/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Hockey",
