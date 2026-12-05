@@ -1,5 +1,5 @@
 {
-  "last_updated": "05/12/2026, 04:37:43 PM",
+  "last_updated": "05/12/2026, 04:43:06 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 123,
   "matches": [
@@ -1927,6 +1927,20 @@
           "type": "M3U8",
           "key": null,
           "formatted_url": "https://ppromaxsimo.publicvm.com/my/111/index.m3u8|referer=https://003blogssimo.blogspot.com/"
+        },
+        {
+          "name": "HD SERVER",
+          "url": "https://live01-cn-ali.kdptepw.cn/live/57112606_tsc.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live01-cn-ali.kdptepw.cn/live/57112606_tsc.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
+        },
+        {
+          "name": "PLAYZ TV HD ",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558616_gqzm.m3u8?auth_key=1796491592-0-0-36d9ebfa8b04aa5d9eca39b0b83813c3&token=66ad6fec3a025b3e&device=4&platform=rrty",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558616_gqzm.m3u8?auth_key=1796491592-0-0-36d9ebfa8b04aa5d9eca39b0b83813c3&token=66ad6fec3a025b3e&device=4&platform=rrty"
         },
         {
           "name": "SD STREAM ",
