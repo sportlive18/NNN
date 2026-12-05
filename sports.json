@@ -1,5 +1,5 @@
 {
-  "last_updated": "05/12/2026, 04:32:46 PM",
+  "last_updated": "05/12/2026, 04:37:43 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 123,
   "matches": [
@@ -1908,7 +1908,7 @@
           "formatted_url": "https://chatgpt.hereisman.net/playlist/61852/load-playlist-multi?|Referer=https://gooz.aapmains.net"
         },
         {
-          "name": "BeIN Arabic HD",
+          "name": "BeIN Arabic",
           "url": "https://y.kkkooora1.com/cdn/live3/master.m3u8|referer=https://26.shootinggames1.com/",
           "type": "M3U8",
           "key": null,
@@ -1920,6 +1920,13 @@
           "type": "M3U8",
           "key": null,
           "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8"
+        },
+        {
+          "name": "BeIN Arabic SD",
+          "url": "https://ppromaxsimo.publicvm.com/my/111/index.m3u8|referer=https://003blogssimo.blogspot.com/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://ppromaxsimo.publicvm.com/my/111/index.m3u8|referer=https://003blogssimo.blogspot.com/"
         },
         {
           "name": "SD STREAM ",
