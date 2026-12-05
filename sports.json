@@ -1,7 +1,7 @@
 {
-  "last_updated": "05/12/2026, 02:42:44 PM",
+  "last_updated": "05/12/2026, 02:47:36 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 127,
+  "total": 126,
   "matches": [
     {
       "category": "Football",
@@ -1211,11 +1211,32 @@
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tcytfo0rha/out/v1/251c364741054258a7fb90cc7f7f322e/cenc.mpd?|drmScheme=clearkey&drmLicense=74be7394259e9ab795790353c23b80a0:77cfe0140f954613725ea67ce583f316"
         },
         {
+          "name": "PEACOCK - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ftw30cx1pz/out/v1/dbe269ed2f664a3caa5092ce4266ab3c/cenc.mpd",
+          "type": "MPD",
+          "key": "3dd8623f74d78fe739233797027f7c57:af9fe5bae5eb31bebdd824697d2db38a",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ftw30cx1pz/out/v1/dbe269ed2f664a3caa5092ce4266ab3c/cenc.mpd?|drmScheme=clearkey&drmLicense=3dd8623f74d78fe739233797027f7c57:af9fe5bae5eb31bebdd824697d2db38a"
+        },
+        {
+          "name": "SKY SPORT DE - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uvs2xhdiej/out/v1/433bf6d117f7498bbec46459d95e4856/cenc.mpd",
+          "type": "MPD",
+          "key": "eb5d2d0b9a495fd6d6e3564017b4114c:e6c14d3d9c6b4f3933991cb90324f1da",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uvs2xhdiej/out/v1/433bf6d117f7498bbec46459d95e4856/cenc.mpd?|drmScheme=clearkey&drmLicense=eb5d2d0b9a495fd6d6e3564017b4114c:e6c14d3d9c6b4f3933991cb90324f1da"
+        },
+        {
           "name": "SD STREAM",
           "url": "http://193.47.62.41/hls/Q555AAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "type": "M3U8",
           "key": null,
           "formatted_url": "http://193.47.62.41/hls/Q555AAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        },
+        {
+          "name": "LOW SERVER",
+          "url": "http://193.47.62.41/hls/Q555AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.41/hls/Q555AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
         }
       ]
     },
@@ -1233,11 +1254,32 @@
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttwokh61j9/out/v1/fe4d484461d0423cbe6218f01613620f/cenc.mpd?|drmScheme=clearkey&drmLicense=d3163dd3cdab3068fc321e84785352e0:0a9fa03c5f7556428c3c8c3ed980d063"
         },
         {
+          "name": "SKY SPORT DE - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w1ad3vckry/out/v1/33ce68a8d21949da84e49f2695e51980/cenc.mpd",
+          "type": "MPD",
+          "key": "5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w1ad3vckry/out/v1/33ce68a8d21949da84e49f2695e51980/cenc.mpd?|drmScheme=clearkey&drmLicense=5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966"
+        },
+        {
+          "name": "PEACOCK - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/olorglirkp/out/v1/ad21dcce029840caaf361265e6f7fa09/cenc.mpd",
+          "type": "MPD",
+          "key": "1ae99d0e99c9624e5061ab0ed45c5fab:c3feef37aedddcb88c3656dbfe6e6fb6",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/olorglirkp/out/v1/ad21dcce029840caaf361265e6f7fa09/cenc.mpd?|drmScheme=clearkey&drmLicense=1ae99d0e99c9624e5061ab0ed45c5fab:c3feef37aedddcb88c3656dbfe6e6fb6"
+        },
+        {
           "name": "PlayZTV Live",
           "url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61847\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
           "type": "DIRECT",
           "key": null,
           "formatted_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61847\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
+        {
+          "name": "LOW SERVER",
+          "url": "http://193.47.62.41/hls/Q555AA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.41/hls/Q555AA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
         }
       ]
     },
@@ -1297,6 +1339,13 @@
           "type": "MPD",
           "key": "7323c8bf49efe20e972bf54a0592fdce:fbcff82e23e12d72df471e9768b04881",
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vt6hqxo7q8/out/v1/99c686b6d5f541d88d3ae11aaf245ff2/cenc.mpd?|drmScheme=clearkey&drmLicense=7323c8bf49efe20e972bf54a0592fdce:fbcff82e23e12d72df471e9768b04881"
+        },
+        {
+          "name": "SKY SPORT DE - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "type": "MPD",
+          "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd?|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
         }
       ]
     },
@@ -1405,13 +1454,6 @@
     {
       "category": "Football",
       "title": "Celtic vs St. Johnstone",
-      "time": "🔴 TODAY · 08:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Motherwell vs Kilmarnock",
       "time": "🔴 TODAY · 08:30 PM",
       "is_today": true,
       "streams": []
