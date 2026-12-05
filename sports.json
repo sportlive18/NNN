@@ -1,7 +1,7 @@
 {
-  "last_updated": "05/12/2026, 06:37:43 AM",
+  "last_updated": "05/12/2026, 06:42:40 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 126,
+  "total": 113,
   "matches": [
     {
       "category": "Football",
@@ -113,56 +113,6 @@
     },
     {
       "category": "Football",
-      "title": "Wimborne Town vs Bradford City",
-      "time": "🔴 TODAY · 01:00 AM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "TNT SPORTS - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "type": "MPD",
-          "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "name": "NOVA SPORT CZ AQ ",
-          "url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
-          "type": "MPD",
-          "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-          "formatted_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "name": "PlayZTV Live",
-          "url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61796\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61796\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "TAPMAD - AQ",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-        },
-        {
-          "name": "STAN SPORTS AQ (AUS) ",
-          "url": "https://akalive.stan.video/out/v1/live/live-8625316B/CENCxHD/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a5a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b131c0c061a6b13150407506d382f454ea74186bbe5326a6da6de06190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178222f6f75742f76312f6c6976652f6c6976652d38363235333136422f43454e437848443a00011170005820ea735103ee8dc29bf7f144bdf4592aa8f1cd7e720451c21fb8b94e2cf1f979f8",
-          "type": "MPD",
-          "key": "eaf67b8ac4863730ae71aa3a59f86000:a50bd47982d2f8b554ecb7257edc920a",
-          "formatted_url": "https://akalive.stan.video/out/v1/live/live-8625316B/CENCxHD/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a5a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b131c0c061a6b13150407506d382f454ea74186bbe5326a6da6de06190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178222f6f75742f76312f6c6976652f6c6976652d38363235333136422f43454e437848443a00011170005820ea735103ee8dc29bf7f144bdf4592aa8f1cd7e720451c21fb8b94e2cf1f979f8?|drmScheme=clearkey&drmLicense=eaf67b8ac4863730ae71aa3a59f86000:a50bd47982d2f8b554ecb7257edc920a"
-        },
-        {
-          "name": "SD STREAM",
-          "url": "http://193.47.62.50/hls/D888QQAAQQQQA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.50/hls/D888QQAAQQQQA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        }
-      ]
-    },
-    {
-      "category": "Football",
       "title": "Toulouse vs Paris Saint-Germain",
       "time": "🔴 TODAY · 01:15 AM",
       "is_today": true,
@@ -229,21 +179,6 @@
           "type": "DIRECT",
           "key": null,
           "formatted_url": "https://chatgpt.hereisman.net/playlist/61795/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "Wycombe Wanderers vs Milton Keynes Dons",
-      "time": "🔴 TODAY · 01:15 AM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "SD STREAM",
-          "url": "http://193.47.62.41/hls/HUUUAAAQAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.41/hls/HUUUAAAQAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
         }
       ]
     },
@@ -911,35 +846,7 @@
     },
     {
       "category": "Football",
-      "title": "Chesterfield vs Cheltenham Town",
-      "time": "🔴 TODAY · 08:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Grimsby Town vs Oldham Athletic",
-      "time": "🔴 TODAY · 08:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "York City vs Carlisle United",
-      "time": "🔴 TODAY · 08:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
       "title": "Bournemouth vs Hull City",
-      "time": "🔴 TODAY · 08:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Reading vs Stockport County",
       "time": "🔴 TODAY · 08:30 PM",
       "is_today": true,
       "streams": []
@@ -988,56 +895,7 @@
     },
     {
       "category": "Football",
-      "title": "Colchester United vs Mansfield Town",
-      "time": "🔴 TODAY · 08:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Port Vale vs Leyton Orient",
-      "time": "🔴 TODAY · 08:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
       "title": "Stoke City vs Queens Park Rangers",
-      "time": "🔴 TODAY · 08:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Wigan Athletic vs Barnsley",
-      "time": "🔴 TODAY · 08:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Rochdale vs Newport County",
-      "time": "🔴 TODAY · 08:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Exeter City vs Stevenage",
-      "time": "🔴 TODAY · 08:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Rotherham United vs Bristol Rovers",
-      "time": "🔴 TODAY · 08:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Shrewsbury Town vs Burton Albion",
       "time": "🔴 TODAY · 08:30 PM",
       "is_today": true,
       "streams": []
@@ -1160,7 +1018,15 @@
       "title": "Dover Athletic vs Leicester City",
       "time": "🔴 TODAY · 10:45 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "TNT SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "type": "MPD",
+          "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd?|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -1393,7 +1259,15 @@
       "title": "Salisbury vs Blackpool",
       "time": "06/12/2026 · 05:45 PM",
       "is_today": false,
-      "streams": []
+      "streams": [
+        {
+          "name": "TNT SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "type": "MPD",
+          "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd?|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+        }
+      ]
     },
     {
       "category": "Football",
