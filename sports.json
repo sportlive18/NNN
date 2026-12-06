@@ -1,5 +1,5 @@
 {
-  "last_updated": "06/12/2026, 05:16:41 AM",
+  "last_updated": "06/12/2026, 05:21:51 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 81,
   "matches": [
@@ -451,6 +451,13 @@
       "time": "🔴 TODAY · 08:30 AM",
       "is_today": true,
       "streams": [
+        {
+          "name": "PRIME VIDEO AQ ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jtgpfkqoxm/out/v1/138fa30d7dee480592a097faa4054d2c/cenc.mpd",
+          "type": "MPD",
+          "key": "2cd11f71de5ac0850c5ccd2e422c33cd:e2c066cf7997c0d03108d00fd28bb5c6",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jtgpfkqoxm/out/v1/138fa30d7dee480592a097faa4054d2c/cenc.mpd?|drmScheme=clearkey&drmLicense=2cd11f71de5ac0850c5ccd2e422c33cd:e2c066cf7997c0d03108d00fd28bb5c6"
+        },
         {
           "name": "PlayZTV Live",
           "url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61939\\/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
