@@ -1,5 +1,5 @@
 {
-  "last_updated": "06/12/2026, 06:06:39 PM",
+  "last_updated": "06/12/2026, 06:12:12 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 72,
   "matches": [
@@ -957,6 +957,13 @@
       "time": "🔴 TODAY · 11:30 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vh3rjm1cwm/out/v1/f2a2e3718d9447bca676f3c1ae9e4bc9/cenc.mpd",
+          "type": "MPD",
+          "key": "7cdf2b018c06199b4689a212162b0629:40c315c958dd6c962a7d325817d9d74d",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vh3rjm1cwm/out/v1/f2a2e3718d9447bca676f3c1ae9e4bc9/cenc.mpd?|drmScheme=clearkey&drmLicense=7cdf2b018c06199b4689a212162b0629:40c315c958dd6c962a7d325817d9d74d"
+        },
         {
           "name": "TSN SPORTS - AQ",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
