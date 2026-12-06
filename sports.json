@@ -1,7 +1,7 @@
 {
-  "last_updated": "06/12/2026, 06:36:48 PM",
+  "last_updated": "06/12/2026, 06:42:02 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 66,
+  "total": 89,
   "matches": [
     {
       "category": "Football",
@@ -662,6 +662,104 @@
       "streams": []
     },
     {
+      "category": "Football",
+      "title": "Barcelona U19 vs Manchester City U19",
+      "time": "08/12/2026 · 04:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Aston Villa U19 vs Paris Saint-Germain U19",
+      "time": "08/12/2026 · 07:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Al-Hussein Irbid vs Al Seeb SC",
+      "time": "08/12/2026 · 09:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Al-Shorta vs East Bengal FC",
+      "time": "08/12/2026 · 09:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Al-Gharafa vs Al-Nassr",
+      "time": "08/12/2026 · 09:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Viking FK vs Feyenoord",
+      "time": "08/12/2026 · 11:15 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Villarreal vs Sabah FK",
+      "time": "08/12/2026 · 11:15 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "AS Roma vs Sporting CP",
+      "time": "09/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "FC Barcelona vs Manchester City",
+      "time": "09/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "AEK Athens vs Galatasaray",
+      "time": "09/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Aston Villa vs Paris Saint-Germain",
+      "time": "09/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "SSC Napoli vs Club Brugge KV",
+      "time": "09/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "FC Bayern München vs SK Slavia Praha",
+      "time": "09/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Manchester United vs RB Leipzig",
+      "time": "09/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
       "category": "Cricket",
       "title": "West Indies Women vs Pakistan Women",
       "time": "09/12/2026 · 04:00 AM",
@@ -715,6 +813,69 @@
       "category": "Cricket",
       "title": "South Africa Women vs India Women",
       "time": "09/12/2026 · 01:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "ŠK Slovan Bratislava vs Shakhtar Donetsk",
+      "time": "09/12/2026 · 11:15 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Real Betis vs Como",
+      "time": "09/12/2026 · 11:15 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "RC Lens vs Bodø/Glimt",
+      "time": "10/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "LASK vs Fenerbahçe",
+      "time": "10/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Arsenal vs Real Madrid",
+      "time": "10/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "PSV Eindhoven vs Atlético Madrid",
+      "time": "10/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Borussia Dortmund vs Inter",
+      "time": "10/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "VfB Stuttgart vs LOSC Lille",
+      "time": "10/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Liverpool FC vs FC Porto",
+      "time": "10/12/2026 · 01:30 AM",
       "is_today": false,
       "streams": []
     },
