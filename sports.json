@@ -1,7 +1,7 @@
 {
-  "last_updated": "06/12/2026, 09:36:58 PM",
+  "last_updated": "06/12/2026, 09:42:22 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 89,
+  "total": 91,
   "matches": [
     {
       "category": "Football",
@@ -326,6 +326,13 @@
           "type": "MPD",
           "key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
           "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd?|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "name": "SKY TOP EVENT DE AQ ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "type": "MPD",
+          "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
         }
       ]
     },
@@ -350,6 +357,13 @@
           "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd?|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
         }
       ]
+    },
+    {
+      "category": "Football",
+      "title": "River Plate vs CA Independiente",
+      "time": "🔴 TODAY · 03:30 AM",
+      "is_today": true,
+      "streams": []
     },
     {
       "category": "Basketball",
@@ -440,6 +454,13 @@
     {
       "category": "Hockey",
       "title": "Seattle Kraken vs Buffalo Sabres",
+      "time": "🔴 TODAY · 06:30 AM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Rosario Central vs Boca Juniors",
       "time": "🔴 TODAY · 06:30 AM",
       "is_today": true,
       "streams": []
