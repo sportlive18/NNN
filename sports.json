@@ -1,5 +1,5 @@
 {
-  "last_updated": "06/12/2026, 03:31:50 PM",
+  "last_updated": "06/12/2026, 03:37:05 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 70,
   "matches": [
@@ -293,15 +293,7 @@
       "title": "Celta Fortuna vs Mallorca",
       "time": "🔴 TODAY · 06:30 PM",
       "is_today": true,
-      "streams": [
-        {
-          "name": "PlayZ TV Live",
-          "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-          "type": "MPD",
-          "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
-          "formatted_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd?|drmScheme=clearkey&drmLicense=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
-        }
-      ]
+      "streams": []
     },
     {
       "category": "Football",
