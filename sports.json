@@ -1,5 +1,5 @@
 {
-  "last_updated": "06/12/2026, 02:37:02 PM",
+  "last_updated": "06/12/2026, 02:42:19 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 72,
   "matches": [
@@ -9,6 +9,13 @@
       "time": "🔴 TODAY · 03:30 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "WILLOW - AQ",
+          "url": "https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/wu46ey9qnz/out/v1/85559f0b8cf54ecfb70c2eba6deca944/cenc.mpd",
+          "type": "MPD",
+          "key": "f572e0a61cc9390f4ba8a8f734a5a0ec:e542014579843f2f24689c77631278a8",
+          "formatted_url": "https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/wu46ey9qnz/out/v1/85559f0b8cf54ecfb70c2eba6deca944/cenc.mpd?|drmScheme=clearkey&drmLicense=f572e0a61cc9390f4ba8a8f734a5a0ec:e542014579843f2f24689c77631278a8"
+        },
         {
           "name": "WILLOW - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4jcovi7lxe/out/v1/4b0a4aedcfcb433588fd5aa7dad0a1ac/cenc.mpd",
@@ -60,10 +67,10 @@
         },
         {
           "name": "FANCODE [IND]",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4251067_english_hls_2970bc51d028590_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251069_english_hls_6f109413f571623_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
           "type": "M3U8",
           "key": null,
-          "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251067_english_hls_2970bc51d028590_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
+          "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251069_english_hls_6f109413f571623_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
         }
       ]
     },
