@@ -1,7 +1,7 @@
 {
-  "last_updated": "06/12/2026, 10:46:57 AM",
+  "last_updated": "06/12/2026, 10:52:01 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 93,
+  "total": 78,
   "matches": [
     {
       "category": "Snooker",
@@ -1095,62 +1095,6 @@
       "streams": []
     },
     {
-      "category": "American Football",
-      "title": "New Orleans Saints vs Green Bay Packers",
-      "time": "🔴 TODAY · 11:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "American Football",
-      "title": "New Orleans Saints vs Green Bay Packers",
-      "time": "🔴 TODAY · 11:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "American Football",
-      "title": "Tampa Bay Buccaneers vs Los Angeles Chargers",
-      "time": "🔴 TODAY · 11:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "American Football",
-      "title": "Cleveland Browns vs Cincinnati Bengals",
-      "time": "🔴 TODAY · 11:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "American Football",
-      "title": "New York Giants vs San Francisco 49ers",
-      "time": "🔴 TODAY · 11:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "American Football",
-      "title": "Atlanta Falcons vs Detroit Lions",
-      "time": "🔴 TODAY · 11:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "American Football",
-      "title": "Chicago Bears vs Jacksonville Jaguars",
-      "time": "🔴 TODAY · 11:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "American Football",
-      "title": "Tennessee Titans vs Washington Commanders",
-      "time": "🔴 TODAY · 11:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
       "category": "Football",
       "title": "AC Milan vs Parma",
       "time": "07/12/2026 · 01:15 AM",
@@ -1216,58 +1160,9 @@
       "streams": []
     },
     {
-      "category": "American Football",
-      "title": "Denver Broncos vs Miami Dolphins",
-      "time": "07/12/2026 · 02:35 AM",
-      "is_today": false,
-      "streams": []
-    },
-    {
-      "category": "American Football",
-      "title": "Arizona Cardinals vs Philadelphia Eagles",
-      "time": "07/12/2026 · 02:35 AM",
-      "is_today": false,
-      "streams": []
-    },
-    {
-      "category": "American Football",
-      "title": "New England Patriots vs Buffalo Bills",
-      "time": "07/12/2026 · 02:55 AM",
-      "is_today": false,
-      "streams": []
-    },
-    {
-      "category": "American Football",
-      "title": "New England Patriots vs Buffalo Bills",
-      "time": "07/12/2026 · 02:55 AM",
-      "is_today": false,
-      "streams": []
-    },
-    {
-      "category": "American Football",
-      "title": "Minnesota Vikings vs Carolina Panthers",
-      "time": "07/12/2026 · 02:55 AM",
-      "is_today": false,
-      "streams": []
-    },
-    {
       "category": "Football",
       "title": "Vancouver Whitecaps vs San Jose Earthquakes",
       "time": "07/12/2026 · 05:00 AM",
-      "is_today": false,
-      "streams": []
-    },
-    {
-      "category": "American Football",
-      "title": "Pittsburgh Steelers vs Houston Texans",
-      "time": "07/12/2026 · 06:50 AM",
-      "is_today": false,
-      "streams": []
-    },
-    {
-      "category": "American Football",
-      "title": "Pittsburgh Steelers vs Houston Texans",
-      "time": "07/12/2026 · 06:50 AM",
       "is_today": false,
       "streams": []
     },
