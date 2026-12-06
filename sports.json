@@ -1,5 +1,5 @@
 {
-  "last_updated": "06/12/2026, 06:12:12 PM",
+  "last_updated": "06/12/2026, 06:16:44 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 72,
   "matches": [
@@ -958,7 +958,7 @@
       "is_today": true,
       "streams": [
         {
-          "name": "DAZN SPORTS - AQ",
+          "name": "NFL LIVE - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vh3rjm1cwm/out/v1/f2a2e3718d9447bca676f3c1ae9e4bc9/cenc.mpd",
           "type": "MPD",
           "key": "7cdf2b018c06199b4689a212162b0629:40c315c958dd6c962a7d325817d9d74d",
@@ -994,7 +994,7 @@
       "is_today": true,
       "streams": [
         {
-          "name": "DAZN SPORTS - AQ",
+          "name": "NFL LIVE - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kxgbc8xtit/out/v1/ae335eed196b4a819872bda3d0d58007/cenc.mpd",
           "type": "MPD",
           "key": "c7193b134907577b4e9824ee3a7ec184:7025f73714c7db0116382d4e4990c47e",
@@ -1023,6 +1023,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "NFL LIVE - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/aibqyzv41w/out/v1/943174c2f7ab43eb8aece0ffecc86661/cenc.mpd",
+          "type": "MPD",
+          "key": "c6152ced707c8328c79509405521bb88:4530b04a9ac88c31cfed23f17a37c076",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/aibqyzv41w/out/v1/943174c2f7ab43eb8aece0ffecc86661/cenc.mpd?|drmScheme=clearkey&drmLicense=c6152ced707c8328c79509405521bb88:4530b04a9ac88c31cfed23f17a37c076"
+        },
+        {
           "name": "PlayZ TV Live",
           "url": "https://chatgpt.hereisman.net/playlist/62002/load-playlist|referer=https://gooz.aapmains.net/",
           "type": "DIRECT",
@@ -1045,7 +1052,7 @@
       "is_today": true,
       "streams": [
         {
-          "name": "DAZN SPORTS - AQ",
+          "name": "NFL LIVE - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gscbhhhoo0/out/v1/34fe8a34d5494ab5b10742d5132e5282/cenc.mpd",
           "type": "MPD",
           "key": "f7334bb675a5cf1bac48403490eb7d23:e4af43cf42498dca7d340c6bda0b3dbf",
@@ -1074,7 +1081,7 @@
       "is_today": true,
       "streams": [
         {
-          "name": "DAZN SPORTS - AQ",
+          "name": "NFL LIVE - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kciqqiehcn/out/v1/cfc225728c694245ae3fb5ea5fee6145/cenc.mpd",
           "type": "MPD",
           "key": "e8065f62b73a614973893fe43ebe613e:9dcba95de592caaa7c88b7cf8b99a47e",
@@ -1110,7 +1117,7 @@
       "is_today": true,
       "streams": [
         {
-          "name": "DAZN SPORTS - AQ",
+          "name": "NFL LIVE - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qehyxznwka/out/v1/266322d18f61449d8b9f330af580c83c/cenc.mpd",
           "type": "MPD",
           "key": "1aaba015ba2cac6b69e1cbcbfed63eb9:1fc9f3fc45d42bd0344714bb2fe6c4d1",
@@ -1146,7 +1153,7 @@
       "is_today": true,
       "streams": [
         {
-          "name": "NFL LIVE",
+          "name": "NFL LIVE - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsx9yjmrvw/out/v1/4cccf92120be414f90476ffca22c7d7c/cenc.mpd",
           "type": "MPD",
           "key": "d370a82fd239a2292105bba19c6d52a6:d0d066cc3dc533e2f480a6fa022fab45",
@@ -1341,7 +1348,15 @@
       "title": "St. Louis Blues vs Nashville Predators",
       "time": "07/12/2026 · 03:30 AM",
       "is_today": false,
-      "streams": []
+      "streams": [
+        {
+          "name": "PREMIER SPORTS - AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "type": "MPD",
+          "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd?|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+        }
+      ]
     },
     {
       "category": "Basketball",
@@ -1383,7 +1398,22 @@
       "title": "Montréal Canadiens vs Ottawa Senators",
       "time": "07/12/2026 · 05:30 AM",
       "is_today": false,
-      "streams": []
+      "streams": [
+        {
+          "name": "TSN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "type": "MPD",
+          "key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd?|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "name": "TSN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
+          "type": "MPD",
+          "key": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd?|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
+        }
+      ]
     },
     {
       "category": "Hockey",
@@ -1397,7 +1427,22 @@
       "title": "Anaheim Ducks vs Winnipeg Jets",
       "time": "07/12/2026 · 06:30 AM",
       "is_today": false,
-      "streams": []
+      "streams": [
+        {
+          "name": "TSN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "type": "MPD",
+          "key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd?|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "name": "PREMIER SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "type": "MPD",
+          "key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd?|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+        }
+      ]
     },
     {
       "category": "Hockey",
