@@ -1,5 +1,5 @@
 {
-  "last_updated": "06/12/2026, 05:56:51 PM",
+  "last_updated": "06/12/2026, 06:01:54 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 72,
   "matches": [
@@ -987,6 +987,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kxgbc8xtit/out/v1/ae335eed196b4a819872bda3d0d58007/cenc.mpd",
+          "type": "MPD",
+          "key": "c7193b134907577b4e9824ee3a7ec184:7025f73714c7db0116382d4e4990c47e",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kxgbc8xtit/out/v1/ae335eed196b4a819872bda3d0d58007/cenc.mpd?|drmScheme=clearkey&drmLicense=c7193b134907577b4e9824ee3a7ec184:7025f73714c7db0116382d4e4990c47e"
+        },
+        {
           "name": "PlayZ TV Live",
           "url": "https://chatgpt.hereisman.net/playlist/61997/load-playlist|referer=https://gooz.aapmains.net/",
           "type": "DIRECT",
@@ -1031,6 +1038,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gscbhhhoo0/out/v1/34fe8a34d5494ab5b10742d5132e5282/cenc.mpd",
+          "type": "MPD",
+          "key": "f7334bb675a5cf1bac48403490eb7d23:e4af43cf42498dca7d340c6bda0b3dbf",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gscbhhhoo0/out/v1/34fe8a34d5494ab5b10742d5132e5282/cenc.mpd?|drmScheme=clearkey&drmLicense=f7334bb675a5cf1bac48403490eb7d23:e4af43cf42498dca7d340c6bda0b3dbf"
+        },
+        {
           "name": "PlayZ TV Live",
           "url": "https://chatgpt.hereisman.net/playlist/61999/load-playlist|referer=https://gooz.aapmains.net/",
           "type": "DIRECT",
@@ -1052,6 +1066,13 @@
       "time": "🔴 TODAY · 11:30 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "SKY SPORT - AQ",
+          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https"
+        },
         {
           "name": "PlayZ TV Live",
           "url": "https://chatgpt.hereisman.net/playlist/61996/load-playlist|referer=https://gooz.aapmains.net/",
@@ -1075,6 +1096,20 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qehyxznwka/out/v1/266322d18f61449d8b9f330af580c83c/cenc.mpd",
+          "type": "MPD",
+          "key": "1aaba015ba2cac6b69e1cbcbfed63eb9:1fc9f3fc45d42bd0344714bb2fe6c4d1",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qehyxznwka/out/v1/266322d18f61449d8b9f330af580c83c/cenc.mpd?|drmScheme=clearkey&drmLicense=1aaba015ba2cac6b69e1cbcbfed63eb9:1fc9f3fc45d42bd0344714bb2fe6c4d1"
+        },
+        {
+          "name": "SKY SPORT - AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "type": "MPD",
+          "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+        },
+        {
           "name": "PlayZ TV Live",
           "url": "https://chatgpt.hereisman.net/playlist/62001/load-playlist|referer=https://gooz.aapmains.net/",
           "type": "DIRECT",
@@ -1096,6 +1131,13 @@
       "time": "🔴 TODAY · 11:30 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "NFL LIVE",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsx9yjmrvw/out/v1/4cccf92120be414f90476ffca22c7d7c/cenc.mpd",
+          "type": "MPD",
+          "key": "d370a82fd239a2292105bba19c6d52a6:d0d066cc3dc533e2f480a6fa022fab45",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsx9yjmrvw/out/v1/4cccf92120be414f90476ffca22c7d7c/cenc.mpd?|drmScheme=clearkey&drmLicense=d370a82fd239a2292105bba19c6d52a6:d0d066cc3dc533e2f480a6fa022fab45"
+        },
         {
           "name": "PlayZ TV Live",
           "url": "https://chatgpt.hereisman.net/playlist/61998/load-playlist|referer=https://gooz.aapmains.net/",
