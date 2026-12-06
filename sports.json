@@ -1,7 +1,7 @@
 {
-  "last_updated": "06/12/2026, 10:27:07 AM",
+  "last_updated": "06/12/2026, 10:31:45 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 80,
+  "total": 78,
   "matches": [
     {
       "category": "Snooker",
@@ -482,43 +482,6 @@
       ]
     },
     {
-      "category": "Cricket",
-      "title": "Nepal vs Uganda",
-      "time": "🔴 TODAY · 08:45 AM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "ICC TV EN AQ ",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796569528~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=b5c95e3ffbeab7d90e5f68aa72875784677652d8851d48b1b0eb6c4a13a1bb6e/manifest.mpd?vcfilter=c6bd2e1c-8520-469d-a7bd-ec36e8ec3640|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
-          "type": "MPD",
-          "key": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
-          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796569528~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=b5c95e3ffbeab7d90e5f68aa72875784677652d8851d48b1b0eb6c4a13a1bb6e/manifest.mpd?vcfilter=c6bd2e1c-8520-469d-a7bd-ec36e8ec3640|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
-        },
-        {
-          "name": "ICC TV NP AQ ",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1796555436~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=d217fd45a4163a84b24cf86cea76d12edde2a75207bc3f3683d5fe8bb7c5a45d/manifest.mpd?vcfilter=f1af895a-1957-4c68-b12d-7779f2936675|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
-          "type": "MPD",
-          "key": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
-          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1796555436~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=d217fd45a4163a84b24cf86cea76d12edde2a75207bc3f3683d5fe8bb7c5a45d/manifest.mpd?vcfilter=f1af895a-1957-4c68-b12d-7779f2936675|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
-        }
-      ]
-    },
-    {
-      "category": "Cricket",
-      "title": "Italy vs Namibia",
-      "time": "🔴 TODAY · 08:45 AM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "PlayZ TV Live",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796571936~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=a9821c62ee63b576460ef9bda24162375813383de7077e0776fc04f3fe519480/manifest.mpd?vcfilter=ca1b4917-62c5-4197-9200-7049ba030a1b|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
-          "type": "MPD",
-          "key": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
-          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796571936~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=a9821c62ee63b576460ef9bda24162375813383de7077e0776fc04f3fe519480/manifest.mpd?vcfilter=ca1b4917-62c5-4197-9200-7049ba030a1b|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
-        }
-      ]
-    },
-    {
       "category": "Football",
       "title": "Sydney FC vs Melbourne Victory",
       "time": "🔴 TODAY · 11:30 AM",
@@ -568,11 +531,18 @@
           "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/furr7le93j/out/v1/ce49569673f146f6b75150f258ecef10/cenc.mpd?|drmScheme=clearkey&drmLicense=f6b679fd30a437081cc825d1e6266c4a:796b0f8808bcb8ceb9dae5cbea607953"
         },
         {
-          "name": "FANCODE - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "name": "TNT SPORTS AQ ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
           "type": "MPD",
-          "key": "1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd?|drmScheme=clearkey&drmLicense=1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835"
+          "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "name": "FANCODE - AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "type": "MPD",
+          "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd?|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
         },
         {
           "name": "TAMASHA PRO AQ ",
