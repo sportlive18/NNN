@@ -1,5 +1,5 @@
 {
-  "last_updated": "06/12/2026, 01:06:55 PM",
+  "last_updated": "06/12/2026, 01:12:13 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 93,
   "matches": [
@@ -863,10 +863,10 @@
         },
         {
           "name": "AUVIO SPORTS FR - AQ ",
-          "url": "https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L5/cd1fd9ab/fac8caa8.isml/.mpd?t=2026-12-05T13:48:00.000",
+          "url": "https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L17/bc97dfd9/94709303.isml/.mpd?t=2026-12-06T12:29:00.000",
           "type": "MPD",
-          "key": "e6d0f25855d74d0c858faa053d27f032:4910c06b5c5736c5fd11fadc3849e48b",
-          "formatted_url": "https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L5/cd1fd9ab/fac8caa8.isml/.mpd?t=2026-12-05T13:48:00.000?|drmScheme=clearkey&drmLicense=e6d0f25855d74d0c858faa053d27f032:4910c06b5c5736c5fd11fadc3849e48b"
+          "key": "dd9604f4958044969803a51152dd0f43:c459171fd6e86322d1097c981a8f8e30",
+          "formatted_url": "https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L17/bc97dfd9/94709303.isml/.mpd?t=2026-12-06T12:29:00.000?|drmScheme=clearkey&drmLicense=dd9604f4958044969803a51152dd0f43:c459171fd6e86322d1097c981a8f8e30"
         },
         {
           "name": "SETANTA SPORTS RU AQ ",
@@ -931,7 +931,15 @@
       "title": "Celta Fortuna vs Mallorca",
       "time": "🔴 TODAY · 06:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PlayZ TV Live",
+          "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "type": "MPD",
+          "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
+          "formatted_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd?|drmScheme=clearkey&drmLicense=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -939,6 +947,13 @@
       "time": "🔴 TODAY · 06:30 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jbq6jzimcp/out/v1/7e40febf62444a6a8d1b17d7bf689cfb/cenc.mpd",
+          "type": "MPD",
+          "key": "a85c60dc32f9bf4129016df38f3d68e2:4709421f416676a6b057da53404a5545",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jbq6jzimcp/out/v1/7e40febf62444a6a8d1b17d7bf689cfb/cenc.mpd?|drmScheme=clearkey&drmLicense=a85c60dc32f9bf4129016df38f3d68e2:4709421f416676a6b057da53404a5545"
+        },
         {
           "name": "beIN SPORTS - AQ",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
@@ -974,7 +989,15 @@
       "title": "Gençlerbirliği vs Eyüpspor",
       "time": "🔴 TODAY · 06:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "LOW SERVER ",
+          "url": "http://193.47.62.55/hls/H666QQQQQA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.55/hls/H666QQQQQA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -1010,6 +1033,13 @@
           "type": "MPD",
           "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
           "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+        },
+        {
+          "name": "STAN SPORTS AQ (AUS) ",
+          "url": "https://fastlylive.stan.video/out/v1/live/live-8557298B/CENCxHD/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a5a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b156397061a6b155c8f07509cd8cead7508431f99accd64b495162c190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178222f6f75742f76312f6c6976652f6c6976652d38353537323938422f43454e437848443a00011170005820345f1056ae55d1c541e7be1ba7e89c5f2e2367041f2eb55d5b7755cf61ca4d9b",
+          "type": "MPD",
+          "key": "aeccd8a537ef3e15a6e8a5e97465d975:a7d568b1118c2c8484a7cd33266ebbc8",
+          "formatted_url": "https://fastlylive.stan.video/out/v1/live/live-8557298B/CENCxHD/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a5a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b156397061a6b155c8f07509cd8cead7508431f99accd64b495162c190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178222f6f75742f76312f6c6976652f6c6976652d38353537323938422f43454e437848443a00011170005820345f1056ae55d1c541e7be1ba7e89c5f2e2367041f2eb55d5b7755cf61ca4d9b?|drmScheme=clearkey&drmLicense=aeccd8a537ef3e15a6e8a5e97465d975:a7d568b1118c2c8484a7cd33266ebbc8"
         }
       ]
     },
