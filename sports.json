@@ -1,5 +1,5 @@
 {
-  "last_updated": "06/12/2026, 05:51:43 PM",
+  "last_updated": "06/12/2026, 05:56:51 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 72,
   "matches": [
@@ -706,11 +706,39 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s64sc1tuq9/out/v1/cec8e535826d4647a3b619e3b6773a60/cenc.mpd",
+          "type": "MPD",
+          "key": "8eea72aed56b26653738a5c5ef8aa64c:4caf233d740c39c3480d45157ac9c94c",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s64sc1tuq9/out/v1/cec8e535826d4647a3b619e3b6773a60/cenc.mpd?|drmScheme=clearkey&drmLicense=8eea72aed56b26653738a5c5ef8aa64c:4caf233d740c39c3480d45157ac9c94c"
+        },
+        {
+          "name": "PARAMOUNT+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gotnytslhu/out/v1/7a69b60193844c66b620a080cbd805be/cenc.mpd",
+          "type": "MPD",
+          "key": "e4c4d1b813f5a6f4b6be5969d316b236:19dac62c5c1cdbc49dc4bbf41e565336",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gotnytslhu/out/v1/7a69b60193844c66b620a080cbd805be/cenc.mpd?|drmScheme=clearkey&drmLicense=e4c4d1b813f5a6f4b6be5969d316b236:19dac62c5c1cdbc49dc4bbf41e565336"
+        },
+        {
+          "name": "FUBO SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qzqgat0m5b/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd",
+          "type": "MPD",
+          "key": "05154d1de7bc5a5fe9a54ca5617ecf12:c425887904ed9036091ff9b64d2ba7c8",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qzqgat0m5b/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd?|drmScheme=clearkey&drmLicense=05154d1de7bc5a5fe9a54ca5617ecf12:c425887904ed9036091ff9b64d2ba7c8"
+        },
+        {
           "name": "beIN SPORTS - AQ",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
           "type": "MPD",
           "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
           "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd?|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "name": "PEACOCK - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f9qtkyew2u/out/v1/fb323cae3c064ce5a04bc3daf37f7420/cenc.mpd",
+          "type": "MPD",
+          "key": "fd3893202e69ed22b250860d8a1d9063:dcea1cf58958884e4dc4ce843f4c12c9",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f9qtkyew2u/out/v1/fb323cae3c064ce5a04bc3daf37f7420/cenc.mpd?|drmScheme=clearkey&drmLicense=fd3893202e69ed22b250860d8a1d9063:dcea1cf58958884e4dc4ce843f4c12c9"
         },
         {
           "name": "CBS SPORTS - AQ",
