@@ -1,5 +1,5 @@
 {
-  "last_updated": "06/12/2026, 11:17:02 AM",
+  "last_updated": "06/12/2026, 11:22:01 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 78,
   "matches": [
@@ -588,6 +588,34 @@
       "is_today": true,
       "streams": [
         {
+          "name": "SONYLIV PPV - AQ",
+          "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/anioo6lies/out/v1/d23158554ea34a1e819c9aaf0257989d/cenc.mpd",
+          "type": "MPD",
+          "key": "b5642db06684d63312549575a1cf5b3b:afa30d2c0ddb2603c6bd3be9669667b2",
+          "formatted_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/anioo6lies/out/v1/d23158554ea34a1e819c9aaf0257989d/cenc.mpd?|drmScheme=clearkey&drmLicense=b5642db06684d63312549575a1cf5b3b:afa30d2c0ddb2603c6bd3be9669667b2"
+        },
+        {
+          "name": "SONYLIV - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive0612/MAL/std_lrh-800300010.m3u8?hdnea=exp=1796597891~acl=/*~id=54656288591351465440411971463991~hmac=7f6fc31fb32d76a7272c79ae9a891651e82d032437abd3dfb41fd94af1aec81d",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive0612/MAL/std_lrh-800300010.m3u8?hdnea=exp=1796597891~acl=/*~id=54656288591351465440411971463991~hmac=7f6fc31fb32d76a7272c79ae9a891651e82d032437abd3dfb41fd94af1aec81d"
+        },
+        {
+          "name": "SONYLIV ENG - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796597891~acl=/*~id=54656288591351465440411971463991~hmac=7f6fc31fb32d76a7272c79ae9a891651e82d032437abd3dfb41fd94af1aec81d",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796597891~acl=/*~id=54656288591351465440411971463991~hmac=7f6fc31fb32d76a7272c79ae9a891651e82d032437abd3dfb41fd94af1aec81d"
+        },
+        {
+          "name": "SONYLIV HIN - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796597891~acl=/*~id=54656288591351465440411971463991~hmac=7f6fc31fb32d76a7272c79ae9a891651e82d032437abd3dfb41fd94af1aec81d",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796597891~acl=/*~id=54656288591351465440411971463991~hmac=7f6fc31fb32d76a7272c79ae9a891651e82d032437abd3dfb41fd94af1aec81d"
+        },
+        {
           "name": "SD STREAM",
           "url": "http://193.47.62.50/hls/FTTTTAAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "type": "M3U8",
@@ -615,6 +643,27 @@
           "type": "MPD",
           "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
           "formatted_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "name": "ESPN SPORTS - AQ",
+          "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn2_hd/dash/viya_espn2_hd.mpd",
+          "type": "MPD",
+          "key": "731a161cdc4d5bf700c2e1fb13ec20ff:bdd7d36590f448c9874e439937a14a56",
+          "formatted_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn2_hd/dash/viya_espn2_hd.mpd?|drmScheme=clearkey&drmLicense=731a161cdc4d5bf700c2e1fb13ec20ff:bdd7d36590f448c9874e439937a14a56"
+        },
+        {
+          "name": "HD SERVER",
+          "url": "https://chatgpt.hereisman.net/playlist/61955/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https://chatgpt.hereisman.net/playlist/61955/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.50/hls/FTTTTAAAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.50/hls/FTTTTAAAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
         }
       ]
     },
