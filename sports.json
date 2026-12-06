@@ -1,5 +1,5 @@
 {
-  "last_updated": "06/12/2026, 04:21:53 PM",
+  "last_updated": "06/12/2026, 04:26:49 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 67,
   "matches": [
@@ -676,6 +676,13 @@
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
         },
         {
+          "name": "CazéTV BR - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iayg0kyrof/out/v1/91dc04907f56415b897faccfa9d252da/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "type": "MPD",
+          "key": "1223d5105392cabf1bb9c2c1fdf6539a:340b409f4b8f78a343e0363a7938df38",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iayg0kyrof/out/v1/91dc04907f56415b897faccfa9d252da/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=1223d5105392cabf1bb9c2c1fdf6539a:340b409f4b8f78a343e0363a7938df38"
+        },
+        {
           "name": "ESPN DEPORTES - AQ",
           "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
           "type": "MPD",
@@ -879,6 +886,20 @@
       "time": "🔴 TODAY · 10:00 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/raqzyrhhqt/out/v1/d542497e56d5482c9f0098d899df338b/cenc.mpd",
+          "type": "MPD",
+          "key": "64532bd81aa68f7b9e252e98a0672b95:b0b7f55ce45cc1f4e9d9979d276c7865",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/raqzyrhhqt/out/v1/d542497e56d5482c9f0098d899df338b/cenc.mpd?|drmScheme=clearkey&drmLicense=64532bd81aa68f7b9e252e98a0672b95:b0b7f55ce45cc1f4e9d9979d276c7865"
+        },
+        {
+          "name": "DAZN DE - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3wuzlluhyt/out/v1/5d6a727737e242c18ecb546f34aa260b/cenc.mpd",
+          "type": "MPD",
+          "key": "15dc19f9814dddc398eb1a692ea7e7a3:8350d07ca44c090a1c81e78968125ce1",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3wuzlluhyt/out/v1/5d6a727737e242c18ecb546f34aa260b/cenc.mpd?|drmScheme=clearkey&drmLicense=15dc19f9814dddc398eb1a692ea7e7a3:8350d07ca44c090a1c81e78968125ce1"
+        },
         {
           "name": "SETANTA SPORTS RU AQ ",
           "url": "https://hoast-plm.shop/playztv/links.php?id=setanta-kz.m3u8",
