@@ -1,5 +1,5 @@
 {
-  "last_updated": "06/12/2026, 11:56:40 AM",
+  "last_updated": "06/12/2026, 12:01:51 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 78,
   "matches": [
@@ -631,11 +631,39 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wauudnkgdx/out/v1/2a7646b0c5d34739b4eb22f99d2f3bae/cenc.mpd",
+          "type": "MPD",
+          "key": "118da6b28302b24615bbadf868bc6228:9ddc76b13b9c29e0a9448d825de957f0",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wauudnkgdx/out/v1/2a7646b0c5d34739b4eb22f99d2f3bae/cenc.mpd?|drmScheme=clearkey&drmLicense=118da6b28302b24615bbadf868bc6228:9ddc76b13b9c29e0a9448d825de957f0"
+        },
+        {
+          "name": "PARAMOUNT+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0vsaega2q3/out/v1/be07786e99bf4ed08e5a21767adf5bb1/cenc.mpd",
+          "type": "MPD",
+          "key": "7509fbf865626eeed468f02b005c5fc9:94e23931fb0a76aa8cc26f835ae9ddba",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0vsaega2q3/out/v1/be07786e99bf4ed08e5a21767adf5bb1/cenc.mpd?|drmScheme=clearkey&drmLicense=7509fbf865626eeed468f02b005c5fc9:94e23931fb0a76aa8cc26f835ae9ddba"
+        },
+        {
+          "name": "FUBO SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
+          "type": "MPD",
+          "key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd?|drmScheme=clearkey&drmLicense=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
+        },
+        {
           "name": "beIN SPORTS - AQ",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
           "type": "MPD",
           "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
           "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd?|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "name": "DAZN ITALIA - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f1lyky0mbd/out/v1/ea07434f3607479fa7ffbea60c642497/cenc.mpd",
+          "type": "MPD",
+          "key": "9d3a11e0dc1c1f0ae63b96146afd75fb:04437097902ce6f1460f6338d39e5968",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f1lyky0mbd/out/v1/ea07434f3607479fa7ffbea60c642497/cenc.mpd?|drmScheme=clearkey&drmLicense=9d3a11e0dc1c1f0ae63b96146afd75fb:04437097902ce6f1460f6338d39e5968"
         },
         {
           "name": "Sport CZ - AQ",
@@ -659,11 +687,11 @@
           "formatted_url": "https://chatgpt.hereisman.net/playlist/61955/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
         },
         {
-          "name": "SD STREAM",
-          "url": "http://193.47.62.50/hls/FTTTTAAAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "name": "LOW SERVER",
+          "url": "http://193.47.62.50/hls/FTTTTAAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
           "type": "M3U8",
           "key": null,
-          "formatted_url": "http://193.47.62.50/hls/FTTTTAAAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          "formatted_url": "http://193.47.62.50/hls/FTTTTAAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
         }
       ]
     },
