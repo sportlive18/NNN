@@ -1,7 +1,7 @@
 {
-  "last_updated": "06/12/2026, 03:27:06 PM",
+  "last_updated": "06/12/2026, 03:31:50 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 71,
+  "total": 70,
   "matches": [
     {
       "category": "Cricket",
@@ -932,7 +932,15 @@
       "title": "CF Estrela Amadora vs Gil Vicente",
       "time": "🔴 TODAY · 09:00 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.55/hls/K8888.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.55/hls/K8888.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -941,11 +949,11 @@
       "is_today": true,
       "streams": [
         {
-          "name": "SONYLIV TAM - AQ",
-          "url": "gg",
-          "type": "DIRECT",
+          "name": "SD STREAM",
+          "url": "http://193.47.62.55/hls/K8888A.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
           "key": null,
-          "formatted_url": "gg"
+          "formatted_url": "http://193.47.62.55/hls/K8888A.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
         }
       ]
     },
@@ -1166,13 +1174,6 @@
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
         }
       ]
-    },
-    {
-      "category": "Football",
-      "title": "Estoril Praia vs Vitória SC",
-      "time": "🔴 TODAY · 11:30 PM",
-      "is_today": true,
-      "streams": []
     },
     {
       "category": "American Football",
