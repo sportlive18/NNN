@@ -1,5 +1,5 @@
 {
-  "last_updated": "06/12/2026, 08:27:17 AM",
+  "last_updated": "06/12/2026, 08:31:51 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 79,
   "matches": [
@@ -489,10 +489,10 @@
       "streams": [
         {
           "name": "ICC TV EN AQ ",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796555434~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=b29ae429b2893c45e7389001a53af62493a181291600e6b470d56aff9dfdf8cc/manifest.mpd?vcfilter=d20c2fed-397c-4929-897c-f9bff13d0dfe|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796569528~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=b5c95e3ffbeab7d90e5f68aa72875784677652d8851d48b1b0eb6c4a13a1bb6e/manifest.mpd?vcfilter=c6bd2e1c-8520-469d-a7bd-ec36e8ec3640|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
           "type": "MPD",
           "key": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
-          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796555434~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=b29ae429b2893c45e7389001a53af62493a181291600e6b470d56aff9dfdf8cc/manifest.mpd?vcfilter=d20c2fed-397c-4929-897c-f9bff13d0dfe|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
+          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796569528~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=b5c95e3ffbeab7d90e5f68aa72875784677652d8851d48b1b0eb6c4a13a1bb6e/manifest.mpd?vcfilter=c6bd2e1c-8520-469d-a7bd-ec36e8ec3640|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
         },
         {
           "name": "ICC TV NP AQ ",
