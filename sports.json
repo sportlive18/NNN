@@ -1,5 +1,5 @@
 {
-  "last_updated": "06/12/2026, 05:26:44 PM",
+  "last_updated": "06/12/2026, 05:31:47 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 73,
   "matches": [
@@ -922,7 +922,15 @@
       "title": "New Orleans Saints vs Green Bay Packers",
       "time": "🔴 TODAY · 11:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PlayZ TV Live",
+          "url": "https://chatgpt.hereisman.net/playlist/62000/load-playlist|referer=https://gooz.aapmains.net/",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https://chatgpt.hereisman.net/playlist/62000/load-playlist|referer=https://gooz.aapmains.net/"
+        }
+      ]
     },
     {
       "category": "American Football",
@@ -944,7 +952,15 @@
       "title": "Cleveland Browns vs Cincinnati Bengals",
       "time": "🔴 TODAY · 11:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PlayZ TV Live",
+          "url": "https://chatgpt.hereisman.net/playlist/62002/load-playlist|referer=https://gooz.aapmains.net/",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https://chatgpt.hereisman.net/playlist/62002/load-playlist|referer=https://gooz.aapmains.net/"
+        }
+      ]
     },
     {
       "category": "American Football",
@@ -966,14 +982,30 @@
       "title": "Atlanta Falcons vs Detroit Lions",
       "time": "🔴 TODAY · 11:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PlayZ TV Live",
+          "url": "https://chatgpt.hereisman.net/playlist/61996/load-playlist|referer=https://gooz.aapmains.net/",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https://chatgpt.hereisman.net/playlist/61996/load-playlist|referer=https://gooz.aapmains.net/"
+        }
+      ]
     },
     {
       "category": "American Football",
       "title": "Chicago Bears vs Jacksonville Jaguars",
       "time": "🔴 TODAY · 11:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PlayZ TV Live",
+          "url": "https://chatgpt.hereisman.net/playlist/62001/load-playlist|referer=https://gooz.aapmains.net/",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https://chatgpt.hereisman.net/playlist/62001/load-playlist|referer=https://gooz.aapmains.net/"
+        }
+      ]
     },
     {
       "category": "American Football",
