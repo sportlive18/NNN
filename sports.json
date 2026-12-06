@@ -1,5 +1,5 @@
 {
-  "last_updated": "06/12/2026, 05:06:41 AM",
+  "last_updated": "06/12/2026, 05:12:07 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 81,
   "matches": [
@@ -546,7 +546,14 @@
       "is_today": true,
       "streams": [
         {
-          "name": "PlayZ TV Live",
+          "name": "ICC TV EN AQ ",
+          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796555434~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=b29ae429b2893c45e7389001a53af62493a181291600e6b470d56aff9dfdf8cc/manifest.mpd?vcfilter=d20c2fed-397c-4929-897c-f9bff13d0dfe|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+          "type": "MPD",
+          "key": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
+          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796555434~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=b29ae429b2893c45e7389001a53af62493a181291600e6b470d56aff9dfdf8cc/manifest.mpd?vcfilter=d20c2fed-397c-4929-897c-f9bff13d0dfe|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
+        },
+        {
+          "name": "ICC TV NP AQ ",
           "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1796555436~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=d217fd45a4163a84b24cf86cea76d12edde2a75207bc3f3683d5fe8bb7c5a45d/manifest.mpd?vcfilter=f1af895a-1957-4c68-b12d-7779f2936675|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
           "type": "MPD",
           "key": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
@@ -1227,6 +1234,13 @@
       "time": "12/12/2026 · 05:30 AM",
       "is_today": false,
       "streams": [
+        {
+          "name": "USA AQ ",
+          "url": "https://hoast-plm.shop/playztv/links.php?id=usahd.mpd",
+          "type": "MPD",
+          "key": "2528301d406f268338c28689c988c81a:e99eef5ed70837235073405367690635",
+          "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=usahd.mpd?|drmScheme=clearkey&drmLicense=2528301d406f268338c28689c988c81a:e99eef5ed70837235073405367690635"
+        },
         {
           "name": "WWE LIVE FHD",
           "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
