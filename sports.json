@@ -1,5 +1,5 @@
 {
-  "last_updated": "07/12/2026, 03:36:52 AM",
+  "last_updated": "07/12/2026, 03:42:21 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 89,
   "matches": [
@@ -210,22 +210,7 @@
       "title": "Denver Broncos vs Miami Dolphins",
       "time": "🔴 TODAY · 02:35 AM",
       "is_today": true,
-      "streams": [
-        {
-          "name": "PlayZ TV Live",
-          "url": "https://chatgpt.hereisman.net/playlist/62030/load-playlist?|Referer=https://gooz.aapmains.net",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": "https://chatgpt.hereisman.net/playlist/62030/load-playlist?|Referer=https://gooz.aapmains.net"
-        },
-        {
-          "name": "PlayZTV Live",
-          "url": "https://chatgpt.hereisman.net/playlist/62011/load-playlist?|Referer=https://gooz.aapmains.net",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": "https://chatgpt.hereisman.net/playlist/62011/load-playlist?|Referer=https://gooz.aapmains.net"
-        }
-      ]
+      "streams": []
     },
     {
       "category": "American Football",
