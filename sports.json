@@ -1,7 +1,7 @@
 {
-  "last_updated": "07/12/2026, 01:46:39 PM",
+  "last_updated": "07/12/2026, 01:52:27 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 64,
+  "total": 73,
   "matches": [
     {
       "category": "Football",
@@ -168,7 +168,7 @@
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0?|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
         },
         {
-          "name": "TAPMAD - AQ",
+          "name": "TAPMAD - AQ [ASIA]",
           "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8|referer=https://tapmad.com/",
           "type": "M3U8",
           "key": null,
@@ -457,6 +457,13 @@
       ]
     },
     {
+      "category": "Hockey",
+      "title": "New York Islanders vs Colorado Avalanche",
+      "time": "🔴 TODAY · 11:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
       "category": "Football",
       "title": "Esteghlal FC vs Neftchi Fergana",
       "time": "🔴 TODAY · 11:45 PM",
@@ -600,6 +607,62 @@
           "formatted_url": "okOkja "
         }
       ]
+    },
+    {
+      "category": "Basketball",
+      "title": "Indiana Pacers vs Miami Heat",
+      "time": "08/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Tampa Bay Lightning vs Columbus Blue Jackets",
+      "time": "08/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "New York Rangers vs New Jersey Devils",
+      "time": "08/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Toronto Raptors vs Charlotte Hornets",
+      "time": "08/12/2026 · 06:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Chicago Bulls vs Brooklyn Nets",
+      "time": "08/12/2026 · 06:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "New Orleans Pelicans vs Golden State Warriors",
+      "time": "08/12/2026 · 06:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "American Football",
+      "title": "Seattle Seahawks vs Dallas Cowboys",
+      "time": "08/12/2026 · 06:45 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Vancouver Canucks vs Washington Capitals",
+      "time": "08/12/2026 · 07:30 AM",
+      "is_today": false,
+      "streams": []
     },
     {
       "category": "Football",
