@@ -1,5 +1,5 @@
 {
-  "last_updated": "07/12/2026, 02:34:24 PM",
+  "last_updated": "07/12/2026, 02:37:44 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 74,
   "matches": [
@@ -381,13 +381,6 @@
           "type": "MPD",
           "key": "be336cb1442e5dcc8a411ca21517d5e6:924bccf02b8f7d8c11bafe6ecbaec34a",
           "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ll4uplons8/out/v1/d2c050c73a284d77afc5563f6d302488/cenc.mpd?|drmScheme=clearkey&drmLicense=be336cb1442e5dcc8a411ca21517d5e6:924bccf02b8f7d8c11bafe6ecbaec34a"
-        },
-        {
-          "name": "WILLOW - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4jcovi7lxe/out/v1/4b0a4aedcfcb433588fd5aa7dad0a1ac/cenc.mpd",
-          "type": "MPD",
-          "key": "28c7bd8a394e13d0d6754eaf9b181fd7:ba9bbb4e5a234bb5a81ade1e35984cf5",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4jcovi7lxe/out/v1/4b0a4aedcfcb433588fd5aa7dad0a1ac/cenc.mpd?|drmScheme=clearkey&drmLicense=28c7bd8a394e13d0d6754eaf9b181fd7:ba9bbb4e5a234bb5a81ade1e35984cf5"
         },
         {
           "name": "TNT SPORTS AQ ",
