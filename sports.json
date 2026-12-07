@@ -1,7 +1,7 @@
 {
-  "last_updated": "07/12/2026, 11:46:44 AM",
+  "last_updated": "07/12/2026, 11:51:58 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 65,
+  "total": 64,
   "matches": [
     {
       "category": "Football",
@@ -105,28 +105,6 @@
       ]
     },
     {
-      "category": "Cricket",
-      "title": "Canada vs United Arab Emirates",
-      "time": "🔴 TODAY · 08:45 AM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "ICCTV AQ ",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796655333~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=5bc524a31f990ea068d6042cc2d7f3ab1cb5e3661d8ae7fa385907e25cb6c83e/manifest.mpd?vcfilter=925a6559-1218-419c-b9f5-c14862a48d1b|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
-          "type": "MPD",
-          "key": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
-          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796655333~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=5bc524a31f990ea068d6042cc2d7f3ab1cb5e3661d8ae7fa385907e25cb6c83e/manifest.mpd?vcfilter=925a6559-1218-419c-b9f5-c14862a48d1b|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
-        },
-        {
-          "name": "FANCODE [IND]",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4251181_english_hls_fd9d545b9e97314_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251181_english_hls_fd9d545b9e97314_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
-        }
-      ]
-    },
-    {
       "category": "Snooker",
       "title": "SNOOKER  vs SNOOKER",
       "time": "🔴 TODAY · 09:30 AM",
@@ -191,10 +169,10 @@
         },
         {
           "name": "TAPMAD - AQ",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8|referer=https://tapmad.com/",
+          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8|referer=https://tapmad.com/",
           "type": "M3U8",
           "key": null,
-          "formatted_url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8|referer=https://tapmad.com/"
+          "formatted_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8|referer=https://tapmad.com/"
         },
         {
           "name": "SKY CRICKET - AQ",
