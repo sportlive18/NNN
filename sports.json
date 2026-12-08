@@ -1,5 +1,5 @@
 {
-  "last_updated": "08/12/2026, 12:31:43 AM",
+  "last_updated": "08/12/2026, 12:36:39 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 56,
   "matches": [
@@ -295,7 +295,15 @@
       "title": "Tampa Bay Lightning vs Columbus Blue Jackets",
       "time": "🔴 TODAY · 05:30 AM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "THE SPOT AQ ",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/5qwpf0n7fh/5qwpf0n7fh/cenc.mpd",
+          "type": "MPD",
+          "key": "a19a3a1c8b7fb12c692b1f201f90a835:fd9f8b0bdf10d0e80496311aa741c8a7",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/5qwpf0n7fh/5qwpf0n7fh/cenc.mpd?|drmScheme=clearkey&drmLicense=a19a3a1c8b7fb12c692b1f201f90a835:fd9f8b0bdf10d0e80496311aa741c8a7"
+        }
+      ]
     },
     {
       "category": "Hockey",
@@ -309,6 +317,13 @@
           "type": "MPD",
           "key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd?|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+        },
+        {
+          "name": "HD SERVER",
+          "url": "https://chatgpt.hereisman.net/playlist/62090/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https://chatgpt.hereisman.net/playlist/62090/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
         }
       ]
     },
