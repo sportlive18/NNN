@@ -1,5 +1,5 @@
 {
-  "last_updated": "08/12/2026, 08:06:35 PM",
+  "last_updated": "08/12/2026, 08:11:32 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 58,
   "matches": [
@@ -9,6 +9,13 @@
       "time": "🔴 TODAY · 01:15 AM",
       "is_today": true,
       "streams": [
+        {
+          "name": "PARAMOUNT+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2rankxslmq/out/v1/1085efb6842242c6b8d788506e729f5a/cenc.mpd",
+          "type": "MPD",
+          "key": "29034ef3e830aa15fc2ea4f745827fbf:45dc3a02e6f731aa672fa37605910b3b",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2rankxslmq/out/v1/1085efb6842242c6b8d788506e729f5a/cenc.mpd?|drmScheme=clearkey&drmLicense=29034ef3e830aa15fc2ea4f745827fbf:45dc3a02e6f731aa672fa37605910b3b"
+        },
         {
           "name": "HD STREAM ",
           "url": "https://live1.quickscoreboardz.com/live/channel3/playlist.m3u8?wsSecret=bfc01d75947a1a5f7c462b472742af6b&wsABSTime=1796797150|referer=https://soco.domainkqt.cc/",
@@ -68,6 +75,13 @@
       "time": "🔴 TODAY · 01:15 AM",
       "is_today": true,
       "streams": [
+        {
+          "name": "PARAMOUNT+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kdvhgyemr1/out/v1/548eaa93412d4d30ab94f01198522020/cenc.mpd",
+          "type": "MPD",
+          "key": "ad85091a6e7780e0cce4b0aa234ad1ce:49bd0e3f1d7bd88742c22d856738ee2f",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kdvhgyemr1/out/v1/548eaa93412d4d30ab94f01198522020/cenc.mpd?|drmScheme=clearkey&drmLicense=ad85091a6e7780e0cce4b0aa234ad1ce:49bd0e3f1d7bd88742c22d856738ee2f"
+        },
         {
           "name": "HD STREAM ",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel28.m3u8",
@@ -147,6 +161,13 @@
           "type": "MPD",
           "key": "223eefca593ea75194f8467cf5422a43:092a1bb381d725a59111b390ce9644bc",
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vfiiarboyn/out/v1/4bdf98f41b064defb23944d37fae6ea6/cenc.mpd?|drmScheme=clearkey&drmLicense=223eefca593ea75194f8467cf5422a43:092a1bb381d725a59111b390ce9644bc"
+        },
+        {
+          "name": "VIX SPANISH - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ziihltgork/out/v1/dd4c2935bbd1458e96fea050cffb6de3/cenc.mpd",
+          "type": "MPD",
+          "key": "0b39583542a0f4a1a83768664b323307:84f805944d77cc9c599725657c99db3f",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ziihltgork/out/v1/dd4c2935bbd1458e96fea050cffb6de3/cenc.mpd?|drmScheme=clearkey&drmLicense=0b39583542a0f4a1a83768664b323307:84f805944d77cc9c599725657c99db3f"
         },
         {
           "name": "PlayZ TV Live",
@@ -326,6 +347,13 @@
           "formatted_url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ccqyzjzfc2/out/v1/f616a1a7b32f44baa6835624f254b97f/cenc.mpd?|drmScheme=clearkey&drmLicense=2e21f78e2bb8599546f389d8fa2c8e77:b3f169f1142d50673c330886ab9d609d"
         },
         {
+          "name": "VIX SPANISH - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7sxeuob2gp/out/v1/0243b44c809941c7a5e0132e783bab69/cenc.mpd",
+          "type": "MPD",
+          "key": "0d575a76662db46da74ab6571c067c82:245a9258621ae908d64ad3fa9ab22a38",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7sxeuob2gp/out/v1/0243b44c809941c7a5e0132e783bab69/cenc.mpd?|drmScheme=clearkey&drmLicense=0d575a76662db46da74ab6571c067c82:245a9258621ae908d64ad3fa9ab22a38"
+        },
+        {
           "name": "DAZN DE - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9irgirudgl/out/v1/d616f3bb3c4f44cd84bd9a032f10a989/cenc.mpd",
           "type": "MPD",
@@ -383,6 +411,13 @@
           "formatted_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/uhgqrzuagc/out/v1/5af2a12cd9d14834a4a230674d4df84b/cenc.mpd?|drmScheme=clearkey&drmLicense=955228ba575326f714df65b8c2c5a4b9:48e86bfa130c81e924272fc7e33395bd"
         },
         {
+          "name": "VIX SPANISH - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ebo0movcha/out/v1/59dc0639d2c44432bf89984131478749/cenc.mpd",
+          "type": "MPD",
+          "key": "2c12692fbcd88811377531f5079df682:1aee827067b2870e8dc3c2cf82c0ed26",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ebo0movcha/out/v1/59dc0639d2c44432bf89984131478749/cenc.mpd?|drmScheme=clearkey&drmLicense=2c12692fbcd88811377531f5079df682:1aee827067b2870e8dc3c2cf82c0ed26"
+        },
+        {
           "name": "SONYLIV ENG - AQ",
           "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
           "type": "M3U8",
@@ -417,6 +452,13 @@
           "type": "MPD",
           "key": "516a3fbff87c160195aefa6bd93ca824:2c3757b97b1a2321cf4a2b4e48b083d9",
           "formatted_url": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/inmyyn6tds/out/v1/177454a1fb2e40a4b8eb0aa355777669/cenc.mpd?|drmScheme=clearkey&drmLicense=516a3fbff87c160195aefa6bd93ca824:2c3757b97b1a2321cf4a2b4e48b083d9"
+        },
+        {
+          "name": "VIX SPANISH - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ifenaukygu/out/v1/8ccf7b91d6c3409b991d48150e65c0e4/cenc.mpd",
+          "type": "MPD",
+          "key": "5f8b44d778649a1851837b07db133e34:9faf87e8a90269b056104ef5f9e8ce96",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ifenaukygu/out/v1/8ccf7b91d6c3409b991d48150e65c0e4/cenc.mpd?|drmScheme=clearkey&drmLicense=5f8b44d778649a1851837b07db133e34:9faf87e8a90269b056104ef5f9e8ce96"
         },
         {
           "name": "DAZN DE - AQ",
@@ -467,6 +509,13 @@
           "type": "MPD",
           "key": "813f7e9dcb1db493862e7ca640911004:7e5513acabc6ab987e6d004ff019b4c2",
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wogigzyyhr/out/v1/bf85aac6801e4deb862b3b01ead557e5/cenc.mpd?|drmScheme=clearkey&drmLicense=813f7e9dcb1db493862e7ca640911004:7e5513acabc6ab987e6d004ff019b4c2"
+        },
+        {
+          "name": "VIX SPANISH - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vknl1oy3qv/out/v1/b853456a96d8434cb6cea6ade4feddd3/cenc.mpd",
+          "type": "MPD",
+          "key": "74717537949bfcacaeb260c02acccec7:f8b734767dbfb1169763f0cf9998906f",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vknl1oy3qv/out/v1/b853456a96d8434cb6cea6ade4feddd3/cenc.mpd?|drmScheme=clearkey&drmLicense=74717537949bfcacaeb260c02acccec7:f8b734767dbfb1169763f0cf9998906f"
         },
         {
           "name": "CBS SPORTS - AQ",
@@ -524,6 +573,13 @@
           "type": "MPD",
           "key": "166bae0ddb1cf5f666595af3aa7513b1:02a006b7a4976e518b4dc349eb1bcea2",
           "formatted_url": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/ffo6ac62fy/out/v1/049f7ddcff27413b9cf22cbb79b7d8af/cenc.mpd?|drmScheme=clearkey&drmLicense=166bae0ddb1cf5f666595af3aa7513b1:02a006b7a4976e518b4dc349eb1bcea2"
+        },
+        {
+          "name": "VIX SPANISH - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ghqjejirs6/out/v1/5edd423d949e412c98bf34042cb95d4e/cenc.mpd",
+          "type": "MPD",
+          "key": "26215d5b2620191124b261cae571f131:9d6f2f355542506bf3036dac41efd884",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ghqjejirs6/out/v1/5edd423d949e412c98bf34042cb95d4e/cenc.mpd?|drmScheme=clearkey&drmLicense=26215d5b2620191124b261cae571f131:9d6f2f355542506bf3036dac41efd884"
         },
         {
           "name": "PlayZTV Live",
