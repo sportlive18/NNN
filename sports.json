@@ -1,5 +1,5 @@
 {
-  "last_updated": "08/12/2026, 12:57:32 PM",
+  "last_updated": "08/12/2026, 01:06:52 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 73,
   "matches": [
@@ -174,7 +174,29 @@
       "title": "Napoli U19 vs Club Brugge U19",
       "time": "🔴 TODAY · 06:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SONYLIV PPV - AQ",
+          "url": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/ak8l2banqj/out/v1/00e2c94619fe4fbaab7c39b2f6cd414a/cenc.mpd",
+          "type": "MPD",
+          "key": "5c04b33f7ed83fb3df51d7d05c732f72:faa426486f61b9081f09ef407d74a7e0",
+          "formatted_url": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/ak8l2banqj/out/v1/00e2c94619fe4fbaab7c39b2f6cd414a/cenc.mpd?|drmScheme=clearkey&drmLicense=5c04b33f7ed83fb3df51d7d05c732f72:faa426486f61b9081f09ef407d74a7e0"
+        },
+        {
+          "name": "SONYLIV ENG - AQ (ASIA) ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796776507~acl=/*~id=06753732470886064718890733684772~hmac=96fe9b2a1bfcf371ff11d5dda35d2d3960991d87badc04529137868c969d88c1",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796776507~acl=/*~id=06753732470886064718890733684772~hmac=96fe9b2a1bfcf371ff11d5dda35d2d3960991d87badc04529137868c969d88c1"
+        },
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.55/hls/GTGTGTAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.55/hls/GTGTGTAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Football",
