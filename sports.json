@@ -1,5 +1,5 @@
 {
-  "last_updated": "08/12/2026, 08:11:32 PM",
+  "last_updated": "08/12/2026, 08:16:34 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 58,
   "matches": [
@@ -205,6 +205,13 @@
           "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf"
         },
         {
+          "name": "TAPMAD - AQ",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+        },
+        {
           "name": "SONYLIV HIN - AQ",
           "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0812/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
           "type": "M3U8",
@@ -302,6 +309,13 @@
           "type": "M3U8",
           "key": null,
           "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf"
+        },
+        {
+          "name": "TAPMAD - AQ",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8"
         },
         {
           "name": "SD STREAM",
