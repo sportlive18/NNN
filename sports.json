@@ -1,5 +1,5 @@
 {
-  "last_updated": "08/12/2026, 07:01:38 PM",
+  "last_updated": "08/12/2026, 07:07:10 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 59,
   "matches": [
@@ -8,7 +8,15 @@
       "title": "Sampdoria vs Modena",
       "time": "🔴 TODAY · 12:00 AM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.41/hls/LTTTAQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.41/hls/LTTTAQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -123,13 +131,6 @@
     },
     {
       "category": "Football",
-      "title": "AS Roma vs Sporting CP",
-      "time": "🔴 TODAY · 01:30 AM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
       "title": "FC Barcelona vs Manchester City",
       "time": "🔴 TODAY · 01:30 AM",
       "is_today": true,
@@ -145,13 +146,6 @@
     },
     {
       "category": "Football",
-      "title": "AEK Athens vs Galatasaray",
-      "time": "🔴 TODAY · 01:30 AM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
       "title": "Aston Villa vs Paris Saint-Germain",
       "time": "🔴 TODAY · 01:30 AM",
       "is_today": true,
@@ -164,6 +158,20 @@
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
         }
       ]
+    },
+    {
+      "category": "Football",
+      "title": "AS Roma vs Sporting CP",
+      "time": "🔴 TODAY · 01:30 AM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "AEK Athens vs Galatasaray",
+      "time": "🔴 TODAY · 01:30 AM",
+      "is_today": true,
+      "streams": []
     },
     {
       "category": "Football",
