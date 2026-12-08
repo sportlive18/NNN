@@ -1,5 +1,5 @@
 {
-  "last_updated": "08/12/2026, 08:21:44 PM",
+  "last_updated": "08/12/2026, 08:26:37 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 58,
   "matches": [
@@ -364,7 +364,43 @@
       "title": "AS Roma vs Sporting CP",
       "time": "🔴 TODAY · 01:30 AM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mbq616chva/out/v1/b1f147aefdb44fbf8e68f6f1ce6542ab/cenc.mpd",
+          "type": "MPD",
+          "key": "98371c69d8ada85358f01e5fe1ee4529:aae773263b0b5bf95a1ad0ac94793fe4",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mbq616chva/out/v1/b1f147aefdb44fbf8e68f6f1ce6542ab/cenc.mpd?|drmScheme=clearkey&drmLicense=98371c69d8ada85358f01e5fe1ee4529:aae773263b0b5bf95a1ad0ac94793fe4"
+        },
+        {
+          "name": "PARAMOUNT+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2dpztxu41a/out/v1/dd8bf3de162b49d9a223311038ac888a/cenc.mpd",
+          "type": "MPD",
+          "key": "8c89029c7bdf27d5fcb54fc2245017e3:93d6952efbbbe09c24040a6fe2ddec8b",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2dpztxu41a/out/v1/dd8bf3de162b49d9a223311038ac888a/cenc.mpd?|drmScheme=clearkey&drmLicense=8c89029c7bdf27d5fcb54fc2245017e3:93d6952efbbbe09c24040a6fe2ddec8b"
+        },
+        {
+          "name": "SONYLIV PPV - AQ",
+          "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/uhgqrzuagc/out/v1/5af2a12cd9d14834a4a230674d4df84b/cenc.mpd",
+          "type": "MPD",
+          "key": "955228ba575326f714df65b8c2c5a4b9:48e86bfa130c81e924272fc7e33395bd",
+          "formatted_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/uhgqrzuagc/out/v1/5af2a12cd9d14834a4a230674d4df84b/cenc.mpd?|drmScheme=clearkey&drmLicense=955228ba575326f714df65b8c2c5a4b9:48e86bfa130c81e924272fc7e33395bd"
+        },
+        {
+          "name": "VIX SPANISH - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ebo0movcha/out/v1/59dc0639d2c44432bf89984131478749/cenc.mpd",
+          "type": "MPD",
+          "key": "2c12692fbcd88811377531f5079df682:1aee827067b2870e8dc3c2cf82c0ed26",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ebo0movcha/out/v1/59dc0639d2c44432bf89984131478749/cenc.mpd?|drmScheme=clearkey&drmLicense=2c12692fbcd88811377531f5079df682:1aee827067b2870e8dc3c2cf82c0ed26"
+        },
+        {
+          "name": "SONYLIV ENG - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf"
+        }
+      ]
     },
     {
       "category": "Football",
