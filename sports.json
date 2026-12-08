@@ -1,5 +1,5 @@
 {
-  "last_updated": "08/12/2026, 08:01:54 PM",
+  "last_updated": "08/12/2026, 08:06:35 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 58,
   "matches": [
@@ -234,6 +234,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bunlbkpqpp/out/v1/d3d6f98918364f9384f6e50bf20c7b2d/cenc.mpd",
+          "type": "MPD",
+          "key": "65291352d820745b62afe459dc93fbd1:ab8892691887310e612d22fcc14f1c90",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bunlbkpqpp/out/v1/d3d6f98918364f9384f6e50bf20c7b2d/cenc.mpd?|drmScheme=clearkey&drmLicense=65291352d820745b62afe459dc93fbd1:ab8892691887310e612d22fcc14f1c90"
+        },
+        {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eg0zsho8ni/out/v1/9c3ffc9b630b49f1b5b53be42d15325d/cenc.mpd",
           "type": "MPD",
@@ -291,6 +298,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1uumioseep/out/v1/982371f854204375b1aeb6264355e2b5/cenc.mpd",
+          "type": "MPD",
+          "key": "c360034258fa80fa3be670cf8fa91530:b48db81de27a355a383f75f37b835bfa",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1uumioseep/out/v1/982371f854204375b1aeb6264355e2b5/cenc.mpd?|drmScheme=clearkey&drmLicense=c360034258fa80fa3be670cf8fa91530:b48db81de27a355a383f75f37b835bfa"
+        },
+        {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4hvm3rqvmh/out/v1/19cdcbd5ab864561b21dbdd7102bdb71/cenc.mpd",
           "type": "MPD",
@@ -347,6 +361,13 @@
       "time": "🔴 TODAY · 01:30 AM",
       "is_today": true,
       "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mbq616chva/out/v1/b1f147aefdb44fbf8e68f6f1ce6542ab/cenc.mpd",
+          "type": "MPD",
+          "key": "98371c69d8ada85358f01e5fe1ee4529:aae773263b0b5bf95a1ad0ac94793fe4",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mbq616chva/out/v1/b1f147aefdb44fbf8e68f6f1ce6542ab/cenc.mpd?|drmScheme=clearkey&drmLicense=98371c69d8ada85358f01e5fe1ee4529:aae773263b0b5bf95a1ad0ac94793fe4"
+        },
         {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2dpztxu41a/out/v1/dd8bf3de162b49d9a223311038ac888a/cenc.mpd",
@@ -427,6 +448,20 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecrn9csuu1/out/v1/63af715151f34e219c02200efcd3da9a/cenc.mpd",
+          "type": "MPD",
+          "key": "c764544f8be7662942fabfa5abf72c32:47936d282cde8172c2bbd513a609bc30",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecrn9csuu1/out/v1/63af715151f34e219c02200efcd3da9a/cenc.mpd?|drmScheme=clearkey&drmLicense=c764544f8be7662942fabfa5abf72c32:47936d282cde8172c2bbd513a609bc30"
+        },
+        {
+          "name": "SONYLIV PPV - AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/adv4vaywq5/out/v1/314b0cc5fc6643ae95c7e47b5c40c167/cenc.mpd",
+          "type": "MPD",
+          "key": "14ced10bc5d35ecb395468c42c5cf63b:c3860eaf1e9a9d0bb669aaa2d6ea6d05",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/adv4vaywq5/out/v1/314b0cc5fc6643ae95c7e47b5c40c167/cenc.mpd?|drmScheme=clearkey&drmLicense=14ced10bc5d35ecb395468c42c5cf63b:c3860eaf1e9a9d0bb669aaa2d6ea6d05"
+        },
+        {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wogigzyyhr/out/v1/bf85aac6801e4deb862b3b01ead557e5/cenc.mpd",
           "type": "MPD",
@@ -439,13 +474,6 @@
           "type": "MPD",
           "key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|Origin=https://amazon.com&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0?|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-        },
-        {
-          "name": "SONYLIV PPV - AQ",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/adv4vaywq5/out/v1/314b0cc5fc6643ae95c7e47b5c40c167/cenc.mpd",
-          "type": "MPD",
-          "key": "14ced10bc5d35ecb395468c42c5cf63b:c3860eaf1e9a9d0bb669aaa2d6ea6d05",
-          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/adv4vaywq5/out/v1/314b0cc5fc6643ae95c7e47b5c40c167/cenc.mpd?|drmScheme=clearkey&drmLicense=14ced10bc5d35ecb395468c42c5cf63b:c3860eaf1e9a9d0bb669aaa2d6ea6d05"
         },
         {
           "name": "PlayZTV Live",
@@ -469,6 +497,13 @@
       "time": "🔴 TODAY · 01:30 AM",
       "is_today": true,
       "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ztw000agva/out/v1/5cb862f094474a72be490c7f341c4653/cenc.mpd",
+          "type": "MPD",
+          "key": "0b6d9b3ac62352bd7eaa789fea870803:4f9ee24a2652e66a9a9aa24554b1b28b",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ztw000agva/out/v1/5cb862f094474a72be490c7f341c4653/cenc.mpd?|drmScheme=clearkey&drmLicense=0b6d9b3ac62352bd7eaa789fea870803:4f9ee24a2652e66a9a9aa24554b1b28b"
+        },
         {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wrfbhxf7qa/out/v1/26e041ef483344419409c266d47b9e74/cenc.mpd",
