@@ -1,5 +1,5 @@
 {
-  "last_updated": "08/12/2026, 06:41:40 PM",
+  "last_updated": "08/12/2026, 06:46:37 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 61,
   "matches": [
@@ -365,7 +365,15 @@
       "title": "Memphis Grizzlies vs San Antonio Spurs",
       "time": "🔴 TODAY · 08:00 AM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "TSN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "type": "MPD",
+          "key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd?|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        }
+      ]
     },
     {
       "category": "Hockey",
