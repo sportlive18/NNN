@@ -1,5 +1,5 @@
 {
-  "last_updated": "08/12/2026, 06:07:46 PM",
+  "last_updated": "08/12/2026, 06:11:57 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 69,
   "matches": [
@@ -391,6 +391,13 @@
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iosabvj67h/out/v1/cd130caed99941879322dd5192792a1c/cenc.mpd?|drmScheme=clearkey&drmLicense=2be8b47310848f2aa3860a408dbb1f5a:e76e2af8506c1484b18e992049ca23c0"
         },
         {
+          "name": "HD SERVER",
+          "url": "https://chatgpt.hereisman.net/playlist/62128/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https://chatgpt.hereisman.net/playlist/62128/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
+        {
           "name": "SONYLIV ENG - AQ",
           "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796793490~acl=/*~id=52305697328311230189730997424035~hmac=76117c9a8d0e7ab1f6efe191b569ef8d181c1788a20a8b785a07296a0dcca6ea",
           "type": "M3U8",
@@ -405,11 +412,11 @@
           "formatted_url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8|referer=https://tapmad.com/"
         },
         {
-          "name": "HD SERVER",
-          "url": "https://chatgpt.hereisman.net/playlist/62128/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": "https://chatgpt.hereisman.net/playlist/62128/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          "name": "STAN SPORTS AQ (AUS) ",
+          "url": "https://fastlylive.stan.video/out/v1/live/live-8097175C/CENCxALL/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b184842061a6b18413a07501a7d5c11c75244c79c8f1d43a25555b7190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d38303937313735432f43454e4378414c4c3a00011170005820d01d5fd90d82024b01fbfa02c90c593c56e324653c3309352d49fc8e8313e31e",
+          "type": "MPD",
+          "key": "7c58b76e4f7e3817871a9b1fa65c7c10:3ab42d40e3ebfe398d811648a5d85697",
+          "formatted_url": "https://fastlylive.stan.video/out/v1/live/live-8097175C/CENCxALL/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b184842061a6b18413a07501a7d5c11c75244c79c8f1d43a25555b7190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d38303937313735432f43454e4378414c4c3a00011170005820d01d5fd90d82024b01fbfa02c90c593c56e324653c3309352d49fc8e8313e31e?|drmScheme=clearkey&drmLicense=7c58b76e4f7e3817871a9b1fa65c7c10:3ab42d40e3ebfe398d811648a5d85697"
         },
         {
           "name": "SD STREAM",
@@ -434,18 +441,11 @@
           "formatted_url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8"
         },
         {
-          "name": "HD STREAM ",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel20.m3u8",
+          "name": "TAPMAD - AQ",
+          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8|referer=https://tapmad.com/",
           "type": "M3U8",
           "key": null,
-          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel20.m3u8"
-        },
-        {
-          "name": "SD STREAM",
-          "url": "http://193.47.62.41/hls/LTTTAQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.41/hls/LTTTAQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          "formatted_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8|referer=https://tapmad.com/"
         }
       ]
     },
