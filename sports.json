@@ -1,5 +1,5 @@
 {
-  "last_updated": "08/12/2026, 11:16:49 AM",
+  "last_updated": "08/12/2026, 11:22:32 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 72,
   "matches": [
@@ -103,6 +103,13 @@
       "time": "🔴 TODAY · 05:00 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "LAB CHANNEL AQ ",
+          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dkcndo0k4x/out/v1/b51df00ca8d64090a53703fdf8d6056e/cenc.mpd",
+          "type": "MPD",
+          "key": "75f084b79b1232e12d63bc345b4b3391:4d3f64331c1e9c966b39290b0710d05c",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dkcndo0k4x/out/v1/b51df00ca8d64090a53703fdf8d6056e/cenc.mpd?|drmScheme=clearkey&drmLicense=75f084b79b1232e12d63bc345b4b3391:4d3f64331c1e9c966b39290b0710d05c"
+        },
         {
           "name": "FOX SOCCER PLUS HD ",
           "url": "https://hoast-plm.shop/playztv/links.php?id=foxsoccer.mpd",
