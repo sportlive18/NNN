@@ -1,7 +1,7 @@
 {
-  "last_updated": "08/12/2026, 09:21:58 AM",
+  "last_updated": "08/12/2026, 09:26:49 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 53,
+  "total": 65,
   "matches": [
     {
       "category": "Wwe",
@@ -359,9 +359,93 @@
       ]
     },
     {
+      "category": "Basketball",
+      "title": "Atlanta Hawks vs Boston Celtics",
+      "time": "09/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Carolina Hurricanes vs New York Rangers",
+      "time": "09/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Montréal Canadiens vs Vegas Golden Knights",
+      "time": "09/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Florida Panthers vs Boston Bruins",
+      "time": "09/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Winnipeg Jets vs Philadelphia Flyers",
+      "time": "09/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Ottawa Senators vs Anaheim Ducks",
+      "time": "09/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Pittsburgh Penguins vs Chicago Blackhawks",
+      "time": "09/12/2026 · 06:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Minnesota Wild vs Edmonton Oilers",
+      "time": "09/12/2026 · 06:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "St. Louis Blues vs Colorado Avalanche",
+      "time": "09/12/2026 · 06:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Calgary Flames vs Nashville Predators",
+      "time": "09/12/2026 · 06:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
       "category": "Cricket",
       "title": "Australia vs New Zealand",
       "time": "09/12/2026 · 07:50 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Memphis Grizzlies vs San Antonio Spurs",
+      "time": "09/12/2026 · 08:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "San Jose Sharks vs Seattle Kraken",
+      "time": "09/12/2026 · 08:30 AM",
       "is_today": false,
       "streams": []
     },
