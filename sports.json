@@ -1,7 +1,7 @@
 {
-  "last_updated": "08/12/2026, 02:46:52 PM",
+  "last_updated": "08/12/2026, 02:52:08 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 72,
+  "total": 73,
   "matches": [
     {
       "category": "Wwe",
@@ -246,6 +246,28 @@
           "type": "M3U8",
           "key": null,
           "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251071_english_hls_baa49ca01799544_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
+        }
+      ]
+    },
+    {
+      "category": "Football",
+      "title": "FC Bayern München U19 vs Slavia Praha U19",
+      "time": "🔴 TODAY · 08:30 PM",
+      "is_today": true,
+      "streams": [
+        {
+          "name": "SONYLIV PPV - AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/baiaxcjpbi/out/v1/9b1ae077eba1455280c6bc045adb4508/cenc.mpd",
+          "type": "MPD",
+          "key": "f6de44d75c0aa27639dbd0ed312c1b87:c549d60751dbc9e70811c983ec526782",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/baiaxcjpbi/out/v1/9b1ae077eba1455280c6bc045adb4508/cenc.mpd?|drmScheme=clearkey&drmLicense=f6de44d75c0aa27639dbd0ed312c1b87:c549d60751dbc9e70811c983ec526782"
+        },
+        {
+          "name": "SONYLIV ENG - AQ (ASIA) ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796783783~acl=/*~id=71364994818658012333330888098665~hmac=2e89979806149393398d64d970ad2dac5a5a1a63aec967b33859e81a10cc458d",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796783783~acl=/*~id=71364994818658012333330888098665~hmac=2e89979806149393398d64d970ad2dac5a5a1a63aec967b33859e81a10cc458d"
         }
       ]
     },
