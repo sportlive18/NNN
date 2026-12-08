@@ -1,7 +1,7 @@
 {
-  "last_updated": "08/12/2026, 06:21:46 PM",
+  "last_updated": "08/12/2026, 06:27:00 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 72,
+  "total": 70,
   "matches": [
     {
       "category": "Wwe",
@@ -331,14 +331,30 @@
       "title": "Wrexham vs Charlton Athletic",
       "time": "09/12/2026 · 01:15 AM",
       "is_today": false,
-      "streams": []
+      "streams": [
+        {
+          "name": "HD STREAM ",
+          "url": "https://live1.quickscoreboardz.com/live/channel3/playlist.m3u8?wsSecret=bfc01d75947a1a5f7c462b472742af6b&wsABSTime=1796797150|referer=https://soco.domainkqt.cc/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live1.quickscoreboardz.com/live/channel3/playlist.m3u8?wsSecret=bfc01d75947a1a5f7c462b472742af6b&wsABSTime=1796797150|referer=https://soco.domainkqt.cc/"
+        }
+      ]
     },
     {
       "category": "Football",
       "title": "Millwall vs Sheffield United",
       "time": "09/12/2026 · 01:15 AM",
       "is_today": false,
-      "streams": []
+      "streams": [
+        {
+          "name": "HD STREAM ",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel8.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel8.m3u8"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -352,7 +368,15 @@
       "title": "Queens Park Rangers vs Wolverhampton",
       "time": "09/12/2026 · 01:15 AM",
       "is_today": false,
-      "streams": []
+      "streams": [
+        {
+          "name": "HD STREAM ",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel28.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel28.m3u8"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -366,7 +390,15 @@
       "title": "Blackburn Rovers vs Norwich City",
       "time": "09/12/2026 · 01:15 AM",
       "is_today": false,
-      "streams": []
+      "streams": [
+        {
+          "name": "HD STREAM ",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel25.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel25.m3u8"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -581,20 +613,6 @@
       "category": "Hockey",
       "title": "Calgary Flames vs Nashville Predators",
       "time": "09/12/2026 · 06:30 AM",
-      "is_today": false,
-      "streams": []
-    },
-    {
-      "category": "Cricket",
-      "title": "Australia vs New Zealand",
-      "time": "09/12/2026 · 07:50 AM",
-      "is_today": false,
-      "streams": []
-    },
-    {
-      "category": "Cricket",
-      "title": "Australia vs New Zealand",
-      "time": "09/12/2026 · 07:50 AM",
       "is_today": false,
       "streams": []
     },
