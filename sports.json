@@ -1,5 +1,5 @@
 {
-  "last_updated": "08/12/2026, 02:01:31 AM",
+  "last_updated": "08/12/2026, 02:06:31 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 56,
   "matches": [
@@ -426,6 +426,13 @@
       "time": "🔴 TODAY · 07:30 AM",
       "is_today": true,
       "streams": [
+        {
+          "name": "SPORTSNET+ - AQ ",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/2bppvwdzf6/2bppvwdzf6/cenc.mpd",
+          "type": "MPD",
+          "key": "01630d58bab3e28d2b3d341b759f31d7:974fae680d2a506872091e8add08d16f",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/2bppvwdzf6/2bppvwdzf6/cenc.mpd?|drmScheme=clearkey&drmLicense=01630d58bab3e28d2b3d341b759f31d7:974fae680d2a506872091e8add08d16f"
+        },
         {
           "name": "PREMIER SPORTS - AQ",
           "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
