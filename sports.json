@@ -1,5 +1,5 @@
 {
-  "last_updated": "09/12/2026, 01:06:54 PM",
+  "last_updated": "09/12/2026, 01:11:46 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 59,
   "matches": [
@@ -232,6 +232,13 @@
           "type": "M3U8",
           "key": null,
           "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8"
+        },
+        {
+          "name": "FANCODE [IND]",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251156_english_hls_691d0d362670550_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251156_english_hls_691d0d362670550_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
         }
       ]
     },
@@ -254,6 +261,13 @@
           "type": "MPD",
           "key": "499519c0bfb945c69b9caaf1fc3c14d1:36038d0ba5a147469a29c957767ec513",
           "formatted_url": "https://dice-live-eu.akamaized.net/hdntl=exp=1796906430~acl=*dash%2flive%2f2001564%2f320697-341331%2f*!*dash%2flive%2f2001564-b%2f320697-341331-b%2f*~id=1b140c77-68ad-43d1-bcb5-d248d2ad4427~data=hdntl,dWlkPVpNcEQ3THxhMzE2NmJkMi1iN2VmLTRmZGMtYjVjMS05MGM4NWUyNDY5ZDcmc3JjPWRnZSZpcD0xMzUuMTE5LjIzOS4zNiZleHA9MTc5NjkwNjQ2MCZlaWQ9MzIwNjk3JmNpZD1kY2UudWVmYXR2Jm9pZD0xOTYmdHlwZT1MSVZFJmRhcD0w~hmac=35a64be0fbaf6c16655193ff23fd51cd6abaf1252fd714d9ebcce3f918c15ec2/dash/live/2001564/320697-341331/manifest-d.mpd?|drmScheme=clearkey&drmLicense=499519c0bfb945c69b9caaf1fc3c14d1:36038d0ba5a147469a29c957767ec513"
+        },
+        {
+          "name": "STAN SPORTS - AQ",
+          "url": "https://fastlylive.stan.video/out/v1/live/live-8606557C/CENCxALL/hls.m3u8|common-access-token=d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b195810061a6b195108075046898be377d84a7f85034b7fa695ea56190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d38363036353537432f43454e4378414c4c3a0001117000582010922ef9976ff3da4fb85633ebb08857186e045113c64f661e5873e3d4b4be7c",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://fastlylive.stan.video/out/v1/live/live-8606557C/CENCxALL/hls.m3u8|common-access-token=d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b195810061a6b195108075046898be377d84a7f85034b7fa695ea56190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d38363036353537432f43454e4378414c4c3a0001117000582010922ef9976ff3da4fb85633ebb08857186e045113c64f661e5873e3d4b4be7c"
         }
       ]
     },
@@ -277,6 +291,13 @@
       "time": "🔴 TODAY · 07:30 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "SONYLIV - AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hmswjxwa8q/out/v1/ec6a97f9b883421394a5a4689ec86422/cenc.mpd",
+          "type": "MPD",
+          "key": "8712e10838a0d92a1d634ab923396a4f:338bc5ced3de5431ebd2812420ff4142",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hmswjxwa8q/out/v1/ec6a97f9b883421394a5a4689ec86422/cenc.mpd?|drmScheme=clearkey&drmLicense=8712e10838a0d92a1d634ab923396a4f:338bc5ced3de5431ebd2812420ff4142"
+        },
         {
           "name": "SD STREAM",
           "url": "http://193.47.62.41/hls/KTTTAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
