@@ -1,7 +1,7 @@
 {
-  "last_updated": "09/12/2026, 02:47:00 PM",
+  "last_updated": "09/12/2026, 02:58:49 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 55,
+  "total": 56,
   "matches": [
     {
       "category": "Cricket",
@@ -216,36 +216,7 @@
       "title": "Gol Gohar Sirjan vs Al-Muharraq SC",
       "time": "🔴 TODAY · 07:15 PM",
       "is_today": true,
-      "streams": [
-        {
-          "name": "TAPMAD - AQ",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
-        },
-        {
-          "name": "PlayZ TV LIVE",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8?|Referer=https://xlz.domainkqt.cc/",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8?|Referer=https://xlz.domainkqt.cc/"
-        },
-        {
-          "name": "FANCODE [IND]",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4249035_english_hls_1937857a7c85048_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4249035_english_hls_1937857a7c85048_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
-        },
-        {
-          "name": "LOW SERVER",
-          "url": "http://193.47.62.41/hls/KTTTA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.41/hls/KTTTA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
-        }
-      ]
+      "streams": []
     },
     {
       "category": "Football",
@@ -387,6 +358,35 @@
           "type": "M3U8",
           "key": null,
           "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251072_english_hls_534c74ab7243688_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
+        }
+      ]
+    },
+    {
+      "category": "Football",
+      "title": "PSV Eindhoven U19 vs Atlético Madrid U19",
+      "time": "🔴 TODAY · 08:30 PM",
+      "is_today": true,
+      "streams": [
+        {
+          "name": "SONYLIV PPV - AQ",
+          "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/udtud46wrp/out/v1/c65e4e7fbbe6460cb023d76eefefd5dc/cenc.mpd",
+          "type": "MPD",
+          "key": "e7623e82f32aa05ce4b7c43c0b62e86b:769d345be510ecad1f9a2d719373fbce",
+          "formatted_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/udtud46wrp/out/v1/c65e4e7fbbe6460cb023d76eefefd5dc/cenc.mpd?|drmScheme=clearkey&drmLicense=e7623e82f32aa05ce4b7c43c0b62e86b:769d345be510ecad1f9a2d719373fbce"
+        },
+        {
+          "name": "PLAYZTV AQ ",
+          "url": "https://dice-live-eu.akamaized.net/hdntl=exp=1796913630~acl=*dash%2flive%2f2019457%2f320698-341338%2f*!*dash%2flive%2f2019457-b%2f320698-341338-b%2f*~id=f1731b48-79f1-49f8-825c-6d716cc25f37~data=hdntl,dWlkPWdUc1VLanxkYmIyMzk3MS0xOTQ1LTQ1MGEtYjliZS01YTJmNmExNGQ1YjUmc3JjPWRnZSZpcD00LjIzNi4xNTEuNiZleHA9MTc5NjkxMzY1OSZlaWQ9MzIwNjk4JmNpZD1kY2UudWVmYXR2Jm9pZD0xOTYmdHlwZT1MSVZFJmRhcD0w~hmac=da1f8616fc049c48c130fbf4a8988de7f65ff30bb1a02aaf961f41d4575b18f6/dash/live/2019457/320698-341338/manifest-d.mpd",
+          "type": "MPD",
+          "key": "4ee9be11e7d545509215ed845409cd8f:aad608a2052e4dfe899901379876ed27",
+          "formatted_url": "https://dice-live-eu.akamaized.net/hdntl=exp=1796913630~acl=*dash%2flive%2f2019457%2f320698-341338%2f*!*dash%2flive%2f2019457-b%2f320698-341338-b%2f*~id=f1731b48-79f1-49f8-825c-6d716cc25f37~data=hdntl,dWlkPWdUc1VLanxkYmIyMzk3MS0xOTQ1LTQ1MGEtYjliZS01YTJmNmExNGQ1YjUmc3JjPWRnZSZpcD00LjIzNi4xNTEuNiZleHA9MTc5NjkxMzY1OSZlaWQ9MzIwNjk4JmNpZD1kY2UudWVmYXR2Jm9pZD0xOTYmdHlwZT1MSVZFJmRhcD0w~hmac=da1f8616fc049c48c130fbf4a8988de7f65ff30bb1a02aaf961f41d4575b18f6/dash/live/2019457/320698-341338/manifest-d.mpd?|drmScheme=clearkey&drmLicense=4ee9be11e7d545509215ed845409cd8f:aad608a2052e4dfe899901379876ed27"
+        },
+        {
+          "name": "SONYLIV ENG - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037140/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796870467~acl=/*~id=78441577261942961005962696812197~hmac=717a18c6be43842c794203ecc895c86e07831232f567091fd1c42be22038b503",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037140/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796870467~acl=/*~id=78441577261942961005962696812197~hmac=717a18c6be43842c794203ecc895c86e07831232f567091fd1c42be22038b503"
         }
       ]
     },
