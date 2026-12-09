@@ -1,5 +1,5 @@
 {
-  "last_updated": "09/12/2026, 11:16:39 PM",
+  "last_updated": "09/12/2026, 11:21:32 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 44,
   "matches": [
@@ -714,7 +714,15 @@
       "title": "New Zealand Women vs Bangladesh Women",
       "time": "🔴 TODAY · 08:30 AM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "TNT SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "type": "MPD",
+          "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd?|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+        }
+      ]
     },
     {
       "category": "Cricket",
