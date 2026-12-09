@@ -1,5 +1,5 @@
 {
-  "last_updated": "09/12/2026, 01:27:49 PM",
+  "last_updated": "09/12/2026, 01:32:02 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 59,
   "matches": [
@@ -321,11 +321,32 @@
       "is_today": true,
       "streams": [
         {
-          "name": "SONYLIV - AQ",
+          "name": "SONYLIV PPV - AQ",
           "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hmswjxwa8q/out/v1/ec6a97f9b883421394a5a4689ec86422/cenc.mpd",
           "type": "MPD",
           "key": "8712e10838a0d92a1d634ab923396a4f:338bc5ced3de5431ebd2812420ff4142",
           "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hmswjxwa8q/out/v1/ec6a97f9b883421394a5a4689ec86422/cenc.mpd?|drmScheme=clearkey&drmLicense=8712e10838a0d92a1d634ab923396a4f:338bc5ced3de5431ebd2812420ff4142"
+        },
+        {
+          "name": "SONYLIV ENG - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796865605~acl=/*~id=02304945348452418628990551793640~hmac=e3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796865605~acl=/*~id=02304945348452418628990551793640~hmac=e3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e"
+        },
+        {
+          "name": "SONYLIV HIN - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796865605~acl=/*~id=02304945348452418628990551793640~hmac=e3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796865605~acl=/*~id=02304945348452418628990551793640~hmac=e3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e"
+        },
+        {
+          "name": "SONYLIV BEN - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796865605~acl=/*~id=02304945348452418628990551793640~hmac=e3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796865605~acl=/*~id=02304945348452418628990551793640~hmac=e3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e"
         },
         {
           "name": "SD STREAM",
