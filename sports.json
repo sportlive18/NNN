@@ -1,5 +1,5 @@
 {
-  "last_updated": "09/12/2026, 01:22:06 PM",
+  "last_updated": "09/12/2026, 01:27:49 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 59,
   "matches": [
@@ -249,11 +249,11 @@
       "is_today": true,
       "streams": [
         {
-          "name": "TNT SPORTS - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "name": "SONYLIV PPV - AQ",
+          "url": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/82so89kkuj/out/v1/81a9cd2eb10e4c37bbee64c7ca7d8d2f/cenc.mpd",
           "type": "MPD",
-          "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd?|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+          "key": "ebebabcf72495d8f5b0efded492dbf01:bdf461662a90ff9e62616bd22bb3f886",
+          "formatted_url": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/82so89kkuj/out/v1/81a9cd2eb10e4c37bbee64c7ca7d8d2f/cenc.mpd?|drmScheme=clearkey&drmLicense=ebebabcf72495d8f5b0efded492dbf01:bdf461662a90ff9e62616bd22bb3f886"
         },
         {
           "name": "UEFAA TV - AQ",
@@ -263,11 +263,25 @@
           "formatted_url": "https://dice-live-eu.akamaized.net/hdntl=exp=1796906430~acl=*dash%2flive%2f2001564%2f320697-341331%2f*!*dash%2flive%2f2001564-b%2f320697-341331-b%2f*~id=1b140c77-68ad-43d1-bcb5-d248d2ad4427~data=hdntl,dWlkPVpNcEQ3THxhMzE2NmJkMi1iN2VmLTRmZGMtYjVjMS05MGM4NWUyNDY5ZDcmc3JjPWRnZSZpcD0xMzUuMTE5LjIzOS4zNiZleHA9MTc5NjkwNjQ2MCZlaWQ9MzIwNjk3JmNpZD1kY2UudWVmYXR2Jm9pZD0xOTYmdHlwZT1MSVZFJmRhcD0w~hmac=35a64be0fbaf6c16655193ff23fd51cd6abaf1252fd714d9ebcce3f918c15ec2/dash/live/2001564/320697-341331/manifest-d.mpd?|drmScheme=clearkey&drmLicense=499519c0bfb945c69b9caaf1fc3c14d1:36038d0ba5a147469a29c957767ec513"
         },
         {
-          "name": "STAN SPORTS - AQ",
-          "url": "https://fastlylive.stan.video/out/v1/live/live-8606557C/CENCxALL/hls.m3u8|common-access-token=d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b195810061a6b195108075046898be377d84a7f85034b7fa695ea56190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d38363036353537432f43454e4378414c4c3a0001117000582010922ef9976ff3da4fb85633ebb08857186e045113c64f661e5873e3d4b4be7c",
+          "name": "TNT SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "type": "MPD",
+          "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd?|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+        },
+        {
+          "name": "STAN SPORTS - AQ (AUS) ",
+          "url": "https://fastlylive.stan.video/out/v1/live/live-8606557C/CENCxALL/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b19582f061a6b1951270750bc0ed28139db426ca5be2aa643cee257190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d38363036353537432f43454e4378414c4c3a00011170005820888f5c8195783a83127d40dfc9d0a0458c34bd83b0e01e8f2f66f1620c270811",
+          "type": "MPD",
+          "key": "f1c0ebdddbd83872b3f4ef1c522f90e3:c1b0674341dad229b4d797292590ac8c",
+          "formatted_url": "https://fastlylive.stan.video/out/v1/live/live-8606557C/CENCxALL/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b19582f061a6b1951270750bc0ed28139db426ca5be2aa643cee257190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d38363036353537432f43454e4378414c4c3a00011170005820888f5c8195783a83127d40dfc9d0a0458c34bd83b0e01e8f2f66f1620c270811?|drmScheme=clearkey&drmLicense=f1c0ebdddbd83872b3f4ef1c522f90e3:c1b0674341dad229b4d797292590ac8c"
+        },
+        {
+          "name": "SONYLIV ENG - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796864995~acl=/*~id=39081951718841955452531891705957~hmac=346a72e49c801cbbe9fa65c8aa9638cb4ea3efe681d2164431eb4ff389f6610a",
           "type": "M3U8",
           "key": null,
-          "formatted_url": "https://fastlylive.stan.video/out/v1/live/live-8606557C/CENCxALL/hls.m3u8|common-access-token=d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b195810061a6b195108075046898be377d84a7f85034b7fa695ea56190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d38363036353537432f43454e4378414c4c3a0001117000582010922ef9976ff3da4fb85633ebb08857186e045113c64f661e5873e3d4b4be7c"
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796864995~acl=/*~id=39081951718841955452531891705957~hmac=346a72e49c801cbbe9fa65c8aa9638cb4ea3efe681d2164431eb4ff389f6610a"
         }
       ]
     },
