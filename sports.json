@@ -1,7 +1,7 @@
 {
-  "last_updated": "09/12/2026, 05:41:28 PM",
+  "last_updated": "09/12/2026, 05:47:47 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 55,
+  "total": 48,
   "matches": [
     {
       "category": "Cricket",
@@ -70,351 +70,6 @@
     },
     {
       "category": "Football",
-      "title": "Arsenal U19 vs Real Madrid U19",
-      "time": "🔴 TODAY · 06:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "SONYLIV PPV - AQ",
-          "url": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/82so89kkuj/out/v1/81a9cd2eb10e4c37bbee64c7ca7d8d2f/cenc.mpd",
-          "type": "MPD",
-          "key": "ebebabcf72495d8f5b0efded492dbf01:bdf461662a90ff9e62616bd22bb3f886",
-          "formatted_url": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/82so89kkuj/out/v1/81a9cd2eb10e4c37bbee64c7ca7d8d2f/cenc.mpd?|drmScheme=clearkey&drmLicense=ebebabcf72495d8f5b0efded492dbf01:bdf461662a90ff9e62616bd22bb3f886"
-        },
-        {
-          "name": "UEFAA TV - AQ",
-          "url": "https://dice-live-eu.akamaized.net/hdntl=exp=1796906430~acl=*dash%2flive%2f2001564%2f320697-341331%2f*!*dash%2flive%2f2001564-b%2f320697-341331-b%2f*~id=1b140c77-68ad-43d1-bcb5-d248d2ad4427~data=hdntl,dWlkPVpNcEQ3THxhMzE2NmJkMi1iN2VmLTRmZGMtYjVjMS05MGM4NWUyNDY5ZDcmc3JjPWRnZSZpcD0xMzUuMTE5LjIzOS4zNiZleHA9MTc5NjkwNjQ2MCZlaWQ9MzIwNjk3JmNpZD1kY2UudWVmYXR2Jm9pZD0xOTYmdHlwZT1MSVZFJmRhcD0w~hmac=35a64be0fbaf6c16655193ff23fd51cd6abaf1252fd714d9ebcce3f918c15ec2/dash/live/2001564/320697-341331/manifest-d.mpd",
-          "type": "MPD",
-          "key": "499519c0bfb945c69b9caaf1fc3c14d1:36038d0ba5a147469a29c957767ec513",
-          "formatted_url": "https://dice-live-eu.akamaized.net/hdntl=exp=1796906430~acl=*dash%2flive%2f2001564%2f320697-341331%2f*!*dash%2flive%2f2001564-b%2f320697-341331-b%2f*~id=1b140c77-68ad-43d1-bcb5-d248d2ad4427~data=hdntl,dWlkPVpNcEQ3THxhMzE2NmJkMi1iN2VmLTRmZGMtYjVjMS05MGM4NWUyNDY5ZDcmc3JjPWRnZSZpcD0xMzUuMTE5LjIzOS4zNiZleHA9MTc5NjkwNjQ2MCZlaWQ9MzIwNjk3JmNpZD1kY2UudWVmYXR2Jm9pZD0xOTYmdHlwZT1MSVZFJmRhcD0w~hmac=35a64be0fbaf6c16655193ff23fd51cd6abaf1252fd714d9ebcce3f918c15ec2/dash/live/2001564/320697-341331/manifest-d.mpd?|drmScheme=clearkey&drmLicense=499519c0bfb945c69b9caaf1fc3c14d1:36038d0ba5a147469a29c957767ec513"
-        },
-        {
-          "name": "TNT SPORTS - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "type": "MPD",
-          "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd?|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
-        },
-        {
-          "name": "STAN SPORTS - AQ (AUS) ",
-          "url": "https://fastlylive.stan.video/out/v1/live/live-8606557C/CENCxALL/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b19582f061a6b1951270750bc0ed28139db426ca5be2aa643cee257190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d38363036353537432f43454e4378414c4c3a00011170005820888f5c8195783a83127d40dfc9d0a0458c34bd83b0e01e8f2f66f1620c270811",
-          "type": "MPD",
-          "key": "f1c0ebdddbd83872b3f4ef1c522f90e3:c1b0674341dad229b4d797292590ac8c",
-          "formatted_url": "https://fastlylive.stan.video/out/v1/live/live-8606557C/CENCxALL/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b19582f061a6b1951270750bc0ed28139db426ca5be2aa643cee257190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d38363036353537432f43454e4378414c4c3a00011170005820888f5c8195783a83127d40dfc9d0a0458c34bd83b0e01e8f2f66f1620c270811?|drmScheme=clearkey&drmLicense=f1c0ebdddbd83872b3f4ef1c522f90e3:c1b0674341dad229b4d797292590ac8c"
-        },
-        {
-          "name": "SONYLIV ENG - AQ",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796864995~acl=/*~id=39081951718841955452531891705957~hmac=346a72e49c801cbbe9fa65c8aa9638cb4ea3efe681d2164431eb4ff389f6610a",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796864995~acl=/*~id=39081951718841955452531891705957~hmac=346a72e49c801cbbe9fa65c8aa9638cb4ea3efe681d2164431eb4ff389f6610a"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "Gol Gohar Sirjan vs Al-Muharraq SC",
-      "time": "🔴 TODAY · 07:15 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "TAPMAD - AQ",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
-        },
-        {
-          "name": "PlayZ TV LIVE",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8?|Referer=https://xlz.domainkqt.cc/",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8?|Referer=https://xlz.domainkqt.cc/"
-        },
-        {
-          "name": "FANCODE [IND]",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4249035_english_hls_1937857a7c85048_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4249035_english_hls_1937857a7c85048_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
-        },
-        {
-          "name": "LOW SERVER",
-          "url": "http://193.47.62.41/hls/KTTTA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.41/hls/KTTTA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "Arkadag FK vs Al-Jazira",
-      "time": "🔴 TODAY · 07:15 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "TAPMAD - AQ",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
-        },
-        {
-          "name": "PlayZ TV LIVE",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?|Referer=https://xlz.domainkqt.cc/",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?|Referer=https://xlz.domainkqt.cc/"
-        },
-        {
-          "name": "FANCODE [IND]",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4249036_english_hls_b84246bce190268_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4249036_english_hls_b84246bce190268_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
-        },
-        {
-          "name": "SD STREAM",
-          "url": "http://193.47.62.41/hls/HYHYHYAAAAAQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.41/hls/HYHYHYAAAAAQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "Mohun Bagan Super Giant vs Bengaluru FC",
-      "time": "🔴 TODAY · 07:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "SONYLIV PPV - AQ",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hmswjxwa8q/out/v1/ec6a97f9b883421394a5a4689ec86422/cenc.mpd",
-          "type": "MPD",
-          "key": "8712e10838a0d92a1d634ab923396a4f:338bc5ced3de5431ebd2812420ff4142",
-          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hmswjxwa8q/out/v1/ec6a97f9b883421394a5a4689ec86422/cenc.mpd?|drmScheme=clearkey&drmLicense=8712e10838a0d92a1d634ab923396a4f:338bc5ced3de5431ebd2812420ff4142"
-        },
-        {
-          "name": "SONYLIV ENG - AQ",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796865605~acl=/*~id=02304945348452418628990551793640~hmac=e3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796865605~acl=/*~id=02304945348452418628990551793640~hmac=e3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e"
-        },
-        {
-          "name": "SONYLIV HIN - AQ",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796865605~acl=/*~id=02304945348452418628990551793640~hmac=e3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796865605~acl=/*~id=02304945348452418628990551793640~hmac=e3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e"
-        },
-        {
-          "name": "SONYLIV BEN - AQ",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796865605~acl=/*~id=02304945348452418628990551793640~hmac=e3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796865605~acl=/*~id=02304945348452418628990551793640~hmac=e3cff874c58df23ad27a2b0e8a2b0c8a140a7265bbfc259a573ef3044a89b10e"
-        },
-        {
-          "name": "SD STREAM",
-          "url": "http://193.47.62.41/hls/KTTTAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.41/hls/KTTTAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        }
-      ]
-    },
-    {
-      "category": "Cricket",
-      "title": "ILT T20 vs ILT T20",
-      "time": "🔴 TODAY · 08:00 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "WILLOW - AQ",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcjcrftwjt/out/v1/43529684cb174fabba4830edfe7d279e/cenc.mpd",
-          "type": "MPD",
-          "key": "6021da0b9971189f34482f841e4043df:fb326e37e54a922b6a7515f1b25fb639",
-          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcjcrftwjt/out/v1/43529684cb174fabba4830edfe7d279e/cenc.mpd?|drmScheme=clearkey&drmLicense=6021da0b9971189f34482f841e4043df:fb326e37e54a922b6a7515f1b25fb639"
-        },
-        {
-          "name": "TNT SPORTS AQ ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "type": "MPD",
-          "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "name": "FANCODE - AQ",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "type": "MPD",
-          "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
-          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd?|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "name": "TAMASHA PRO AQ ",
-          "url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8"
-        },
-        {
-          "name": "UNITE8 HIN HD",
-          "url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8"
-        },
-        {
-          "name": "ZEE ZEST IN",
-          "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
-          "type": "MPD",
-          "key": "ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735",
-          "formatted_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd?|drmScheme=clearkey&drmLicense=ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735"
-        },
-        {
-          "name": "UNITE8 SPORTS IN",
-          "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
-          "type": "MPD",
-          "key": "d5859726f4804398b37aa6eb9d571a4f:11c43967054ad1765d919f854889912f",
-          "formatted_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd?|drmScheme=clearkey&drmLicense=d5859726f4804398b37aa6eb9d571a4f:11c43967054ad1765d919f854889912f"
-        },
-        {
-          "name": "FANCODE [IND]",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4251072_english_hls_534c74ab7243688_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251072_english_hls_534c74ab7243688_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "Al Nahda SC vs Al Faisaly SC",
-      "time": "🔴 TODAY · 09:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "TAPMAD - AQ",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8"
-        },
-        {
-          "name": "PlayZ TV LIVE",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?|Referer=https://xlz.domainkqt.cc/",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?|Referer=https://xlz.domainkqt.cc/"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "Al-Rayyan vs Al-Taawoun",
-      "time": "🔴 TODAY · 09:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "TAPMAD - AQ",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8"
-        },
-        {
-          "name": "PlayZ TV LIVE",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?|Referer=https://xlz.domainkqt.cc/",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?|Referer=https://xlz.domainkqt.cc/"
-        },
-        {
-          "name": "LOW SERVER",
-          "url": "http://193.47.62.55/hls/T666AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.55/hls/T666AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
-        },
-        {
-          "name": "FANCODE [IND]",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4249038_english_hls_48935e225581756_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4249038_english_hls_48935e225581756_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
-        },
-        {
-          "name": "SD STREAM",
-          "url": "http://193.47.62.55/hls/T666AAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.55/hls/T666AAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "Al Khaldiya vs Al Kuwait SC",
-      "time": "🔴 TODAY · 09:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "TAPMAD - AQ",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
-        },
-        {
-          "name": "PlayZ TV LIVE",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel16.m3u8?|Referer=https://xlz.domainkqt.cc/",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel16.m3u8?|Referer=https://xlz.domainkqt.cc/"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "Al-Wahda FC vs Nasaf Qarshi",
-      "time": "🔴 TODAY · 09:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "TAPMAD - AQ",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
-        },
-        {
-          "name": "PlayZ TV LIVE",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?|Referer=https://xlz.domainkqt.cc/",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?|Referer=https://xlz.domainkqt.cc/"
-        },
-        {
-          "name": "LOW SERVER",
-          "url": "http://193.47.62.55/hls/T666.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.55/hls/T666.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
-        },
-        {
-          "name": "SD STREAM",
-          "url": "http://193.47.62.55/hls/T666.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.55/hls/T666.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        }
-      ]
-    },
-    {
-      "category": "Football",
       "title": "Palmeiras vs CD Toluca",
       "time": "🔴 TODAY · 10:30 PM",
       "is_today": true,
@@ -463,11 +118,39 @@
       "is_today": true,
       "streams": [
         {
-          "name": "PlayZ TV LIVE",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kju1vrw3td/out/v1/a1fa0086a1044d6b8ab5759c78754ee7/cenc.mpd",
+          "type": "MPD",
+          "key": "6b06b5a8d1f64fa6d6f940722a3d7d84:e2e971f4fd42967352ffafc7ff21c01f",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kju1vrw3td/out/v1/a1fa0086a1044d6b8ab5759c78754ee7/cenc.mpd?|drmScheme=clearkey&drmLicense=6b06b5a8d1f64fa6d6f940722a3d7d84:e2e971f4fd42967352ffafc7ff21c01f"
+        },
+        {
+          "name": "SONYLIV PPV - AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8nbl6o5nji/out/v1/95a5d5e8af4040d78bab2b54fac02c8d/cenc.mpd",
+          "type": "MPD",
+          "key": "c45a757a21c86c608bcc01d40e1cfd07:8a1d22be171c5f839474887b17efdc3c",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8nbl6o5nji/out/v1/95a5d5e8af4040d78bab2b54fac02c8d/cenc.mpd?|drmScheme=clearkey&drmLicense=c45a757a21c86c608bcc01d40e1cfd07:8a1d22be171c5f839474887b17efdc3c"
+        },
+        {
+          "name": "DAZN DE - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tf0n0ibbkb/out/v1/35f59bba82e5432db6f051642c35c5bf/cenc.mpd",
+          "type": "MPD",
+          "key": "5a48b16b043e4406b963687dc597bae2:4c1bd716dd70a213d4ee26c46e45f286",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tf0n0ibbkb/out/v1/35f59bba82e5432db6f051642c35c5bf/cenc.mpd?|drmScheme=clearkey&drmLicense=5a48b16b043e4406b963687dc597bae2:4c1bd716dd70a213d4ee26c46e45f286"
+        },
+        {
+          "name": "PlayZTV Live",
+          "url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/62197\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/62197\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
+        {
+          "name": "SONYLIV ENG - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037141/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796880786~acl=/*~id=61821524803468593987094360531039~hmac=e23f3a3f4edde716e42c9b8ff592e76896a707322f2ffaa0911e6f2d85732c6c",
           "type": "M3U8",
           "key": null,
-          "formatted_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037141/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796880786~acl=/*~id=61821524803468593987094360531039~hmac=e23f3a3f4edde716e42c9b8ff592e76896a707322f2ffaa0911e6f2d85732c6c"
         },
         {
           "name": "TAPMAD - AQ",
@@ -475,6 +158,20 @@
           "type": "M3U8",
           "key": null,
           "formatted_url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8"
+        },
+        {
+          "name": "STAN SPORTS AQ (AUS) ",
+          "url": "https://fastlylive.stan.video/out/v1/live/live-8097226B/CENCxALL/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b1999cd061a6b1992c50750e0e7f45914c049f09197ab35497b7e3d190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d38303937323236422f43454e4378414c4c3a00011170005820d5d9d2e53a28e3085ccb6e7e69b025efabd24529711a50c7692d599a4801e718",
+          "type": "MPD",
+          "key": "dee33dc274fb3809b9504ac7d60bc80a:eef448f84517cd877e7ae8490e356813",
+          "formatted_url": "https://fastlylive.stan.video/out/v1/live/live-8097226B/CENCxALL/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b1999cd061a6b1992c50750e0e7f45914c049f09197ab35497b7e3d190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d38303937323236422f43454e4378414c4c3a00011170005820d5d9d2e53a28e3085ccb6e7e69b025efabd24529711a50c7692d599a4801e718?|drmScheme=clearkey&drmLicense=dee33dc274fb3809b9504ac7d60bc80a:eef448f84517cd877e7ae8490e356813"
+        },
+        {
+          "name": "SD STREAM",
+          "url": "https://hdl4.hzzdkj.cn/live/73222189.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://hdl4.hzzdkj.cn/live/73222189.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
         }
       ]
     },
@@ -485,11 +182,39 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0krk3fs9im/out/v1/9f1768c3e1454748aa67d9215cea4e8b/cenc.mpd",
+          "type": "MPD",
+          "key": "4909c0dcddcdcbce8ed26cf2cc6187e2:b8b6033767fc70aa652fcfb4ce2a1792",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0krk3fs9im/out/v1/9f1768c3e1454748aa67d9215cea4e8b/cenc.mpd?|drmScheme=clearkey&drmLicense=4909c0dcddcdcbce8ed26cf2cc6187e2:b8b6033767fc70aa652fcfb4ce2a1792"
+        },
+        {
+          "name": "SONYLIV PPV - AQ",
+          "url": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/dxxlsk9med/out/v1/423b78f5b5064a23865a4b01299f08cf/cenc.mpd",
+          "type": "MPD",
+          "key": "64ab1f35e3c82d1832c64606c99d1cbe:7098750516c1f25e87ac8bc2d3eb5145",
+          "formatted_url": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/dxxlsk9med/out/v1/423b78f5b5064a23865a4b01299f08cf/cenc.mpd?|drmScheme=clearkey&drmLicense=64ab1f35e3c82d1832c64606c99d1cbe:7098750516c1f25e87ac8bc2d3eb5145"
+        },
+        {
           "name": "TNT SPORTS - AQ",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd?",
           "type": "MPD",
           "key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
           "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd??|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
+        },
+        {
+          "name": "DAZN DE - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cpvnshq2lm/out/v1/e5b2d54a91b3443ea4a067371ab3e3cf/cenc.mpd",
+          "type": "MPD",
+          "key": "9df4871bec3a566eb4f4b4acb24c1703:eab88c3cf9c721d0e434cb94c3d53148",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cpvnshq2lm/out/v1/e5b2d54a91b3443ea4a067371ab3e3cf/cenc.mpd?|drmScheme=clearkey&drmLicense=9df4871bec3a566eb4f4b4acb24c1703:eab88c3cf9c721d0e434cb94c3d53148"
+        },
+        {
+          "name": "TWO SPORTS AQ ",
+          "url": "https://hoast-plm.shop/playztv/links.php?id=virgin2.mpd",
+          "type": "MPD",
+          "key": "6c4ef154df2f1c07704f4ffae4005be6:294e0a27e76c43aeb16c2b71fc201cfb",
+          "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=virgin2.mpd?|drmScheme=clearkey&drmLicense=6c4ef154df2f1c07704f4ffae4005be6:294e0a27e76c43aeb16c2b71fc201cfb"
         },
         {
           "name": "CBS SPORTS - AQ",
@@ -499,6 +224,20 @@
           "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd?|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
         },
         {
+          "name": "PlayZ TV Live",
+          "url": "https://live-pull.aisports.mobi/moviebox/device01/playlist.m3u8?sign=190a5c1e2db8f8acd010a4999d0f287b&t=1796824181|referer=https://sportslivenow.top/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live-pull.aisports.mobi/moviebox/device01/playlist.m3u8?sign=190a5c1e2db8f8acd010a4999d0f287b&t=1796824181|referer=https://sportslivenow.top/"
+        },
+        {
+          "name": "SONYLIV ENG - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2043696/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796880786~acl=/*~id=61821524803468593987094360531039~hmac=e23f3a3f4edde716e42c9b8ff592e76896a707322f2ffaa0911e6f2d85732c6c",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2043696/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796880786~acl=/*~id=61821524803468593987094360531039~hmac=e23f3a3f4edde716e42c9b8ff592e76896a707322f2ffaa0911e6f2d85732c6c"
+        },
+        {
           "name": "TAPMAD - AQ",
           "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8",
           "type": "M3U8",
@@ -506,11 +245,25 @@
           "formatted_url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8"
         },
         {
-          "name": "HD SERVER",
-          "url": "https://chatgpt.hereisman.net/playlist/62196/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+          "name": "PARAMOUNT+ HD",
+          "url": "https://chatgpt.hereisman.net/playlist/62196/load-playlist-multi?|Referer=https://gooz.aapmains.net",
           "type": "DIRECT",
           "key": null,
-          "formatted_url": "https://chatgpt.hereisman.net/playlist/62196/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          "formatted_url": "https://chatgpt.hereisman.net/playlist/62196/load-playlist-multi?|Referer=https://gooz.aapmains.net"
+        },
+        {
+          "name": "HD SERVER",
+          "url": "https://hdl4.hzzdkj.cn/live/64551271.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://hdl4.hzzdkj.cn/live/64551271.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
+        },
+        {
+          "name": "LOW SERVER",
+          "url": "http://193.47.62.55/hls/BGBGBG.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.55/hls/BGBGBG.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
         }
       ]
     },
@@ -911,6 +664,70 @@
     },
     {
       "category": "Cricket",
+      "title": "ILT T20 vs ILT T20",
+      "time": "10/12/2026 · 08:00 PM",
+      "is_today": false,
+      "streams": [
+        {
+          "name": "WILLOW - AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcjcrftwjt/out/v1/43529684cb174fabba4830edfe7d279e/cenc.mpd",
+          "type": "MPD",
+          "key": "6021da0b9971189f34482f841e4043df:fb326e37e54a922b6a7515f1b25fb639",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcjcrftwjt/out/v1/43529684cb174fabba4830edfe7d279e/cenc.mpd?|drmScheme=clearkey&drmLicense=6021da0b9971189f34482f841e4043df:fb326e37e54a922b6a7515f1b25fb639"
+        },
+        {
+          "name": "TNT SPORTS AQ ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "type": "MPD",
+          "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd?|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "name": "FANCODE - AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "type": "MPD",
+          "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd?|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "name": "TAMASHA PRO AQ ",
+          "url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8"
+        },
+        {
+          "name": "UNITE8 HIN HD",
+          "url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8"
+        },
+        {
+          "name": "ZEE ZEST IN",
+          "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
+          "type": "MPD",
+          "key": "ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735",
+          "formatted_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd?|drmScheme=clearkey&drmLicense=ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735"
+        },
+        {
+          "name": "UNITE8 SPORTS IN",
+          "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
+          "type": "MPD",
+          "key": "d5859726f4804398b37aa6eb9d571a4f:11c43967054ad1765d919f854889912f",
+          "formatted_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd?|drmScheme=clearkey&drmLicense=d5859726f4804398b37aa6eb9d571a4f:11c43967054ad1765d919f854889912f"
+        },
+        {
+          "name": "FANCODE [IND]",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251072_english_hls_534c74ab7243688_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251072_english_hls_534c74ab7243688_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
+        }
+      ]
+    },
+    {
+      "category": "Cricket",
       "title": "South Africa vs Bangladesh",
       "time": "10/12/2026 · 09:30 PM",
       "is_today": false,
@@ -1007,6 +824,21 @@
       "time": "11/12/2026 · 06:45 AM",
       "is_today": false,
       "streams": []
+    },
+    {
+      "category": "",
+      "title": "Asia Cup  vs Asia Cup",
+      "time": "11/12/2026 · 10:00 AM",
+      "is_today": false,
+      "streams": [
+        {
+          "name": "PlayZ TV",
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ]
     },
     {
       "category": "Mixed Martial Arts",
