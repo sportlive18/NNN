@@ -1,5 +1,5 @@
 {
-  "last_updated": "09/12/2026, 05:51:38 AM",
+  "last_updated": "09/12/2026, 05:56:34 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 59,
   "matches": [
@@ -1152,7 +1152,15 @@
       "title": "Jersey vs Uganda",
       "time": "🔴 TODAY · 08:45 AM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PlayZ TV Live",
+          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796814266~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=4b70dc178344827b40e840677d102bba080d232b6bb28280c0d33937e8700b1b/manifest.mpd?vcfilter=a334b73e-f39b-4f2a-b19f-44b2e4b266e7|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
+          "type": "MPD",
+          "key": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"mGn4BLoY1-UIy_94GCkiHA\",\"kid\":\"Ob0wLN7tNxCon7AE0jKrZw\"}],\"type\":\"temporary\"}",
+          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796814266~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=4b70dc178344827b40e840677d102bba080d232b6bb28280c0d33937e8700b1b/manifest.mpd?vcfilter=a334b73e-f39b-4f2a-b19f-44b2e4b266e7|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0?|drmScheme=clearkey&drmLicense={\"keys\":[{\"kty\":\"oct\",\"k\":\"mGn4BLoY1-UIy_94GCkiHA\",\"kid\":\"Ob0wLN7tNxCon7AE0jKrZw\"}],\"type\":\"temporary\"}"
+        }
+      ]
     },
     {
       "category": "Cricket",
