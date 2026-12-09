@@ -1,7 +1,7 @@
 {
-  "last_updated": "09/12/2026, 07:36:06 AM",
+  "last_updated": "09/12/2026, 07:41:38 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 36,
+  "total": 49,
   "matches": [
     {
       "category": "Cricket",
@@ -148,6 +148,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "WILLOW - AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecz7gw4ddx/out/v1/d391280cd3e9479e9f28b893b82ceb69/cenc.mpd",
+          "type": "MPD",
+          "key": "ce23a58530bdaf5e6c2b4a48146d6368:32fbe2b1f2611062eb87f666b2b20a46",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecz7gw4ddx/out/v1/d391280cd3e9479e9f28b893b82ceb69/cenc.mpd?|drmScheme=clearkey&drmLicense=ce23a58530bdaf5e6c2b4a48146d6368:32fbe2b1f2611062eb87f666b2b20a46"
+        },
+        {
           "name": "SKY CRICKET AQ ",
           "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
           "type": "M3U8",
@@ -205,6 +212,20 @@
           "formatted_url": "http://193.47.62.41/hls/SASASAAQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
         }
       ]
+    },
+    {
+      "category": "Football",
+      "title": "Gol Gohar Sirjan vs Al-Muharraq SC",
+      "time": "🔴 TODAY · 07:15 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Arkadag FK vs Al-Jazira",
+      "time": "🔴 TODAY · 07:15 PM",
+      "is_today": true,
+      "streams": []
     },
     {
       "category": "Football",
@@ -279,6 +300,34 @@
     },
     {
       "category": "Football",
+      "title": "Al Nahda SC vs Al Faisaly SC",
+      "time": "🔴 TODAY · 09:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Al-Rayyan vs Al-Taawoun",
+      "time": "🔴 TODAY · 09:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Al Khaldiya vs Al Kuwait SC",
+      "time": "🔴 TODAY · 09:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Al-Wahda FC vs Nasaf Qarshi",
+      "time": "🔴 TODAY · 09:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
       "title": "ŠK Slovan Bratislava vs Shakhtar Donetsk",
       "time": "🔴 TODAY · 11:15 PM",
       "is_today": true,
@@ -289,6 +338,27 @@
       "title": "Real Betis vs Como",
       "time": "🔴 TODAY · 11:15 PM",
       "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Derby County vs Bristol City",
+      "time": "10/12/2026 · 01:15 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Lincoln City vs Stoke City",
+      "time": "10/12/2026 · 01:15 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Preston North End vs Portsmouth",
+      "time": "10/12/2026 · 01:15 AM",
+      "is_today": false,
       "streams": []
     },
     {
@@ -336,6 +406,34 @@
     {
       "category": "Football",
       "title": "Arsenal vs Real Madrid",
+      "time": "10/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "FC Andorra vs Mallorca",
+      "time": "10/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "CD Castellón vs Eibar",
+      "time": "10/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Granada vs CD Tenerife",
+      "time": "10/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Southampton vs Burnley",
       "time": "10/12/2026 · 01:30 AM",
       "is_today": false,
       "streams": []
