@@ -1,5 +1,5 @@
 {
-  "last_updated": "09/12/2026, 01:11:46 PM",
+  "last_updated": "09/12/2026, 01:16:39 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 59,
   "matches": [
@@ -283,7 +283,22 @@
       "title": "Arkadag FK vs Al-Jazira",
       "time": "🔴 TODAY · 07:15 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SONYLIV - AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hmswjxwa8q/out/v1/ec6a97f9b883421394a5a4689ec86422/cenc.mpd",
+          "type": "MPD",
+          "key": "8712e10838a0d92a1d634ab923396a4f:338bc5ced3de5431ebd2812420ff4142",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hmswjxwa8q/out/v1/ec6a97f9b883421394a5a4689ec86422/cenc.mpd?|drmScheme=clearkey&drmLicense=8712e10838a0d92a1d634ab923396a4f:338bc5ced3de5431ebd2812420ff4142"
+        },
+        {
+          "name": "...",
+          "url": "....",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "...."
+        }
+      ]
     },
     {
       "category": "Football",
