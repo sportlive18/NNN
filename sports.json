@@ -1,5 +1,5 @@
 {
-  "last_updated": "09/12/2026, 02:27:21 PM",
+  "last_updated": "09/12/2026, 02:32:05 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 55,
   "matches": [
@@ -334,10 +334,10 @@
       "streams": [
         {
           "name": "WILLOW - AQ",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecz7gw4ddx/out/v1/d391280cd3e9479e9f28b893b82ceb69/cenc.mpd",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcjcrftwjt/out/v1/43529684cb174fabba4830edfe7d279e/cenc.mpd",
           "type": "MPD",
-          "key": "ce23a58530bdaf5e6c2b4a48146d6368:32fbe2b1f2611062eb87f666b2b20a46",
-          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecz7gw4ddx/out/v1/d391280cd3e9479e9f28b893b82ceb69/cenc.mpd?|drmScheme=clearkey&drmLicense=ce23a58530bdaf5e6c2b4a48146d6368:32fbe2b1f2611062eb87f666b2b20a46"
+          "key": "6021da0b9971189f34482f841e4043df:fb326e37e54a922b6a7515f1b25fb639",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcjcrftwjt/out/v1/43529684cb174fabba4830edfe7d279e/cenc.mpd?|drmScheme=clearkey&drmLicense=6021da0b9971189f34482f841e4043df:fb326e37e54a922b6a7515f1b25fb639"
         },
         {
           "name": "TNT SPORTS AQ ",
