@@ -1,5 +1,5 @@
 {
-  "last_updated": "09/12/2026, 07:31:52 PM",
+  "last_updated": "09/12/2026, 07:36:35 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 46,
   "matches": [
@@ -206,6 +206,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "PARAMOUNT+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n3cbcf8iey/out/v1/637591506c354904a9b6143a0bc5f143/cenc.mpd",
+          "type": "MPD",
+          "key": "d5f59fe7d4e53de48e005dce40b5b231:9735e609490c81fb8dd309f6f1387b29",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n3cbcf8iey/out/v1/637591506c354904a9b6143a0bc5f143/cenc.mpd?|drmScheme=clearkey&drmLicense=d5f59fe7d4e53de48e005dce40b5b231:9735e609490c81fb8dd309f6f1387b29"
+        },
+        {
           "name": "TNT SPORTS - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
           "type": "MPD",
@@ -241,6 +248,13 @@
       "time": "🔴 TODAY · 01:30 AM",
       "is_today": true,
       "streams": [
+        {
+          "name": "PARAMOUNT+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ycpmhwq0g5/out/v1/1650d7fb9ceb4e53ad807820ffc422ba/cenc.mpd",
+          "type": "MPD",
+          "key": "ca35c868099b59475c94acf7b841552c:d558c7cb75bd34d8e2aff8c4ca815fd9",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ycpmhwq0g5/out/v1/1650d7fb9ceb4e53ad807820ffc422ba/cenc.mpd?|drmScheme=clearkey&drmLicense=ca35c868099b59475c94acf7b841552c:d558c7cb75bd34d8e2aff8c4ca815fd9"
+        },
         {
           "name": "TNT SPORTS - AQ",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
@@ -278,6 +292,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "PARAMOUNT+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bmsmwsj23m/out/v1/bd58e789ae804a4b9fa6a439d1056ee9/cenc.mpd",
+          "type": "MPD",
+          "key": "8027a97831f3dde84bd3de9c7c926aea:e5403f33e883d340f9fa78a866e416dc",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bmsmwsj23m/out/v1/bd58e789ae804a4b9fa6a439d1056ee9/cenc.mpd?|drmScheme=clearkey&drmLicense=8027a97831f3dde84bd3de9c7c926aea:e5403f33e883d340f9fa78a866e416dc"
+        },
+        {
           "name": "TAPMAD - AQ",
           "url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8",
           "type": "M3U8",
@@ -291,14 +312,30 @@
       "title": "LASK vs Fenerbahçe",
       "time": "🔴 TODAY · 01:30 AM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PARAMOUNT+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nvcqp7qhy9/out/v1/709f7f03757d4aafb30a771e4ae5884e/cenc.mpd",
+          "type": "MPD",
+          "key": "78f4521b9e22afb3c7523391937097e2:8ad1676e75bc9c1cbabae3595432131c",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nvcqp7qhy9/out/v1/709f7f03757d4aafb30a771e4ae5884e/cenc.mpd?|drmScheme=clearkey&drmLicense=78f4521b9e22afb3c7523391937097e2:8ad1676e75bc9c1cbabae3595432131c"
+        }
+      ]
     },
     {
       "category": "Football",
       "title": "PSV Eindhoven vs Atlético Madrid",
       "time": "🔴 TODAY · 01:30 AM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PARAMOUNT+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c6j080zsmf/out/v1/628ec6d3a0a045d28ffc410e0f36a970/cenc.mpd",
+          "type": "MPD",
+          "key": "2a953955ec6fc684b6839d52d128b4d9:d516d4c20ddc2272d852192342bcac05",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c6j080zsmf/out/v1/628ec6d3a0a045d28ffc410e0f36a970/cenc.mpd?|drmScheme=clearkey&drmLicense=2a953955ec6fc684b6839d52d128b4d9:d516d4c20ddc2272d852192342bcac05"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -306,6 +343,13 @@
       "time": "🔴 TODAY · 01:30 AM",
       "is_today": true,
       "streams": [
+        {
+          "name": "PARAMOUNT+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ypdn2nfa/out/v1/0eb3478adebd44799a63bfbcd308579a/cenc.mpd",
+          "type": "MPD",
+          "key": "2e758024cdf4dfe3602dd1a2ab553846:f6ef0e8d2dfcec6b00e7cc27397bc4d0",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ypdn2nfa/out/v1/0eb3478adebd44799a63bfbcd308579a/cenc.mpd?|drmScheme=clearkey&drmLicense=2e758024cdf4dfe3602dd1a2ab553846:f6ef0e8d2dfcec6b00e7cc27397bc4d0"
+        },
         {
           "name": "CBS SPORTS - AQ",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
@@ -334,7 +378,15 @@
       "title": "VfB Stuttgart vs LOSC Lille",
       "time": "🔴 TODAY · 01:30 AM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PARAMOUNT+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0dvy5mep4p/out/v1/dba0c440efb7440ca6ba4c424c8b7d31/cenc.mpd",
+          "type": "MPD",
+          "key": "72bb30d6708621c08094152d6b5b5aad:c2a93e22aece1d05ecc8ea5a7eed1f56",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0dvy5mep4p/out/v1/dba0c440efb7440ca6ba4c424c8b7d31/cenc.mpd?|drmScheme=clearkey&drmLicense=72bb30d6708621c08094152d6b5b5aad:c2a93e22aece1d05ecc8ea5a7eed1f56"
+        }
+      ]
     },
     {
       "category": "Football",
