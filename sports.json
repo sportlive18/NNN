@@ -1,5 +1,5 @@
 {
-  "last_updated": "09/12/2026, 07:06:32 AM",
+  "last_updated": "09/12/2026, 07:11:27 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 51,
   "matches": [
@@ -819,7 +819,15 @@
       "title": "South Africa Women vs India Women",
       "time": "🔴 TODAY · 01:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SKY CRICKET AQ ",
+          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https"
+        }
+      ]
     },
     {
       "category": "Football",
