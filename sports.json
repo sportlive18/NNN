@@ -1,5 +1,5 @@
 {
-  "last_updated": "09/12/2026, 11:01:46 AM",
+  "last_updated": "09/12/2026, 11:06:38 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 51,
   "matches": [
@@ -116,7 +116,15 @@
       "title": "Tampines Rovers vs Công An Hồ Chí Minh City",
       "time": "🔴 TODAY · 05:00 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PlayZ TV Live",
+          "url": "https://hoast-plm.shop/playztv/links.php?id=mewatch2.mpd",
+          "type": "MPD",
+          "key": "60dc08aae52f4c0b806a8e43f24a12c8:30d5b579966d822b215ec51a91d8a271",
+          "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=mewatch2.mpd?|drmScheme=clearkey&drmLicense=60dc08aae52f4c0b806a8e43f24a12c8:30d5b579966d822b215ec51a91d8a271"
+        }
+      ]
     },
     {
       "category": "Football",
