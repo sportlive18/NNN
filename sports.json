@@ -1,5 +1,5 @@
 {
-  "last_updated": "09/12/2026, 07:57:03 AM",
+  "last_updated": "09/12/2026, 08:01:34 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 49,
   "matches": [
@@ -167,6 +167,13 @@
           "type": "MPD",
           "key": "85751dd6b56c7831909a5e290646b585:6604d5607c2c316bc6a35cd02cb933c1",
           "formatted_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/s5dn9w3vqh/out/v1/df7e48e8633c40c5af68f8aa9ca43214/cenc.mpd?|drmScheme=clearkey&drmLicense=85751dd6b56c7831909a5e290646b585:6604d5607c2c316bc6a35cd02cb933c1"
+        },
+        {
+          "name": "SS SPORTS 1 - [IND]",
+          "url": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd|Cookie=hdntl=exp=1796888823~acl=%2f*~id=a75a80c71ab730bb885439cdffc6cc82~data=hdntl~hmac=80703b83050a5e271cc8edebcd0f86afd50878f2f3dc6bf97b125aae351d5eaa&User-Agent=Virat&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com",
+          "type": "MPD",
+          "key": "b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f",
+          "formatted_url": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd|Cookie=hdntl=exp=1796888823~acl=%2f*~id=a75a80c71ab730bb885439cdffc6cc82~data=hdntl~hmac=80703b83050a5e271cc8edebcd0f86afd50878f2f3dc6bf97b125aae351d5eaa&User-Agent=Virat&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com?|drmScheme=clearkey&drmLicense=b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f"
         }
       ]
     },
