@@ -1,5 +1,5 @@
 {
-  "last_updated": "09/12/2026, 08:02:04 PM",
+  "last_updated": "09/12/2026, 08:06:59 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 46,
   "matches": [
@@ -532,6 +532,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xwbdfg2tmf/out/v1/6a821c8e363545cab3cdaa2623119756/cenc.mpd",
+          "type": "MPD",
+          "key": "112ad0bbb5536d48df76aed16c347108:3c76ea8c682252ed1789d1cdb4345501",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xwbdfg2tmf/out/v1/6a821c8e363545cab3cdaa2623119756/cenc.mpd?|drmScheme=clearkey&drmLicense=112ad0bbb5536d48df76aed16c347108:3c76ea8c682252ed1789d1cdb4345501"
+        },
+        {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c6j080zsmf/out/v1/628ec6d3a0a045d28ffc410e0f36a970/cenc.mpd",
           "type": "MPD",
@@ -651,36 +658,7 @@
       "title": "VfB Stuttgart vs LOSC Lille",
       "time": "🔴 TODAY · 01:30 AM",
       "is_today": true,
-      "streams": [
-        {
-          "name": "PARAMOUNT+ - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0dvy5mep4p/out/v1/dba0c440efb7440ca6ba4c424c8b7d31/cenc.mpd",
-          "type": "MPD",
-          "key": "72bb30d6708621c08094152d6b5b5aad:c2a93e22aece1d05ecc8ea5a7eed1f56",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0dvy5mep4p/out/v1/dba0c440efb7440ca6ba4c424c8b7d31/cenc.mpd?|drmScheme=clearkey&drmLicense=72bb30d6708621c08094152d6b5b5aad:c2a93e22aece1d05ecc8ea5a7eed1f56"
-        },
-        {
-          "name": "DAZN DE - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yq36xyfnif/out/v1/17b8211ba88b42e5811af71d511e0bfb/cenc.mpd",
-          "type": "MPD",
-          "key": "b542c512f57d41fb47a245f706384d90:bc6b359281102aab767de9118618d25a",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yq36xyfnif/out/v1/17b8211ba88b42e5811af71d511e0bfb/cenc.mpd?|drmScheme=clearkey&drmLicense=b542c512f57d41fb47a245f706384d90:bc6b359281102aab767de9118618d25a"
-        },
-        {
-          "name": "SONYLIV ENG - AQ",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796888064~acl=/*~id=54433421022119369163275431186306~hmac=b7ebcce3092b0899c439733227f2a70833d35db25b6456c538d948a06276673d",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796888064~acl=/*~id=54433421022119369163275431186306~hmac=b7ebcce3092b0899c439733227f2a70833d35db25b6456c538d948a06276673d"
-        },
-        {
-          "name": "TAPMAD - AQ",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
-        }
-      ]
+      "streams": []
     },
     {
       "category": "Football",
@@ -753,6 +731,13 @@
           "type": "MPD",
           "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
           "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd?|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pw9qjcihvo/out/v1/bd81a738716a4cd7928693efc3b104f0/cenc.mpd",
+          "type": "MPD",
+          "key": "2c711b372c5228841d534c57be079197:eda87b4f21877eb228dac8ece5a37006",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pw9qjcihvo/out/v1/bd81a738716a4cd7928693efc3b104f0/cenc.mpd?|drmScheme=clearkey&drmLicense=2c711b372c5228841d534c57be079197:eda87b4f21877eb228dac8ece5a37006"
         },
         {
           "name": "HD STREAM ",
