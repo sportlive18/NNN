@@ -1,7 +1,7 @@
 {
-  "last_updated": "09/12/2026, 10:56:27 AM",
+  "last_updated": "09/12/2026, 11:01:46 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 47,
+  "total": 51,
   "matches": [
     {
       "category": "Cricket",
@@ -86,6 +86,49 @@
       "category": "Football",
       "title": "Odisha FC vs FC Goa",
       "time": "🔴 TODAY · 05:00 PM",
+      "is_today": true,
+      "streams": [
+        {
+          "name": "SONYLIV PPV - AQ",
+          "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/ioy7hx40ow/out/v1/0f6a39894300438caad86ede61736ff1/cenc.mpd",
+          "type": "MPD",
+          "key": "5dfe036d4c122a501b6313d09725774d:f898ea53cddbce2788b7856e1681c19a",
+          "formatted_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/ioy7hx40ow/out/v1/0f6a39894300438caad86ede61736ff1/cenc.mpd?|drmScheme=clearkey&drmLicense=5dfe036d4c122a501b6313d09725774d:f898ea53cddbce2788b7856e1681c19a"
+        },
+        {
+          "name": "SONYLIV ENG - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796856505~acl=/*~id=75012627067867764335426836061189~hmac=d6dc873f36d6f6daf8a29dfa14db04de0e1c6a31437136e1275d064536513479",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796856505~acl=/*~id=75012627067867764335426836061189~hmac=d6dc873f36d6f6daf8a29dfa14db04de0e1c6a31437136e1275d064536513479"
+        },
+        {
+          "name": "SONYLIV HIN - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796856505~acl=/*~id=75012627067867764335426836061189~hmac=d6dc873f36d6f6daf8a29dfa14db04de0e1c6a31437136e1275d064536513479",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796856505~acl=/*~id=75012627067867764335426836061189~hmac=d6dc873f36d6f6daf8a29dfa14db04de0e1c6a31437136e1275d064536513479"
+        }
+      ]
+    },
+    {
+      "category": "Football",
+      "title": "Tampines Rovers vs Công An Hồ Chí Minh City",
+      "time": "🔴 TODAY · 05:00 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Kuching City vs Borneo FC Samarinda",
+      "time": "🔴 TODAY · 05:00 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Ratchaburi vs Manila Digger FC",
+      "time": "🔴 TODAY · 05:30 PM",
       "is_today": true,
       "streams": []
     },
@@ -475,6 +518,13 @@
       "category": "Football",
       "title": "Kerala Blasters vs Sporting Delhi",
       "time": "10/12/2026 · 05:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Công An Hà Nội vs Preah Khan Reach Svay Rieng FC",
+      "time": "10/12/2026 · 06:00 PM",
       "is_today": false,
       "streams": []
     },
