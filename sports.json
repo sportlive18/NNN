@@ -1,7 +1,7 @@
 {
-  "last_updated": "09/12/2026, 12:01:43 PM",
+  "last_updated": "09/12/2026, 12:06:34 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 53,
+  "total": 57,
   "matches": [
     {
       "category": "Cricket",
@@ -340,7 +340,15 @@
       "title": "Palmeiras vs CD Toluca",
       "time": "🔴 TODAY · 10:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "beIN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "type": "MPD",
+          "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd?|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -452,6 +460,28 @@
       "title": "Southampton vs Burnley",
       "time": "10/12/2026 · 01:30 AM",
       "is_today": false,
+      "streams": [
+        {
+          "name": "beIN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "type": "MPD",
+          "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd?|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        }
+      ]
+    },
+    {
+      "category": "Hockey",
+      "title": "New Jersey Devils vs Detroit Red Wings",
+      "time": "10/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Dallas Stars vs Toronto Maple Leafs",
+      "time": "10/12/2026 · 06:00 AM",
+      "is_today": false,
       "streams": []
     },
     {
@@ -558,6 +588,21 @@
           "type": "M3U8",
           "key": null,
           "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4250959_english_hls_beed0e211631313_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
+        }
+      ]
+    },
+    {
+      "category": "Hockey",
+      "title": "Los Angeles Kings vs San Jose Sharks",
+      "time": "10/12/2026 · 08:00 AM",
+      "is_today": false,
+      "streams": [
+        {
+          "name": "PREMIER SPORTS - AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "type": "MPD",
+          "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd?|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
         }
       ]
     },
@@ -673,6 +718,13 @@
           "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4250654_english_hls_043f3773b067365_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
         }
       ]
+    },
+    {
+      "category": "American Football",
+      "title": "New England Patriots vs Minnesota Vikings",
+      "time": "11/12/2026 · 06:45 AM",
+      "is_today": false,
+      "streams": []
     },
     {
       "category": "Mixed Martial Arts",
