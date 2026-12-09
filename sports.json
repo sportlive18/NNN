@@ -1,5 +1,5 @@
 {
-  "last_updated": "09/12/2026, 08:06:24 AM",
+  "last_updated": "09/12/2026, 08:11:27 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 49,
   "matches": [
@@ -102,6 +102,13 @@
       "time": "🔴 TODAY · 08:45 AM",
       "is_today": true,
       "streams": [
+        {
+          "name": "FANCODE - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "type": "MPD",
+          "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd?|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+        },
         {
           "name": "PlayZ TV Live",
           "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796655333~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=5bc524a31f990ea068d6042cc2d7f3ab1cb5e3661d8ae7fa385907e25cb6c83e/manifest.mpd?vcfilter=925a6559-1218-419c-b9f5-c14862a48d1b|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
