@@ -1,7 +1,7 @@
 {
-  "last_updated": "09/12/2026, 06:36:17 PM",
+  "last_updated": "09/12/2026, 06:41:40 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 43,
+  "total": 44,
   "matches": [
     {
       "category": "Tennis",
@@ -74,6 +74,13 @@
           "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd?|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
         }
       ]
+    },
+    {
+      "category": "Football",
+      "title": "Palermo vs Cremonese",
+      "time": "🔴 TODAY · 12:30 AM",
+      "is_today": true,
+      "streams": []
     },
     {
       "category": "Football",
