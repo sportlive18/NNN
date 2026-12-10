@@ -1,7 +1,7 @@
 {
-  "last_updated": "10/12/2026, 07:01:58 AM",
+  "last_updated": "10/12/2026, 07:07:13 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 66,
+  "total": 78,
   "matches": [
     {
       "category": "Tennis",
@@ -370,6 +370,20 @@
       "streams": []
     },
     {
+      "category": "Football",
+      "title": "Abha vs Al-Riyadh",
+      "time": "🔴 TODAY · 06:00 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Spain U17 vs Senegal U17",
+      "time": "🔴 TODAY · 06:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
       "category": "Cricket",
       "title": "ILT T20 vs ILT T20",
       "time": "🔴 TODAY · 08:00 PM",
@@ -432,6 +446,20 @@
           "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251072_english_hls_534c74ab7243688_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
         }
       ]
+    },
+    {
+      "category": "Football",
+      "title": "Al Faisaly vs Al-Khaleej",
+      "time": "🔴 TODAY · 08:15 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "France U17 vs Italy U17",
+      "time": "🔴 TODAY · 08:30 PM",
+      "is_today": true,
+      "streams": []
     },
     {
       "category": "Football",
@@ -538,6 +566,62 @@
           "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4250654_english_hls_043f3773b067365_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
         }
       ]
+    },
+    {
+      "category": "Football",
+      "title": "Al-Kholood vs Al-Hazem",
+      "time": "🔴 TODAY · 10:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Diriyah vs Al-Shabab",
+      "time": "🔴 TODAY · 10:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Al-Nassr vs Al-Hilal",
+      "time": "🔴 TODAY · 10:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Al Faisaly vs Al-Riyadh",
+      "time": "🔴 TODAY · 10:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Al-Ittihad vs Al-Taawoun",
+      "time": "🔴 TODAY · 10:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Neom SC vs Al-Ahli",
+      "time": "🔴 TODAY · 10:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Al-Ettifaq vs Al-Fayha",
+      "time": "🔴 TODAY · 10:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Diriyah vs Al-Fayha",
+      "time": "🔴 TODAY · 11:00 PM",
+      "is_today": true,
+      "streams": []
     },
     {
       "category": "Football",
