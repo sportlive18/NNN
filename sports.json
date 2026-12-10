@@ -1,5 +1,5 @@
 {
-  "last_updated": "10/12/2026, 01:06:49 AM",
+  "last_updated": "10/12/2026, 01:12:12 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 45,
   "matches": [
@@ -626,8 +626,8 @@
           "name": "PRIME VIDEO EN AQ ",
           "url": "https://hoast-plm.shop/playztv/links.php?id=primeen.mpd",
           "type": "MPD",
-          "key": null,
-          "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=primeen.mpd"
+          "key": "2d660ae3d0067280d6d54e6877779d09:37b5387321fb052458b46b50a3154b27",
+          "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=primeen.mpd?|drmScheme=clearkey&drmLicense=2d660ae3d0067280d6d54e6877779d09:37b5387321fb052458b46b50a3154b27"
         },
         {
           "name": "HD SERVER",
@@ -659,7 +659,7 @@
           "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=hbomax.mpd?|drmScheme=clearkey&drmLicense=cd7c2b3b8b8577ab8b593b40314c87d6:042ad71e6b124d26d9ab36070382f76a"
         },
         {
-          "name": "TSN SPORTS",
+          "name": "TSN SPORTS AQ ",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd",
           "type": "MPD",
           "key": "66e14add60c30be992503fa9a0ae5e20:8c736ae52ce3cab1e918d5f9e8ed6c62",
@@ -673,7 +673,7 @@
           "formatted_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8"
         },
         {
-          "name": "FOX SPORTS",
+          "name": "FOX SPORTS ES AQ ",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd",
           "type": "MPD",
           "key": "9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426",
