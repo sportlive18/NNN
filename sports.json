@@ -1,5 +1,5 @@
 {
-  "last_updated": "10/12/2026, 01:27:31 PM",
+  "last_updated": "10/12/2026, 01:32:16 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 96,
   "matches": [
@@ -317,7 +317,36 @@
       "title": "Chennaiyin FC vs Churchill Brothers SC",
       "time": "🔴 TODAY · 07:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SONYLIV PPV - AQ",
+          "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/sxvirxms03/out/v1/ebb2d32a22ba4e61996d5313f835e124/cenc.mpd",
+          "type": "MPD",
+          "key": "9edd36675ee5b5c98d699a553f3c4583:a6f7d5dabdf6e84cb73cb17e7eeafebd",
+          "formatted_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/sxvirxms03/out/v1/ebb2d32a22ba4e61996d5313f835e124/cenc.mpd?|drmScheme=clearkey&drmLicense=9edd36675ee5b5c98d699a553f3c4583:a6f7d5dabdf6e84cb73cb17e7eeafebd"
+        },
+        {
+          "name": "SONYLIV ENG - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796951751~acl=/*~id=69738353518888347294508666876135~hmac=ebb3701258e3b960272551e2b8045cff7ae5105e3e24561dffbf03a2fba6c627",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796951751~acl=/*~id=69738353518888347294508666876135~hmac=ebb3701258e3b960272551e2b8045cff7ae5105e3e24561dffbf03a2fba6c627"
+        },
+        {
+          "name": "SONYLIV HIN - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796951751~acl=/*~id=69738353518888347294508666876135~hmac=ebb3701258e3b960272551e2b8045cff7ae5105e3e24561dffbf03a2fba6c627",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796951751~acl=/*~id=69738353518888347294508666876135~hmac=ebb3701258e3b960272551e2b8045cff7ae5105e3e24561dffbf03a2fba6c627"
+        },
+        {
+          "name": "SONYLIV TAM - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1012/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796951751~acl=/*~id=69738353518888347294508666876135~hmac=ebb3701258e3b960272551e2b8045cff7ae5105e3e24561dffbf03a2fba6c627",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1012/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796951751~acl=/*~id=69738353518888347294508666876135~hmac=ebb3701258e3b960272551e2b8045cff7ae5105e3e24561dffbf03a2fba6c627"
+        }
+      ]
     },
     {
       "category": "Cricket",
