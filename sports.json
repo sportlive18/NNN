@@ -1,5 +1,5 @@
 {
-  "last_updated": "10/12/2026, 08:11:36 PM",
+  "last_updated": "10/12/2026, 08:16:42 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 69,
   "matches": [
@@ -82,6 +82,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hkz9nhtgs4/out/v1/11ed9a8d3f8b4224af6dacd18b28dd47/cenc.mpd",
+          "type": "MPD",
+          "key": "f78d06b936be98669ebe91c79ba9983d:b3850f4270418c8dcc1b93725cd714fc",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hkz9nhtgs4/out/v1/11ed9a8d3f8b4224af6dacd18b28dd47/cenc.mpd?|drmScheme=clearkey&drmLicense=f78d06b936be98669ebe91c79ba9983d:b3850f4270418c8dcc1b93725cd714fc"
+        },
+        {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/416etj1rsi/out/v1/f577ed38c0864ae8a0c4982a5dad3ace/cenc.mpd",
           "type": "MPD",
@@ -96,11 +103,25 @@
           "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
         },
         {
+          "name": "SONYLIV - AQ",
+          "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2118865/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=20a43b434f12a1940cc086f9bdbd43b1-1796932462998",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2118865/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=20a43b434f12a1940cc086f9bdbd43b1-1796932462998"
+        },
+        {
           "name": "PlayZTV Live",
           "url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/62276\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
           "type": "DIRECT",
           "key": null,
           "formatted_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/62276\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
+        {
+          "name": "HD STREAM",
+          "url": "https://hdl4.hzzdkj.cn/live/24481200.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://hdl4.hzzdkj.cn/live/24481200.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
         },
         {
           "name": "SD STREAM",
@@ -290,6 +311,20 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3bwqjhfumd/out/v1/83a6954ecdeb40cd92e7473ce78d2a57/cenc.mpd",
+          "type": "MPD",
+          "key": "9fd6d1a964f652ecc75ee914fc7df5c6:f49e2f60b461a92c929b5e1c311cc59f",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3bwqjhfumd/out/v1/83a6954ecdeb40cd92e7473ce78d2a57/cenc.mpd?|drmScheme=clearkey&drmLicense=9fd6d1a964f652ecc75ee914fc7df5c6:f49e2f60b461a92c929b5e1c311cc59f"
+        },
+        {
+          "name": "PARAMOUNT+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avkgwcdvjt/out/v1/eef299ab6eda4bc991b60aa694b06091/cenc.mpd",
+          "type": "MPD",
+          "key": "44b58daba0ee1c442efb8a772b8a9a49:fcd8b0f097c078b89c97b09d00cbcda5",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avkgwcdvjt/out/v1/eef299ab6eda4bc991b60aa694b06091/cenc.mpd?|drmScheme=clearkey&drmLicense=44b58daba0ee1c442efb8a772b8a9a49:fcd8b0f097c078b89c97b09d00cbcda5"
+        },
+        {
           "name": "TNT SPORTS - AQ",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "type": "MPD",
@@ -325,6 +360,13 @@
       "time": "🔴 TODAY · 01:30 AM",
       "is_today": true,
       "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ogv0zrnbea/out/v1/10ada28734ec4d22893758f3d16b012b/cenc.mpd",
+          "type": "MPD",
+          "key": "c8050f4091d6d30e6d4514cfef6cacb7:c15ac2a3964af6466635a944aa7ccdd7",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ogv0zrnbea/out/v1/10ada28734ec4d22893758f3d16b012b/cenc.mpd?|drmScheme=clearkey&drmLicense=c8050f4091d6d30e6d4514cfef6cacb7:c15ac2a3964af6466635a944aa7ccdd7"
+        },
         {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mbfuivympd/out/v1/b1378566c2ae43edbc21849a9109d30e/cenc.mpd",
@@ -392,11 +434,25 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6yqh4wlf9i/out/v1/d5ad7c77ae884b8ba477f3752040fca2/cenc.mpd",
+          "type": "MPD",
+          "key": "1a7b7e3dcd648f065777d172768fa4aa:2436f6d63f36d70686a6ae66770d525e",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6yqh4wlf9i/out/v1/d5ad7c77ae884b8ba477f3752040fca2/cenc.mpd?|drmScheme=clearkey&drmLicense=1a7b7e3dcd648f065777d172768fa4aa:2436f6d63f36d70686a6ae66770d525e"
+        },
+        {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zrkvcfwyxu/out/v1/7d5c01e1f6cd4b2bb9cc4d284a25d92e/cenc.mpd",
           "type": "MPD",
           "key": "d5ec97da87bea00a1f475f479745a300:e01d18999cfb21e8249800252e04f627",
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zrkvcfwyxu/out/v1/7d5c01e1f6cd4b2bb9cc4d284a25d92e/cenc.mpd?|drmScheme=clearkey&drmLicense=d5ec97da87bea00a1f475f479745a300:e01d18999cfb21e8249800252e04f627"
+        },
+        {
+          "name": "SONYLIV PPV - AQ",
+          "url": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLsvHBhprGwVHA2ZmYXN0bHkCeChmaWQ6MDFhMjYxOGMtYTA5Yi03MTc1LWI3NTMtZjI3NjFjYjE0YjM5GQE4oQWhAnghL3BsYXliYWNrL20vbHl1eTZldG12dy9seXV5NmV0bXZ3WCCIg7mkK03LeStOf-wdL-GAUDHY9xPYdyNNiiEACwsCWA/lhr-nitro/playback/m/lyuy6etmvw/lyuy6etmvw/cenc.mpd",
+          "type": "MPD",
+          "key": "dff466eb42519120a87f5ca1d8a2b2d1:c786648cf05e9506f4ec5ced5049a926",
+          "formatted_url": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLsvHBhprGwVHA2ZmYXN0bHkCeChmaWQ6MDFhMjYxOGMtYTA5Yi03MTc1LWI3NTMtZjI3NjFjYjE0YjM5GQE4oQWhAnghL3BsYXliYWNrL20vbHl1eTZldG12dy9seXV5NmV0bXZ3WCCIg7mkK03LeStOf-wdL-GAUDHY9xPYdyNNiiEACwsCWA/lhr-nitro/playback/m/lyuy6etmvw/lyuy6etmvw/cenc.mpd?|drmScheme=clearkey&drmLicense=dff466eb42519120a87f5ca1d8a2b2d1:c786648cf05e9506f4ec5ced5049a926"
         },
         {
           "name": "TNT SPORTS - AQ",
@@ -411,6 +467,13 @@
           "type": "MPD",
           "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
           "formatted_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "name": "SONYLIV - AQ",
+          "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2105080/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=20a43b434f12a1940cc086f9bdbd43b1-1796932462998",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2105080/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=20a43b434f12a1940cc086f9bdbd43b1-1796932462998"
         }
       ]
     },
