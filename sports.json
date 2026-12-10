@@ -1,5 +1,5 @@
 {
-  "last_updated": "10/12/2026, 06:22:09 PM",
+  "last_updated": "10/12/2026, 06:27:30 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 94,
   "matches": [
@@ -454,6 +454,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/svf4w4jhly/out/v1/14a76b71448e4fc9aee170c5fc562801/cenc.mpd",
+          "type": "MPD",
+          "key": "2b1b55ae3b710f8e78a5fa9675fd23a1:9944a735e77012c9cd15c44f4e194254",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/svf4w4jhly/out/v1/14a76b71448e4fc9aee170c5fc562801/cenc.mpd?|drmScheme=clearkey&drmLicense=2b1b55ae3b710f8e78a5fa9675fd23a1:9944a735e77012c9cd15c44f4e194254"
+        },
+        {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3q9volmgbb/out/v1/48a61f3ca1d44a99a790e379cc38addb/cenc.mpd",
           "type": "MPD",
@@ -599,6 +606,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rkpgn2m4n9/out/v1/0113f0100be04da3b9a1fdde5284ac39/cenc.mpd",
+          "type": "MPD",
+          "key": "ec16755f255da40e2c5a0053db5be73c:f3786e32a5f41c78c58b0921074aaa46",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rkpgn2m4n9/out/v1/0113f0100be04da3b9a1fdde5284ac39/cenc.mpd?|drmScheme=clearkey&drmLicense=ec16755f255da40e2c5a0053db5be73c:f3786e32a5f41c78c58b0921074aaa46"
+        },
+        {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sc0sj5csn5/out/v1/257f7df115b14e849edcf31180e8ee19/cenc.mpd",
           "type": "MPD",
@@ -634,6 +648,13 @@
       "time": "🔴 TODAY · 11:15 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bhffuacedm/out/v1/fca4ba88a50342419385a3224abfb371/cenc.mpd",
+          "type": "MPD",
+          "key": "8b35df18bab8c2ef19bbd0c0f51ee73e:651905ddcaa2d190d79a95b19e900a5e",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bhffuacedm/out/v1/fca4ba88a50342419385a3224abfb371/cenc.mpd?|drmScheme=clearkey&drmLicense=8b35df18bab8c2ef19bbd0c0f51ee73e:651905ddcaa2d190d79a95b19e900a5e"
+        },
         {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/aytztfhnau/out/v1/a5ec48eda46e42b5bb3c02e28ef9ffa4/cenc.mpd",
@@ -679,6 +700,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/afbq50ce9i/out/v1/f7363b1eab3b4512ad471769a3b8f4b2/cenc.mpd",
+          "type": "MPD",
+          "key": "bd88349044a26f8f7431b7d8f8ee3d3e:f78a684fcbb70ddb876d13d53d1dbf32",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/afbq50ce9i/out/v1/f7363b1eab3b4512ad471769a3b8f4b2/cenc.mpd?|drmScheme=clearkey&drmLicense=bd88349044a26f8f7431b7d8f8ee3d3e:f78a684fcbb70ddb876d13d53d1dbf32"
+        },
+        {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/79ma9rm0qu/out/v1/405fe435acf74ed59404f98e9758b944/cenc.mpd",
           "type": "MPD",
@@ -693,6 +721,13 @@
       "time": "🔴 TODAY · 11:15 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nolmluekg3/out/v1/c0e6fc5cb01d480d9b6a2400c4e9f156/cenc.mpd",
+          "type": "MPD",
+          "key": "d0cd8f24e2363617531162213984379a:3bed39a371dbe18ccff19b85567f548c",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nolmluekg3/out/v1/c0e6fc5cb01d480d9b6a2400c4e9f156/cenc.mpd?|drmScheme=clearkey&drmLicense=d0cd8f24e2363617531162213984379a:3bed39a371dbe18ccff19b85567f548c"
+        },
         {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lrskggxqno/out/v1/6bea22c1a2aa4b9db0078605ebd105ed/cenc.mpd",
@@ -737,6 +772,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xi2sfhw3vy/out/v1/128fff8cdb4f4c6b95f72935f70cb374/cenc.mpd",
+          "type": "MPD",
+          "key": "cee66e3ca3b6c74a60e2de42b5395335:e150808985fc92ca7ea08eb5b04d510f",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xi2sfhw3vy/out/v1/128fff8cdb4f4c6b95f72935f70cb374/cenc.mpd?|drmScheme=clearkey&drmLicense=cee66e3ca3b6c74a60e2de42b5395335:e150808985fc92ca7ea08eb5b04d510f"
+        },
+        {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jcaa1jjcxl/out/v1/aac26a75172f40b2918d24a17ee87453/cenc.mpd",
           "type": "MPD",
@@ -758,6 +800,13 @@
       "time": "🔴 TODAY · 11:15 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vrvqv5f5ut/out/v1/5b3685b4da104274a852beb5413728ce/cenc.mpd",
+          "type": "MPD",
+          "key": "c1f593884e41864689473a66a2fbae79:898694b9722c6f643803b53762d2f15e",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vrvqv5f5ut/out/v1/5b3685b4da104274a852beb5413728ce/cenc.mpd?|drmScheme=clearkey&drmLicense=c1f593884e41864689473a66a2fbae79:898694b9722c6f643803b53762d2f15e"
+        },
         {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/htnfoivmhm/out/v1/1bd4dde7297b481c966f87297f6ab6ff/cenc.mpd",
@@ -787,6 +836,13 @@
       "time": "🔴 TODAY · 11:15 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3nok74qwre/out/v1/b6954db6296a439ea3b4f431ada2ce6f/cenc.mpd",
+          "type": "MPD",
+          "key": "c775686c31974fb8009fa0ea8524a32a:70c50b82a52475a3bc042b21a588ce91",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3nok74qwre/out/v1/b6954db6296a439ea3b4f431ada2ce6f/cenc.mpd?|drmScheme=clearkey&drmLicense=c775686c31974fb8009fa0ea8524a32a:70c50b82a52475a3bc042b21a588ce91"
+        },
         {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/raiutpsoaw/out/v1/0b1cf6f71cf44023882bd9b2c38505d8/cenc.mpd",
@@ -831,6 +887,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6vid83a4a0/out/v1/9320be44989848b1bf992fbb8b81eb02/cenc.mpd",
+          "type": "MPD",
+          "key": "9a9dbd0486b7571b00fa2e188f801bb2:3f74144032e89d45aed3060e9854b0af",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6vid83a4a0/out/v1/9320be44989848b1bf992fbb8b81eb02/cenc.mpd?|drmScheme=clearkey&drmLicense=9a9dbd0486b7571b00fa2e188f801bb2:3f74144032e89d45aed3060e9854b0af"
+        },
+        {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qvogf3qy1t/out/v1/8df9cd2c527c4f6bb4a74aef09af40cb/cenc.mpd",
           "type": "MPD",
@@ -852,6 +915,13 @@
       "time": "🔴 TODAY · 11:15 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/azuokgpxda/out/v1/c527a258230245959799c80d588db510/cenc.mpd",
+          "type": "MPD",
+          "key": "36d16d200b1aff2fb604ac87df52198f:277e92d64317b2279e0ff49bdbce8cbc",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/azuokgpxda/out/v1/c527a258230245959799c80d588db510/cenc.mpd?|drmScheme=clearkey&drmLicense=36d16d200b1aff2fb604ac87df52198f:277e92d64317b2279e0ff49bdbce8cbc"
+        },
         {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wvj3plkwhp/out/v1/6e03f5c2fcf941d58450d3c1963890c3/cenc.mpd",
@@ -896,6 +966,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/owqbiprr3d/out/v1/04a0618893ce4522a4c359eea7ecc077/cenc.mpd",
+          "type": "MPD",
+          "key": "f92aaf46797246787d1dd684573db31e:e608249f1828a28800be7b749819ddf7",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/owqbiprr3d/out/v1/04a0618893ce4522a4c359eea7ecc077/cenc.mpd?|drmScheme=clearkey&drmLicense=f92aaf46797246787d1dd684573db31e:e608249f1828a28800be7b749819ddf7"
+        },
+        {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2mcgbqxvfi/out/v1/667599f28dcf42b1a58dd6d7f6e8d498/cenc.mpd",
           "type": "MPD",
@@ -924,6 +1001,13 @@
       "time": "🔴 TODAY · 11:15 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yju1zokczv/out/v1/70a8dda59a0d498cae439b5552f285cf/cenc.mpd",
+          "type": "MPD",
+          "key": "e38bc903c417d3297cc6544263fc245f:ebc24a83ff763728c08f05e677790cd6",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yju1zokczv/out/v1/70a8dda59a0d498cae439b5552f285cf/cenc.mpd?|drmScheme=clearkey&drmLicense=e38bc903c417d3297cc6544263fc245f:ebc24a83ff763728c08f05e677790cd6"
+        },
         {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qagboq5m1o/out/v1/d8fc4ccd2f41416dbb81e6e2e9a82d48/cenc.mpd",
@@ -967,6 +1051,13 @@
       "time": "🔴 TODAY · 11:15 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pkqbu7lj9t/out/v1/6a77abc7ceb64546a0fa25d24d579c70/cenc.mpd",
+          "type": "MPD",
+          "key": "fbf2ebf1db4f7391782314aca80e3f33:b8d60da1054d323aca72b8206b45d9cf",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pkqbu7lj9t/out/v1/6a77abc7ceb64546a0fa25d24d579c70/cenc.mpd?|drmScheme=clearkey&drmLicense=fbf2ebf1db4f7391782314aca80e3f33:b8d60da1054d323aca72b8206b45d9cf"
+        },
         {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jif2gv4wq2/out/v1/b6fccea654b8426c800f2a19579e1e2a/cenc.mpd",
