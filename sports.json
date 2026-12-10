@@ -1,5 +1,5 @@
 {
-  "last_updated": "10/12/2026, 12:56:25 AM",
+  "last_updated": "10/12/2026, 01:01:47 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 45,
   "matches": [
@@ -644,6 +644,13 @@
       "time": "🔴 TODAY · 06:30 AM",
       "is_today": true,
       "streams": [
+        {
+          "name": "HBO MAX AQ ",
+          "url": "https://hoast-plm.shop/playztv/links.php?id=hbomax.mpd",
+          "type": "MPD",
+          "key": "cd7c2b3b8b8577ab8b593b40314c87d6:042ad71e6b124d26d9ab36070382f76a",
+          "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=hbomax.mpd?|drmScheme=clearkey&drmLicense=cd7c2b3b8b8577ab8b593b40314c87d6:042ad71e6b124d26d9ab36070382f76a"
+        },
         {
           "name": "TSN SPORTS",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd",
