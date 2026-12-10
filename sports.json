@@ -1,5 +1,5 @@
 {
-  "last_updated": "10/12/2026, 01:01:47 AM",
+  "last_updated": "10/12/2026, 01:06:49 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 45,
   "matches": [
@@ -622,6 +622,13 @@
       "time": "🔴 TODAY · 06:00 AM",
       "is_today": true,
       "streams": [
+        {
+          "name": "PRIME VIDEO EN AQ ",
+          "url": "https://hoast-plm.shop/playztv/links.php?id=primeen.mpd",
+          "type": "MPD",
+          "key": null,
+          "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=primeen.mpd"
+        },
         {
           "name": "HD SERVER",
           "url": "https://chatgpt.hereisman.net/playlist/62243/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
