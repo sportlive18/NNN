@@ -1,5 +1,5 @@
 {
-  "last_updated": "10/12/2026, 10:07:24 AM",
+  "last_updated": "10/12/2026, 10:17:24 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 96,
   "matches": [
@@ -1112,15 +1112,7 @@
       "title": "Pakistan Under-19 vs England Under-19",
       "time": "13/12/2026 · 10:00 AM",
       "is_today": false,
-      "streams": [
-        {
-          "name": "...",
-          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
-        }
-      ]
+      "streams": []
     },
     {
       "category": "Cricket",
