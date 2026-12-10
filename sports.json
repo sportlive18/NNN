@@ -1,7 +1,7 @@
 {
-  "last_updated": "10/12/2026, 05:21:23 AM",
+  "last_updated": "10/12/2026, 05:26:22 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 41,
+  "total": 43,
   "matches": [
     {
       "category": "Tennis",
@@ -279,6 +279,43 @@
           "type": "M3U8",
           "key": null,
           "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796918384~acl=/*~id=63773014811600786925701511919050~hmac=4071eb0130e8b890f0155d5ba18c24f24bd4b5c781bc38423e6449e08ae39a43"
+        }
+      ]
+    },
+    {
+      "category": "Cricket",
+      "title": "Kuwait vs Namibia",
+      "time": "🔴 TODAY · 08:45 AM",
+      "is_today": true,
+      "streams": [
+        {
+          "name": "ICC TV AQ ",
+          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796900732~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=2f2a1db54aa0d47d3d7dbaf9b0ece05b15ec966852b5494beff5e0e46c4804dc/manifest.mpd?vcfilter=9bf85fe2-6e31-434a-898b-12ded43c164c|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+          "type": "MPD",
+          "key": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
+          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796900732~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=2f2a1db54aa0d47d3d7dbaf9b0ece05b15ec966852b5494beff5e0e46c4804dc/manifest.mpd?vcfilter=9bf85fe2-6e31-434a-898b-12ded43c164c|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
+        }
+      ]
+    },
+    {
+      "category": "Cricket",
+      "title": "Nepal vs United Arab Emirates",
+      "time": "🔴 TODAY · 08:45 AM",
+      "is_today": true,
+      "streams": [
+        {
+          "name": "ICC TV EN AQ ",
+          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796900731~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=9ce5920cc02d241b828f5708d8d2d37500fab0c06508c19bb41bb0f60456a3e8/manifest.mpd?vcfilter=b5470ff7-cd08-4a8f-97e8-c34c14e5db19|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+          "type": "MPD",
+          "key": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
+          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796900731~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=9ce5920cc02d241b828f5708d8d2d37500fab0c06508c19bb41bb0f60456a3e8/manifest.mpd?vcfilter=b5470ff7-cd08-4a8f-97e8-c34c14e5db19|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
+        },
+        {
+          "name": "ICCTV NE AQ ",
+          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1796901039~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=7cf9f5763b26765781a0c77646cab0e7b3441a90be06872428028d829229cb74/manifest.mpd?vcfilter=e06ec3c8-6622-4896-981b-0875662c3858|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+          "type": "MPD",
+          "key": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
+          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1796901039~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=7cf9f5763b26765781a0c77646cab0e7b3441a90be06872428028d829229cb74/manifest.mpd?vcfilter=e06ec3c8-6622-4896-981b-0875662c3858|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
         }
       ]
     },
