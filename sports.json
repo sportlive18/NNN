@@ -1,5 +1,5 @@
 {
-  "last_updated": "10/12/2026, 08:27:05 PM",
+  "last_updated": "10/12/2026, 08:31:35 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 69,
   "matches": [
@@ -564,6 +564,20 @@
           "type": "MPD",
           "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
           "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+        },
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgtktd2lig/out/v1/8b174a6ffb584740a4cb1457c68c38cf/cenc.mpd",
+          "type": "MPD",
+          "key": "17ec04dc55abc11b1134dad1d9c77209:f04193e7a7e491e7bd621582d2a811d1",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgtktd2lig/out/v1/8b174a6ffb584740a4cb1457c68c38cf/cenc.mpd?|drmScheme=clearkey&drmLicense=17ec04dc55abc11b1134dad1d9c77209:f04193e7a7e491e7bd621582d2a811d1"
+        },
+        {
+          "name": "SONYLIV ",
+          "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=20a43b434f12a1940cc086f9bdbd43b1-1796932462998",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=20a43b434f12a1940cc086f9bdbd43b1-1796932462998"
         }
       ]
     },
