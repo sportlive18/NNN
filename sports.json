@@ -1,5 +1,5 @@
 {
-  "last_updated": "10/12/2026, 04:12:07 PM",
+  "last_updated": "10/12/2026, 04:17:22 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 94,
   "matches": [
@@ -380,13 +380,6 @@
           "type": "MPD",
           "key": "da30de34e5e45b5d278f8edf9ae04a5f:bebf124f0f6586abd3383104cf66af05",
           "formatted_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kszmhqvswj/out/v1/3335458c30b64de1a0fab00786f878bc/cenc.mpd?|drmScheme=clearkey&drmLicense=da30de34e5e45b5d278f8edf9ae04a5f:bebf124f0f6586abd3383104cf66af05"
-        },
-        {
-          "name": "FANCODE SD",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash-sd/enc/iwpchve3wl/out/v1/946019f85dc64ae99ff9ce64a9727a62/cenc-sd.mpd",
-          "type": "MPD",
-          "key": "286eb7dc538143790fa9913639531920:e3f5cb08d14d9e9c08438c673819540f",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash-sd/enc/iwpchve3wl/out/v1/946019f85dc64ae99ff9ce64a9727a62/cenc-sd.mpd?|drmScheme=clearkey&drmLicense=286eb7dc538143790fa9913639531920:e3f5cb08d14d9e9c08438c673819540f"
         },
         {
           "name": "A SPORTS - AQ",
