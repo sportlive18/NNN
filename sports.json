@@ -1,5 +1,5 @@
 {
-  "last_updated": "10/12/2026, 03:36:56 PM",
+  "last_updated": "10/12/2026, 03:42:39 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 95,
   "matches": [
@@ -374,7 +374,29 @@
       "title": "FC Kairat Almaty vs Universitatea Craiova",
       "time": "🔴 TODAY · 09:00 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PARAMOUNT+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b6jrl80tr0/out/v1/4c95f866c7cc46268f067f48f8c3b992/cenc.mpd",
+          "type": "MPD",
+          "key": "7c6bc16ba43ba9c5b1e879b892c286f2:e9c3dbc650880c44208237a8e2a2d596",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b6jrl80tr0/out/v1/4c95f866c7cc46268f067f48f8c3b992/cenc.mpd?|drmScheme=clearkey&drmLicense=7c6bc16ba43ba9c5b1e879b892c286f2:e9c3dbc650880c44208237a8e2a2d596"
+        },
+        {
+          "name": "SONYLIV AQ ",
+          "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2018458/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=1117946495267b3dff42fcaa8b32da8a-1796915662978",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2018458/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=1117946495267b3dff42fcaa8b32da8a-1796915662978"
+        },
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.55/hls/IMMMAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.55/hls/IMMMAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Cricket",
