@@ -1,5 +1,5 @@
 {
-  "last_updated": "10/12/2026, 08:42:49 AM",
+  "last_updated": "10/12/2026, 08:47:20 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 96,
   "matches": [
@@ -93,6 +93,13 @@
           "type": "MPD",
           "key": "3ffc72e61f4c8961018aba9dda495289:d5184645bbd9fa0ea8fa1783ab86166c",
           "formatted_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd?|drmScheme=clearkey&drmLicense=3ffc72e61f4c8961018aba9dda495289:d5184645bbd9fa0ea8fa1783ab86166c"
+        },
+        {
+          "name": "A SPORTS HD",
+          "url": "https://live.msnetworks.net/a-sports/master.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live.msnetworks.net/a-sports/master.m3u8"
         },
         {
           "name": "SS SPORTS 1 - [IND]",
