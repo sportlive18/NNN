@@ -1,5 +1,5 @@
 {
-  "last_updated": "10/12/2026, 01:22:55 PM",
+  "last_updated": "10/12/2026, 01:27:31 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 96,
   "matches": [
@@ -295,6 +295,13 @@
           "type": "MPD",
           "key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
           "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd?|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
+        },
+        {
+          "name": "MEWATCH AQ ",
+          "url": "https://hoast-plm.shop/playztv/links.php?id=mewatch5.mpd",
+          "type": "MPD",
+          "key": "91b9592c819246c68b3b08a1fe08ba22:fa0d80dfd865b34077bae44cd4a0c5e6",
+          "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=mewatch5.mpd?|drmScheme=clearkey&drmLicense=91b9592c819246c68b3b08a1fe08ba22:fa0d80dfd865b34077bae44cd4a0c5e6"
         },
         {
           "name": "SD STREAM",
