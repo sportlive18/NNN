@@ -1,7 +1,7 @@
 {
-  "last_updated": "10/12/2026, 06:52:03 AM",
+  "last_updated": "10/12/2026, 06:56:54 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 43,
+  "total": 66,
   "matches": [
     {
       "category": "Tennis",
@@ -434,6 +434,20 @@
       ]
     },
     {
+      "category": "Football",
+      "title": "FC Kairat Almaty vs Universitatea Craiova",
+      "time": "🔴 TODAY · 09:00 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "FC Kairat Almaty vs Universitatea Craiova",
+      "time": "🔴 TODAY · 09:00 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
       "category": "Cricket",
       "title": "South Africa vs Bangladesh",
       "time": "🔴 TODAY · 09:30 PM",
@@ -534,14 +548,7 @@
     },
     {
       "category": "Football",
-      "title": "Olympique de Marseille vs Celta Vigo",
-      "time": "🔴 TODAY · 11:15 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "NK Celje vs Olympiacos FC",
+      "title": "FC Iberia 1999 vs FK Crvena zvezda",
       "time": "🔴 TODAY · 11:15 PM",
       "is_today": true,
       "streams": []
@@ -555,7 +562,63 @@
     },
     {
       "category": "Football",
-      "title": "AZ Alkmaar vs SK Sturm Graz",
+      "title": "Riga FC vs Atalanta",
+      "time": "🔴 TODAY · 11:15 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "SK Brann vs Sporting Braga",
+      "time": "🔴 TODAY · 11:15 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "SC Freiburg vs Panathinaikos FC",
+      "time": "🔴 TODAY · 11:15 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Lincoln Red Imps vs FC Midtjylland",
+      "time": "🔴 TODAY · 11:15 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "FC København vs FC Lugano",
+      "time": "🔴 TODAY · 11:15 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Getafe vs Inter Club d'Escaldes",
+      "time": "🔴 TODAY · 11:15 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Kuopion Palloseura vs CSKA Sofia",
+      "time": "🔴 TODAY · 11:15 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "FC Iberia 1999 vs FK Crvena zvezda",
+      "time": "🔴 TODAY · 11:15 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Trabzonspor vs FK Jablonec",
       "time": "🔴 TODAY · 11:15 PM",
       "is_today": true,
       "streams": []
@@ -569,6 +632,41 @@
     },
     {
       "category": "Football",
+      "title": "SK Brann vs Sporting Braga",
+      "time": "🔴 TODAY · 11:15 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "SC Freiburg vs Panathinaikos FC",
+      "time": "🔴 TODAY · 11:15 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Lincoln Red Imps vs FC Midtjylland",
+      "time": "🔴 TODAY · 11:15 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "FC København vs FC Lugano",
+      "time": "🔴 TODAY · 11:15 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Getafe vs Inter Club d'Escaldes",
+      "time": "🔴 TODAY · 11:15 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
       "title": "Brighton & Hove Albion vs AS Monaco",
       "time": "11/12/2026 · 01:30 AM",
       "is_today": false,
@@ -576,7 +674,7 @@
     },
     {
       "category": "Football",
-      "title": "Lech Poznań vs Ferencváros TC",
+      "title": "Sint-Truidense VV vs AFC Ajax",
       "time": "11/12/2026 · 01:30 AM",
       "is_today": false,
       "streams": []
@@ -590,28 +688,91 @@
     },
     {
       "category": "Football",
-      "title": "Red Bull Salzburg vs AC Sparta Praha",
+      "title": "FC Thun vs KAA Gent",
       "time": "11/12/2026 · 01:30 AM",
       "is_today": false,
       "streams": []
     },
     {
       "category": "Football",
-      "title": "AC Milan vs Sunderland",
+      "title": "Heart of Midlothian vs FK Borac Banja Luka",
       "time": "11/12/2026 · 01:30 AM",
       "is_today": false,
       "streams": []
     },
     {
       "category": "Football",
-      "title": "Benfica vs OFI Crete",
+      "title": "Mjällby AIF vs Pafos FC",
       "time": "11/12/2026 · 01:30 AM",
       "is_today": false,
       "streams": []
     },
     {
       "category": "Football",
-      "title": "Real Sociedad vs Torreense",
+      "title": "HNK Hajduk Split vs FC Nordsjælland",
+      "time": "11/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "AGF vs FC Twente",
+      "time": "11/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Brighton & Hove Albion vs AS Monaco",
+      "time": "11/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Sint-Truidense VV vs AFC Ajax",
+      "time": "11/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "KF Egnatia vs FK Kauno Žalgiris",
+      "time": "11/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "FC Thun vs KAA Gent",
+      "time": "11/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Heart of Midlothian vs FK Borac Banja Luka",
+      "time": "11/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Mjällby AIF vs Pafos FC",
+      "time": "11/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "HNK Hajduk Split vs FC Nordsjælland",
+      "time": "11/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "AGF vs FC Twente",
       "time": "11/12/2026 · 01:30 AM",
       "is_today": false,
       "streams": []
