@@ -1,5 +1,5 @@
 {
-  "last_updated": "10/12/2026, 08:51:33 PM",
+  "last_updated": "10/12/2026, 08:56:43 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 69,
   "matches": [
@@ -638,6 +638,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN AQ ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vygezgzmkz/out/v1/d8dc7a7ccf0947f287c2cb1cbda38b27/cenc.mpd",
+          "type": "MPD",
+          "key": "2695172c2e202e0d71c7567d2798ef20:4942335ffa3c8c0d09769f6a1cb1b5e9",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vygezgzmkz/out/v1/d8dc7a7ccf0947f287c2cb1cbda38b27/cenc.mpd?|drmScheme=clearkey&drmLicense=2695172c2e202e0d71c7567d2798ef20:4942335ffa3c8c0d09769f6a1cb1b5e9"
+        },
+        {
           "name": "beIN SPORTS - AQ",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
           "type": "MPD",
@@ -849,7 +856,15 @@
       "title": "Cruz Azul vs CD Guadalajara",
       "time": "🔴 TODAY · 07:30 AM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "FOX ONE AQ ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd",
+          "type": "MPD",
+          "key": "8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd?|drmScheme=clearkey&drmLicense=8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297"
+        }
+      ]
     },
     {
       "category": "Basketball",
