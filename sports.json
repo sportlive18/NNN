@@ -1,7 +1,7 @@
 {
-  "last_updated": "10/12/2026, 05:16:41 AM",
+  "last_updated": "10/12/2026, 05:21:23 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 28,
+  "total": 41,
   "matches": [
     {
       "category": "Tennis",
@@ -260,6 +260,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "SONYLIV PPV AQ ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hef0lrcqii/out/v1/d16b804b7af14b4da9b273d605f48acb/cenc.mpd",
+          "type": "MPD",
+          "key": "0ebd4f5a0757a7ded99e63d77422f0ba:42de845bd6fe92cc10577b95dacb25d2",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hef0lrcqii/out/v1/d16b804b7af14b4da9b273d605f48acb/cenc.mpd?|drmScheme=clearkey&drmLicense=0ebd4f5a0757a7ded99e63d77422f0ba:42de845bd6fe92cc10577b95dacb25d2"
+        },
+        {
           "name": "TNT SPORTS - AQ",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
           "type": "MPD",
@@ -480,6 +487,97 @@
           "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4250654_english_hls_043f3773b067365_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
         }
       ]
+    },
+    {
+      "category": "Football",
+      "title": "Kuopion Palloseura vs CSKA Sofia",
+      "time": "🔴 TODAY · 11:15 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Olympique de Marseille vs Celta Vigo",
+      "time": "🔴 TODAY · 11:15 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "NK Celje vs Olympiacos FC",
+      "time": "🔴 TODAY · 11:15 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Trabzonspor vs FK Jablonec",
+      "time": "🔴 TODAY · 11:15 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "AZ Alkmaar vs SK Sturm Graz",
+      "time": "🔴 TODAY · 11:15 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Riga FC vs Atalanta",
+      "time": "🔴 TODAY · 11:15 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Brighton & Hove Albion vs AS Monaco",
+      "time": "11/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Lech Poznań vs Ferencváros TC",
+      "time": "11/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "KF Egnatia vs FK Kauno Žalgiris",
+      "time": "11/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Red Bull Salzburg vs AC Sparta Praha",
+      "time": "11/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "AC Milan vs Sunderland",
+      "time": "11/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Benfica vs OFI Crete",
+      "time": "11/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Real Sociedad vs Torreense",
+      "time": "11/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
     },
     {
       "category": "Cricket",
