@@ -1,5 +1,5 @@
 {
-  "last_updated": "11/12/2026, 03:22:53 PM",
+  "last_updated": "11/12/2026, 03:31:39 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 130,
   "matches": [
@@ -384,6 +384,13 @@
           "formatted_url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8"
         },
         {
+          "name": "TEN SPORTS HD",
+          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
+        },
+        {
           "name": "UNITE8 HIN HD",
           "url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
           "type": "M3U8",
@@ -419,6 +426,13 @@
       "time": "🔴 TODAY · 08:20 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gzkomejr5w/out/v1/e7ccde992da64a4491b68c840f540e56/cenc.mpd",
+          "type": "MPD",
+          "key": "9472e32594dd94354eafff2f13490aca:887a7258c51d93c30b3a882ea4293ba0",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gzkomejr5w/out/v1/e7ccde992da64a4491b68c840f540e56/cenc.mpd?|drmScheme=clearkey&drmLicense=9472e32594dd94354eafff2f13490aca:887a7258c51d93c30b3a882ea4293ba0"
+        },
         {
           "name": "FOX SPORTS AQ ",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
