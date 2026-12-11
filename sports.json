@@ -1,5 +1,5 @@
 {
-  "last_updated": "11/12/2026, 04:07:31 PM",
+  "last_updated": "11/12/2026, 04:12:46 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 130,
   "matches": [
@@ -101,42 +101,6 @@
           "type": "M3U8",
           "key": null,
           "formatted_url": "http://193.47.62.41/hls/JMMMAAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        }
-      ]
-    },
-    {
-      "category": "Cricket",
-      "title": "South Africa Women vs India Women",
-      "time": "🔴 TODAY · 01:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "WILLOW - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ufqkf1fksj/out/v1/25aa8d25edeb42b7bb6f7cdf12e656e3/cenc.mpd",
-          "type": "MPD",
-          "key": "5d2a32cc5f3879736fff1ff3010b548e:58f4a41ef23f36b63d9c2899c14a0b4d",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ufqkf1fksj/out/v1/25aa8d25edeb42b7bb6f7cdf12e656e3/cenc.mpd?|drmScheme=clearkey&drmLicense=5d2a32cc5f3879736fff1ff3010b548e:58f4a41ef23f36b63d9c2899c14a0b4d"
-        },
-        {
-          "name": "SKY CRICKET AQ ",
-          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https"
-        },
-        {
-          "name": "WILLOW S2 - AQ",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ufqkf1fksj/out/v1/25aa8d25edeb42b7bb6f7cdf12e656e3/cenc.mpd",
-          "type": "MPD",
-          "key": "5d2a32cc5f3879736fff1ff3010b548e:58f4a41ef23f36b63d9c2899c14a0b4d",
-          "formatted_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ufqkf1fksj/out/v1/25aa8d25edeb42b7bb6f7cdf12e656e3/cenc.mpd?|drmScheme=clearkey&drmLicense=5d2a32cc5f3879736fff1ff3010b548e:58f4a41ef23f36b63d9c2899c14a0b4d"
-        },
-        {
-          "name": "A SPORTS - AQ",
-          "url": "https://live.msnetworks.net/a-sports/master.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://live.msnetworks.net/a-sports/master.m3u8"
         }
       ]
     },
@@ -467,13 +431,6 @@
           "type": "M3U8",
           "key": null,
           "formatted_url": "http://193.47.62.59/hls/cfffa.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "STREAM HD",
-          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
         }
       ]
     },
@@ -482,7 +439,22 @@
       "title": "BC Dubai vs Beşiktaş JK",
       "time": "🔴 TODAY · 09:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PRIME VIDEO - AQ",
+          "url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd",
+          "type": "MPD",
+          "key": "d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20",
+          "formatted_url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd?|drmScheme=clearkey&drmLicense=d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20"
+        },
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.59/hls/HYYYA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.59/hls/HYYYA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -1041,6 +1013,42 @@
           "type": "MPD",
           "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
           "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd?|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+        }
+      ]
+    },
+    {
+      "category": "Cricket",
+      "title": "South Africa Women vs India Women",
+      "time": "12/12/2026 · 01:30 PM",
+      "is_today": false,
+      "streams": [
+        {
+          "name": "WILLOW - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ufqkf1fksj/out/v1/25aa8d25edeb42b7bb6f7cdf12e656e3/cenc.mpd",
+          "type": "MPD",
+          "key": "5d2a32cc5f3879736fff1ff3010b548e:58f4a41ef23f36b63d9c2899c14a0b4d",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ufqkf1fksj/out/v1/25aa8d25edeb42b7bb6f7cdf12e656e3/cenc.mpd?|drmScheme=clearkey&drmLicense=5d2a32cc5f3879736fff1ff3010b548e:58f4a41ef23f36b63d9c2899c14a0b4d"
+        },
+        {
+          "name": "SKY CRICKET AQ ",
+          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https"
+        },
+        {
+          "name": "WILLOW S2 - AQ",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ufqkf1fksj/out/v1/25aa8d25edeb42b7bb6f7cdf12e656e3/cenc.mpd",
+          "type": "MPD",
+          "key": "5d2a32cc5f3879736fff1ff3010b548e:58f4a41ef23f36b63d9c2899c14a0b4d",
+          "formatted_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ufqkf1fksj/out/v1/25aa8d25edeb42b7bb6f7cdf12e656e3/cenc.mpd?|drmScheme=clearkey&drmLicense=5d2a32cc5f3879736fff1ff3010b548e:58f4a41ef23f36b63d9c2899c14a0b4d"
+        },
+        {
+          "name": "A SPORTS - AQ",
+          "url": "https://live.msnetworks.net/a-sports/master.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live.msnetworks.net/a-sports/master.m3u8"
         }
       ]
     },
