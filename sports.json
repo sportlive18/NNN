@@ -1,7 +1,7 @@
 {
-  "last_updated": "11/12/2026, 10:37:26 AM",
+  "last_updated": "11/12/2026, 10:42:32 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 124,
+  "total": 129,
   "matches": [
     {
       "category": "Darts",
@@ -507,6 +507,13 @@
       "streams": []
     },
     {
+      "category": "Basketball",
+      "title": "BC Dubai vs Beşiktaş JK",
+      "time": "🔴 TODAY · 09:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
       "category": "Football",
       "title": "Arminia Bielefeld vs 1. FC Kaiserslautern",
       "time": "🔴 TODAY · 11:00 PM",
@@ -563,6 +570,13 @@
       "streams": []
     },
     {
+      "category": "Basketball",
+      "title": "Panathinaikos BC vs Olympiacos BC",
+      "time": "12/12/2026 · 12:45 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
       "category": "Football",
       "title": "Hamburger SV vs FC Schalke 04",
       "time": "12/12/2026 · 01:00 AM",
@@ -577,6 +591,13 @@
       "streams": []
     },
     {
+      "category": "Basketball",
+      "title": "Virtus Bologna vs Maccabi Tel Aviv",
+      "time": "12/12/2026 · 01:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
       "category": "Football",
       "title": "AJ Auxerre vs Toulouse",
       "time": "12/12/2026 · 01:15 AM",
@@ -586,6 +607,13 @@
     {
       "category": "Football",
       "title": "Udinese vs Frosinone",
+      "time": "12/12/2026 · 01:15 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "KK Partizan Mozzart Bet vs Barça Basket",
       "time": "12/12/2026 · 01:15 AM",
       "is_today": false,
       "streams": []
@@ -1298,6 +1326,13 @@
       "category": "Football",
       "title": "New England Revolution vs Charlotte FC",
       "time": "13/12/2026 · 05:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Mixed Martial Arts",
+      "title": "Charles Oliveira vs Diego Lopes",
+      "time": "13/12/2026 · 05:30 AM",
       "is_today": false,
       "streams": []
     },
