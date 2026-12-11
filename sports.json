@@ -1,7 +1,7 @@
 {
-  "last_updated": "11/12/2026, 04:47:40 PM",
+  "last_updated": "11/12/2026, 04:52:47 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 130,
+  "total": 133,
   "matches": [
     {
       "category": "Cricket",
@@ -711,6 +711,20 @@
       ]
     },
     {
+      "category": "Rugby",
+      "title": "Glasgow Warriors vs Section Paloise",
+      "time": "12/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Rugby",
+      "title": "Stade Français Paris vs Northampton Saints",
+      "time": "12/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
       "category": "Football",
       "title": "Académico Viseu FC vs FC Arouca",
       "time": "12/12/2026 · 01:45 AM",
@@ -1313,6 +1327,13 @@
     {
       "category": "Football",
       "title": "Leganés vs AD Ceuta",
+      "time": "12/12/2026 · 06:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Rugby",
+      "title": "Fidelity ADT Lions vs Stade Toulousain",
       "time": "12/12/2026 · 06:30 PM",
       "is_today": false,
       "streams": []
