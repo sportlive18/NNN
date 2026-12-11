@@ -1,5 +1,5 @@
 {
-  "last_updated": "11/12/2026, 07:52:20 AM",
+  "last_updated": "11/12/2026, 07:57:37 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 120,
   "matches": [
@@ -168,6 +168,20 @@
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q8vcojus01/out/v1/2d41d3343cc14b5ab5b3b6bae5458dd7/cenc.mpd?|drmScheme=clearkey&drmLicense=686a75de44dfbd6d8b7d5b4e9f4ad4d5:7887e700ce88c7c1892306126e963421"
         },
         {
+          "name": "SONYLIV Prime - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tzgd0fhtge/out/v1/0f3f1b38a97c429e8b74f75eeca263e3/cenc.mpd",
+          "type": "MPD",
+          "key": "3f702778326237adc8b7d60d954a3880:d060eaad8540495db84efad2b92b02a8",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tzgd0fhtge/out/v1/0f3f1b38a97c429e8b74f75eeca263e3/cenc.mpd?|drmScheme=clearkey&drmLicense=3f702778326237adc8b7d60d954a3880:d060eaad8540495db84efad2b92b02a8"
+        },
+        {
+          "name": "STARZPLAY - AQ",
+          "url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
+          "type": "MPD",
+          "key": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
+          "formatted_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd?|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
+        },
+        {
           "name": "SONYLIV ENG - AQ",
           "url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Criclive1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797006911~acl=/*~id=62561982688672338689666554727429~hmac=de3294567032f1df8e2d6fbe337a34cfcc3a32f493f441046d054bbe9fd6b635",
           "type": "M3U8",
@@ -187,6 +201,20 @@
           "type": "MPD",
           "key": "0bf02490ade4313d49cabb117908d4ad:0dc17be21d872e4c49c01cf3b3bee958",
           "formatted_url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ab2vxqlhjc/out/v1/2f8913d1d52c460b969753ed3783a3d7/cenc.mpd?|drmScheme=clearkey&drmLicense=0bf02490ade4313d49cabb117908d4ad:0dc17be21d872e4c49c01cf3b3bee958"
+        },
+        {
+          "name": "TEN CRICKET HD",
+          "url": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8"
+        },
+        {
+          "name": "T SPORTS HD",
+          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://103.209.196.22:84/feed1001/index.m3u8"
         }
       ]
     },
