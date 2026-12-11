@@ -1,7 +1,7 @@
 {
-  "last_updated": "11/12/2026, 10:47:26 AM",
+  "last_updated": "11/12/2026, 10:52:58 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 129,
+  "total": 134,
   "matches": [
     {
       "category": "Darts",
@@ -284,6 +284,20 @@
       ]
     },
     {
+      "category": "Cricket",
+      "title": "Singapore vs Uzbekistan",
+      "time": "🔴 TODAY · 03:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Cricket",
+      "title": "Singapore vs Uzbekistan",
+      "time": "🔴 TODAY · 03:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
       "category": "Football",
       "title": "Perth Glory vs Melbourne City",
       "time": "🔴 TODAY · 04:15 PM",
@@ -302,6 +316,20 @@
           "type": "MPD",
           "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
           "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        },
+        {
+          "name": "FANCODE [IND]",
+          "url": "https://in-mc-vod.fancode.com/delhi/4249869_english_hls_081e8227ac39014_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://in-mc-vod.fancode.com/delhi/4249869_english_hls_081e8227ac39014_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
+        },
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.59/hls/TTTTAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.59/hls/TTTTAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
         }
       ]
     },
@@ -828,6 +856,27 @@
       "category": "Hockey",
       "title": "San Jose Sharks vs Los Angeles Kings",
       "time": "12/12/2026 · 08:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Cricket",
+      "title": "Nepal vs Jersey",
+      "time": "12/12/2026 · 08:45 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Cricket",
+      "title": "Nepal vs Jersey",
+      "time": "12/12/2026 · 08:45 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Cricket",
+      "title": "Namibia vs Canada",
+      "time": "12/12/2026 · 08:45 AM",
       "is_today": false,
       "streams": []
     },
