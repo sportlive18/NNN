@@ -1,7 +1,7 @@
 {
-  "last_updated": "11/12/2026, 08:37:16 AM",
+  "last_updated": "11/12/2026, 08:42:53 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 120,
+  "total": 122,
   "matches": [
     {
       "category": "Darts",
@@ -273,7 +273,45 @@
       "title": "Bangladesh Police FC vs Brothers Union",
       "time": "🔴 TODAY · 02:00 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": ".....",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
+        }
+      ]
+    },
+    {
+      "category": "Football",
+      "title": "Mohammedan SC vs City Club Dhaka",
+      "time": "🔴 TODAY · 02:00 PM",
+      "is_today": true,
+      "streams": [
+        {
+          "name": "....",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8"
+        }
+      ]
+    },
+    {
+      "category": "Football",
+      "title": "Dhaka Wanderers Club vs Chattogram City FC",
+      "time": "🔴 TODAY · 02:00 PM",
+      "is_today": true,
+      "streams": [
+        {
+          "name": " ",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -294,6 +332,13 @@
           "type": "MPD",
           "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
           "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        },
+        {
+          "name": "FANCODE [IND]",
+          "url": "https://in-mc-flive.fancode.com/mumbai/4249868_english_dash_95708_1drmta-di_h264/index.mpd|user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&referer=https://fancode.com/",
+          "type": "MPD",
+          "key": null,
+          "formatted_url": "https://in-mc-flive.fancode.com/mumbai/4249868_english_dash_95708_1drmta-di_h264/index.mpd|user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&referer=https://fancode.com/"
         }
       ]
     },
