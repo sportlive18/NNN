@@ -1,7 +1,7 @@
 {
-  "last_updated": "11/12/2026, 06:22:27 AM",
+  "last_updated": "11/12/2026, 06:27:32 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 123,
+  "total": 120,
   "matches": [
     {
       "category": "Darts",
@@ -776,13 +776,6 @@
     },
     {
       "category": "Football",
-      "title": "Hertha BSC vs Darmstadt 98",
-      "time": "12/12/2026 · 05:30 PM",
-      "is_today": false,
-      "streams": []
-    },
-    {
-      "category": "Football",
       "title": "Eintracht Braunschweig vs Karlsruher SC",
       "time": "12/12/2026 · 05:30 PM",
       "is_today": false,
@@ -889,13 +882,6 @@
     },
     {
       "category": "Football",
-      "title": "Stoke City vs West Bromwich Albion",
-      "time": "12/12/2026 · 06:00 PM",
-      "is_today": false,
-      "streams": []
-    },
-    {
-      "category": "Football",
       "title": "Preston North End vs Middlesbrough",
       "time": "12/12/2026 · 06:00 PM",
       "is_today": false,
@@ -968,13 +954,6 @@
       "category": "Football",
       "title": "Inter Kashi FC vs NorthEast United FC",
       "time": "12/12/2026 · 07:30 PM",
-      "is_today": false,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Al-Ettifaq vs Al-Hazem",
-      "time": "12/12/2026 · 07:55 PM",
       "is_today": false,
       "streams": []
     },
