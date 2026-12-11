@@ -1,5 +1,5 @@
 {
-  "last_updated": "11/12/2026, 07:12:51 PM",
+  "last_updated": "11/12/2026, 07:18:00 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 121,
   "matches": [
@@ -105,18 +105,11 @@
       "is_today": true,
       "streams": [
         {
-          "name": "PRIME VIDEO - AQ",
-          "url": ".......LOL........",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": ".......LOL........"
-        },
-        {
           "name": "SD STREAM",
-          "url": "http://193.47.62.59/hls/HYYYA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "url": "http://193.47.62.44/hls/IIIIAAAQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "type": "M3U8",
           "key": null,
-          "formatted_url": "http://193.47.62.59/hls/HYYYA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          "formatted_url": "http://193.47.62.44/hls/IIIIAAAQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
         }
       ]
     },
@@ -125,7 +118,15 @@
       "title": "Panathinaikos BC vs Olympiacos BC",
       "time": "🔴 TODAY · 12:45 AM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.41/hls/F666QQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.41/hls/F666QQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Football",
