@@ -1,5 +1,5 @@
 {
-  "last_updated": "11/12/2026, 05:43:01 PM",
+  "last_updated": "11/12/2026, 05:48:14 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 133,
   "matches": [
@@ -513,18 +513,18 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dzfkbei4ah/out/v1/00ed26db8566411d8d5563402b147529/cenc.mpd",
+          "type": "MPD",
+          "key": "4b548d906f1411e2e1ee7331e2420e2e:0c6a7bc61ea230b74716013a6c50508a",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dzfkbei4ah/out/v1/00ed26db8566411d8d5563402b147529/cenc.mpd?|drmScheme=clearkey&drmLicense=4b548d906f1411e2e1ee7331e2420e2e:0c6a7bc61ea230b74716013a6c50508a"
+        },
+        {
           "name": "FOX SOCCER PLUS HD ",
           "url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
           "type": "MPD",
           "key": "f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f",
           "formatted_url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd?|drmScheme=clearkey&drmLicense=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f"
-        },
-        {
-          "name": "SPORTDIGITAL FUSSBALL 2 AQ",
-          "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8"
         },
         {
           "name": "FOX ONE AQ",
