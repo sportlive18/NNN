@@ -1,7 +1,7 @@
 {
-  "last_updated": "11/12/2026, 05:51:44 AM",
+  "last_updated": "11/12/2026, 05:57:02 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 76,
+  "total": 97,
   "matches": [
     {
       "category": "Darts",
@@ -1275,6 +1275,132 @@
       "streams": []
     },
     {
+      "category": "Football",
+      "title": "Cagliari vs Venezia",
+      "time": "12/12/2026 · 07:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Liverpool FC vs Leeds United",
+      "time": "12/12/2026 · 08:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Ipswich Town vs Newcastle United",
+      "time": "12/12/2026 · 08:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Fulham vs Brentford",
+      "time": "12/12/2026 · 08:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Villarreal vs Rayo Vallecano",
+      "time": "12/12/2026 · 08:45 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Cádiz vs CE Sabadell",
+      "time": "12/12/2026 · 08:45 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Paris Saint-Germain vs Paris FC",
+      "time": "12/12/2026 · 09:45 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Lecce vs Sassuolo",
+      "time": "12/12/2026 · 10:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Manchester City vs Chelsea",
+      "time": "12/12/2026 · 11:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Real Oviedo vs Real Sociedad B",
+      "time": "12/12/2026 · 11:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Málaga CF vs FC Barcelona",
+      "time": "12/12/2026 · 11:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Como vs Bologna",
+      "time": "13/12/2026 · 01:15 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Angers vs RC Strasbourg",
+      "time": "13/12/2026 · 01:15 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Stade Brestois vs Troyes",
+      "time": "13/12/2026 · 01:15 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Le Havre vs Le Mans",
+      "time": "13/12/2026 · 01:15 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "OGC Nice vs RC Lens",
+      "time": "13/12/2026 · 01:15 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "UD Las Palmas vs Celta Fortuna",
+      "time": "13/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Real Betis vs Real Racing Club",
+      "time": "13/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
       "category": "Cricket",
       "title": "Pakistan Under-19 vs England Under-19",
       "time": "13/12/2026 · 10:00 AM",
@@ -1290,9 +1416,30 @@
       ]
     },
     {
+      "category": "Football",
+      "title": "Lazio vs AS Roma",
+      "time": "13/12/2026 · 05:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
       "category": "Cricket",
       "title": "South Africa vs Bangladesh",
       "time": "13/12/2026 · 06:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Eibar vs Sporting Gijón",
+      "time": "13/12/2026 · 06:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Atlético Madrid vs Valencia",
+      "time": "13/12/2026 · 06:30 PM",
       "is_today": false,
       "streams": []
     },
