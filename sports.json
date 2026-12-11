@@ -1,7 +1,7 @@
 {
-  "last_updated": "11/12/2026, 05:11:25 AM",
+  "last_updated": "11/12/2026, 05:17:04 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 40,
+  "total": 82,
   "matches": [
     {
       "category": "Darts",
@@ -537,6 +537,13 @@
       "streams": []
     },
     {
+      "category": "Football",
+      "title": "Al-Qadsiah vs Al-Fateh",
+      "time": "🔴 TODAY · 05:10 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
       "category": "Snooker",
       "title": "SNOOKER  vs SNOOKER",
       "time": "🔴 TODAY · 06:30 PM",
@@ -714,6 +721,167 @@
           "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251073_english_hls_73d193f75482488_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
         }
       ]
+    },
+    {
+      "category": "Football",
+      "title": "Al-Kholood vs Al-Hilal",
+      "time": "🔴 TODAY · 08:20 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Arminia Bielefeld vs 1. FC Kaiserslautern",
+      "time": "🔴 TODAY · 11:00 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Al-Ittihad vs Al-Ahli",
+      "time": "🔴 TODAY · 11:00 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "1. FC Magdeburg vs 1. FC Nürnberg",
+      "time": "🔴 TODAY · 11:00 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Jong AZ Alkmaar vs NAC Breda",
+      "time": "12/12/2026 · 12:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Jong Ajax vs MVV Maastricht",
+      "time": "12/12/2026 · 12:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Tottenham FC vs Charlton Athletic WFC",
+      "time": "12/12/2026 · 12:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Jong AZ Alkmaar vs NAC Breda",
+      "time": "12/12/2026 · 12:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Everton vs Arsenal",
+      "time": "12/12/2026 · 12:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Jong Ajax vs MVV Maastricht",
+      "time": "12/12/2026 · 12:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Tottenham FC vs Charlton Athletic WFC",
+      "time": "12/12/2026 · 12:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Almería vs Albacete Balompié",
+      "time": "12/12/2026 · 01:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Hamburger SV vs FC Schalke 04",
+      "time": "12/12/2026 · 01:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Almería vs Albacete Balompié",
+      "time": "12/12/2026 · 01:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Hamburger SV vs FC Schalke 04",
+      "time": "12/12/2026 · 01:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "AJ Auxerre vs Toulouse",
+      "time": "12/12/2026 · 01:15 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Udinese vs Frosinone",
+      "time": "12/12/2026 · 01:15 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Elche vs Sevilla",
+      "time": "12/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Bolton Wanderers vs Wrexham",
+      "time": "12/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Elche vs Sevilla",
+      "time": "12/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Bolton Wanderers vs Wrexham",
+      "time": "12/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Académico Viseu FC vs FC Arouca",
+      "time": "12/12/2026 · 01:45 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Académico Viseu FC vs FC Arouca",
+      "time": "12/12/2026 · 01:45 AM",
+      "is_today": false,
+      "streams": []
     },
     {
       "category": "Mixed Martial Arts",
@@ -901,6 +1069,34 @@
       "streams": []
     },
     {
+      "category": "Football",
+      "title": "Holstein Kiel vs Hannover 96",
+      "time": "12/12/2026 · 05:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Holstein Kiel vs Hannover 96",
+      "time": "12/12/2026 · 05:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Hertha BSC vs Darmstadt 98",
+      "time": "12/12/2026 · 05:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Eintracht Braunschweig vs Karlsruher SC",
+      "time": "12/12/2026 · 05:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
       "category": "Cricket",
       "title": "South Africa vs Bangladesh",
       "time": "12/12/2026 · 06:00 PM",
@@ -984,6 +1180,104 @@
           "formatted_url": "http://193.47.62.55/hls/IMMMAAAQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
         }
       ]
+    },
+    {
+      "category": "Football",
+      "title": "Stoke City vs West Bromwich Albion",
+      "time": "12/12/2026 · 06:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Preston North End vs Middlesbrough",
+      "time": "12/12/2026 · 06:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Queens Park Rangers vs Watford",
+      "time": "12/12/2026 · 06:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Stoke City vs West Bromwich Albion",
+      "time": "12/12/2026 · 06:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Preston North End vs Middlesbrough",
+      "time": "12/12/2026 · 06:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Queens Park Rangers vs Watford",
+      "time": "12/12/2026 · 06:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Neom SC vs Al-Taawoun",
+      "time": "12/12/2026 · 06:10 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Chelsea FC vs London City Lionesses",
+      "time": "12/12/2026 · 06:15 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Leganés vs AD Ceuta",
+      "time": "12/12/2026 · 06:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Levante UD vs Deportivo Alavés",
+      "time": "12/12/2026 · 06:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Alanyaspor vs Samsunspor",
+      "time": "12/12/2026 · 06:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Leganés vs AD Ceuta",
+      "time": "12/12/2026 · 06:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Levante UD vs Deportivo Alavés",
+      "time": "12/12/2026 · 06:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Alanyaspor vs Samsunspor",
+      "time": "12/12/2026 · 06:30 PM",
+      "is_today": false,
+      "streams": []
     },
     {
       "category": "Cricket",
