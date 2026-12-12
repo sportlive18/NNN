@@ -1,5 +1,5 @@
 {
-  "last_updated": "12/12/2026, 09:58:56 AM",
+  "last_updated": "12/12/2026, 10:03:26 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 181,
   "matches": [
@@ -384,6 +384,13 @@
           "formatted_url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/9epv04igpq/out/v1/e1e1db689e4945d78117bc6d963e99ed/cenc.mpd?|drmScheme=clearkey&drmLicense=caac544e858d2997b432c5e1d7c05bf6:d1b486cad7e1c6297d92efc26fd3be64"
         },
         {
+          "name": "PRIME VIDEO - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xkv4b28uc6/out/v1/6bddb3a3196140bc800addfbaaecc046/cenc.mpd",
+          "type": "MPD",
+          "key": "7cd419c242bf6215cd6e83c98a608e7f:31808649515951925a518201ac074106",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xkv4b28uc6/out/v1/6bddb3a3196140bc800addfbaaecc046/cenc.mpd?|drmScheme=clearkey&drmLicense=7cd419c242bf6215cd6e83c98a608e7f:31808649515951925a518201ac074106"
+        },
+        {
           "name": "SONYLIV ENG - AQ",
           "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797108794~acl=/*~id=24989807340118093951548478403095~hmac=53b3f8619bb54690ab4eb8d011d7ae801ecc1644f77d0e139bf933c2697a4e0d",
           "type": "M3U8",
@@ -455,6 +462,13 @@
           "formatted_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https"
         },
         {
+          "name": "EUROSPORT EN AQ ",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
+        },
+        {
           "name": "TAPMAD - AQ [ASIA]",
           "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8|referer=https://tapmad.com/",
           "type": "M3U8",
@@ -463,10 +477,10 @@
         },
         {
           "name": "WILLOW S2 - AQ",
-          "url": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/joyslwi0a5/out/v1/f7961190292b4e128cff10aa95bc21e5/cenc.mpd",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/oxxff1lt22/out/v1/3794397295e0486f98b7ce66a4d597e3/cenc.mpd",
           "type": "MPD",
-          "key": "34b7d7df9c966f3ee07a4775aad1e982:81bcfeb4e47b6b00d1c5b4be761435b3",
-          "formatted_url": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/joyslwi0a5/out/v1/f7961190292b4e128cff10aa95bc21e5/cenc.mpd?|drmScheme=clearkey&drmLicense=34b7d7df9c966f3ee07a4775aad1e982:81bcfeb4e47b6b00d1c5b4be761435b3"
+          "key": "9bd1714b7ba5e830fbc516f6d98e52bb:9808694db3201698aede050a5318d384",
+          "formatted_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/oxxff1lt22/out/v1/3794397295e0486f98b7ce66a4d597e3/cenc.mpd?|drmScheme=clearkey&drmLicense=9bd1714b7ba5e830fbc516f6d98e52bb:9808694db3201698aede050a5318d384"
         },
         {
           "name": "FANCODE [IND]",
