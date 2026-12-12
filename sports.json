@@ -1,5 +1,5 @@
 {
-  "last_updated": "12/12/2026, 10:23:44 AM",
+  "last_updated": "12/12/2026, 10:28:55 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 181,
   "matches": [
@@ -453,6 +453,13 @@
           "type": "MPD",
           "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
           "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd?|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+        },
+        {
+          "name": "PLAYZ TV - HQB",
+          "url": "https://host-64-235-250-99.contentfabric.io/qlibs/ilibBFVVnZD2HsyW1Rmi5atMjddq2NQ/q/hq__2EP29PxSQrNwNt3z7kyDiywAognbWTEmeDd7xwwJYcZ8zNRaE2i8m2NY95A7JoQPxk3ebf5t5ERV/rep/playout/default/hls-aes128/playlist.m3u8?authorization=acssjcYkMji5PXovHewAUBPocPCMN1a2muDeFRGTBNndfgU4oAoEXptZpN4Xq589GieNbjAa9zMtRuCAiY6F1kSX9cSSuaptJKxHHUy56nzEXZPZtqDzD28d88NGwEgoF9Jk3z7AFUTtSgJErUnehWtwyNXLp6AK8BGWAKkrnTTfQvV3S57BW7eEKMAss2Sc782JQB9TweRt8JXovyueBfPYXZGrEA87G7e1AJgXNAnVG69gFYhv377fBkq6kQAJzML4wMFH8Pc7xXjrXWDEeJRhCSQXHzpcL13cD6scDkeueJsVMdHPjkwUtD5NUuPJYWMpDyHTXyaREzhyZxSZ9yLmftEVyS3xsGkx3qf5ijiyfGVD67A674iWcXqLjUkXd1FLWsC1obpdq1fgLRnS9tD2EJkQE5Ma2j7JkXZTTBrLG6XnkiEG74npsk4QyXh8BtxeTFsTAQLdBmUwk5CRjRqfHZmfhJ2jGNsxP3aX4h5Y8C4xxt4MWQ6u5SQ4BXfJX1BYmZbyaAgXFjTRWTq2JD3qr2Y8C5jeeKsfUDJex4NqhdkZ3B8N2wA9iCj1mA6XhuZnLAeJuTffd16tJj5x&sid=19A7208662C1",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://host-64-235-250-99.contentfabric.io/qlibs/ilibBFVVnZD2HsyW1Rmi5atMjddq2NQ/q/hq__2EP29PxSQrNwNt3z7kyDiywAognbWTEmeDd7xwwJYcZ8zNRaE2i8m2NY95A7JoQPxk3ebf5t5ERV/rep/playout/default/hls-aes128/playlist.m3u8?authorization=acssjcYkMji5PXovHewAUBPocPCMN1a2muDeFRGTBNndfgU4oAoEXptZpN4Xq589GieNbjAa9zMtRuCAiY6F1kSX9cSSuaptJKxHHUy56nzEXZPZtqDzD28d88NGwEgoF9Jk3z7AFUTtSgJErUnehWtwyNXLp6AK8BGWAKkrnTTfQvV3S57BW7eEKMAss2Sc782JQB9TweRt8JXovyueBfPYXZGrEA87G7e1AJgXNAnVG69gFYhv377fBkq6kQAJzML4wMFH8Pc7xXjrXWDEeJRhCSQXHzpcL13cD6scDkeueJsVMdHPjkwUtD5NUuPJYWMpDyHTXyaREzhyZxSZ9yLmftEVyS3xsGkx3qf5ijiyfGVD67A674iWcXqLjUkXd1FLWsC1obpdq1fgLRnS9tD2EJkQE5Ma2j7JkXZTTBrLG6XnkiEG74npsk4QyXh8BtxeTFsTAQLdBmUwk5CRjRqfHZmfhJ2jGNsxP3aX4h5Y8C4xxt4MWQ6u5SQ4BXfJX1BYmZbyaAgXFjTRWTq2JD3qr2Y8C5jeeKsfUDJex4NqhdkZ3B8N2wA9iCj1mA6XhuZnLAeJuTffd16tJj5x&sid=19A7208662C1"
         },
         {
           "name": "SKY CRICKET - AQ",
