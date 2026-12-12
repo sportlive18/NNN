@@ -1,7 +1,7 @@
 {
-  "last_updated": "12/12/2026, 03:09:09 PM",
+  "last_updated": "12/12/2026, 03:13:38 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 175,
+  "total": 174,
   "matches": [
     {
       "category": "Wwe",
@@ -1881,13 +1881,6 @@
       "category": "Cricket",
       "title": "United Arab Emirates vs Italy",
       "time": "13/12/2026 · 08:45 AM",
-      "is_today": false,
-      "streams": []
-    },
-    {
-      "category": "Cricket",
-      "title": "Pakistan Under-19 vs England Under-19",
-      "time": "13/12/2026 · 09:30 AM",
       "is_today": false,
       "streams": []
     },
