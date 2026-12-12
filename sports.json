@@ -1,7 +1,7 @@
 {
-  "last_updated": "12/12/2026, 04:42:12 AM",
+  "last_updated": "12/12/2026, 04:47:29 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 101,
+  "total": 102,
   "matches": [
     {
       "category": "Snooker",
@@ -1267,6 +1267,13 @@
           "formatted_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
         }
       ]
+    },
+    {
+      "category": "Cricket",
+      "title": "India vs Sri Lanka",
+      "time": "13/12/2026 · 02:00 PM",
+      "is_today": false,
+      "streams": []
     },
     {
       "category": "Football",
