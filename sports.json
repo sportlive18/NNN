@@ -1,5 +1,5 @@
 {
-  "last_updated": "12/12/2026, 12:38:19 PM",
+  "last_updated": "12/12/2026, 12:43:23 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 181,
   "matches": [
@@ -655,6 +655,13 @@
       "time": "🔴 TODAY · 06:00 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "PARAMOUNT+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6ucnlusqwv/out/v1/fdbba945976c4e4da622030903ba79ef/cenc.mpd",
+          "type": "MPD",
+          "key": "e3b264e625faf55fba4b35f27bb031fd:b8b903092f3d68912b45c2f0f3b18bb6",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6ucnlusqwv/out/v1/fdbba945976c4e4da622030903ba79ef/cenc.mpd?|drmScheme=clearkey&drmLicense=e3b264e625faf55fba4b35f27bb031fd:b8b903092f3d68912b45c2f0f3b18bb6"
+        },
         {
           "name": "beIN SPORTS - AQ",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
