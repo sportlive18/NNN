@@ -1,5 +1,5 @@
 {
-  "last_updated": "12/12/2026, 11:43:28 AM",
+  "last_updated": "12/12/2026, 11:48:29 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 181,
   "matches": [
@@ -593,91 +593,6 @@
       ]
     },
     {
-      "category": "Cricket",
-      "title": "South Africa vs Bangladesh",
-      "time": "🔴 TODAY · 06:00 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "WILLOW - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kszmhqvswj/out/v1/3335458c30b64de1a0fab00786f878bc/cenc.mpd",
-          "type": "MPD",
-          "key": "da30de34e5e45b5d278f8edf9ae04a5f:bebf124f0f6586abd3383104cf66af05",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kszmhqvswj/out/v1/3335458c30b64de1a0fab00786f878bc/cenc.mpd?|drmScheme=clearkey&drmLicense=da30de34e5e45b5d278f8edf9ae04a5f:bebf124f0f6586abd3383104cf66af05"
-        },
-        {
-          "name": "FANCODE - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "type": "MPD",
-          "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd?|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
-        },
-        {
-          "name": "TAPMAD - AQ [ASIA]",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8|referer=https://tapmad.com/",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8|referer=https://tapmad.com/"
-        },
-        {
-          "name": "SKY CRICKET - AQ",
-          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https"
-        },
-        {
-          "name": "WILLOW - ALT",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kszmhqvswj/out/v1/3335458c30b64de1a0fab00786f878bc/cenc.mpd",
-          "type": "MPD",
-          "key": "da30de34e5e45b5d278f8edf9ae04a5f:bebf124f0f6586abd3383104cf66af05",
-          "formatted_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kszmhqvswj/out/v1/3335458c30b64de1a0fab00786f878bc/cenc.mpd?|drmScheme=clearkey&drmLicense=da30de34e5e45b5d278f8edf9ae04a5f:bebf124f0f6586abd3383104cf66af05"
-        },
-        {
-          "name": "A SPORTS - AQ",
-          "url": "https://live.msnetworks.net/a-sports/master.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://live.msnetworks.net/a-sports/master.m3u8"
-        },
-        {
-          "name": "T SPORTS HD",
-          "url": "https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8"
-        },
-        {
-          "name": "WILLOW S2 - AQ",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ulr08elnvl/out/v1/04205bb252a34a199b0c31f8ea587b5c/cenc.mpd",
-          "type": "MPD",
-          "key": "75618c52b15ad78906145f950e5bc90c:dbbdd2ad2479bc2e942835c0ab833c49",
-          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ulr08elnvl/out/v1/04205bb252a34a199b0c31f8ea587b5c/cenc.mpd?|drmScheme=clearkey&drmLicense=75618c52b15ad78906145f950e5bc90c:dbbdd2ad2479bc2e942835c0ab833c49"
-        },
-        {
-          "name": "TAMASHA PRO AQ ",
-          "url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/BANvsSAF-SVOD-abr/playlist.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/BANvsSAF-SVOD-abr/playlist.m3u8"
-        },
-        {
-          "name": "T SPORTS FHD",
-          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://103.209.196.22:84/feed1001/index.m3u8"
-        },
-        {
-          "name": "SD STREAM",
-          "url": "http://193.47.62.55/hls/IMMMAAAQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.55/hls/IMMMAAAQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        }
-      ]
-    },
-    {
       "category": "Football",
       "title": "Preston North End vs Middlesbrough",
       "time": "🔴 TODAY · 06:00 PM",
@@ -1112,6 +1027,91 @@
           "type": "DIRECT",
           "key": null,
           "formatted_url": "https://pl.playlist6.space/playlist/62342/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        }
+      ]
+    },
+    {
+      "category": "Cricket",
+      "title": "South Africa vs Bangladesh",
+      "time": "🔴 TODAY · 09:30 PM",
+      "is_today": true,
+      "streams": [
+        {
+          "name": "WILLOW - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kszmhqvswj/out/v1/3335458c30b64de1a0fab00786f878bc/cenc.mpd",
+          "type": "MPD",
+          "key": "da30de34e5e45b5d278f8edf9ae04a5f:bebf124f0f6586abd3383104cf66af05",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kszmhqvswj/out/v1/3335458c30b64de1a0fab00786f878bc/cenc.mpd?|drmScheme=clearkey&drmLicense=da30de34e5e45b5d278f8edf9ae04a5f:bebf124f0f6586abd3383104cf66af05"
+        },
+        {
+          "name": "FANCODE - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "type": "MPD",
+          "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd?|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+        },
+        {
+          "name": "TAPMAD - AQ [ASIA]",
+          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8|referer=https://tapmad.com/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8|referer=https://tapmad.com/"
+        },
+        {
+          "name": "SKY CRICKET - AQ",
+          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https"
+        },
+        {
+          "name": "WILLOW - ALT",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kszmhqvswj/out/v1/3335458c30b64de1a0fab00786f878bc/cenc.mpd",
+          "type": "MPD",
+          "key": "da30de34e5e45b5d278f8edf9ae04a5f:bebf124f0f6586abd3383104cf66af05",
+          "formatted_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kszmhqvswj/out/v1/3335458c30b64de1a0fab00786f878bc/cenc.mpd?|drmScheme=clearkey&drmLicense=da30de34e5e45b5d278f8edf9ae04a5f:bebf124f0f6586abd3383104cf66af05"
+        },
+        {
+          "name": "A SPORTS - AQ",
+          "url": "https://live.msnetworks.net/a-sports/master.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live.msnetworks.net/a-sports/master.m3u8"
+        },
+        {
+          "name": "T SPORTS HD",
+          "url": "https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8"
+        },
+        {
+          "name": "WILLOW S2 - AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ulr08elnvl/out/v1/04205bb252a34a199b0c31f8ea587b5c/cenc.mpd",
+          "type": "MPD",
+          "key": "75618c52b15ad78906145f950e5bc90c:dbbdd2ad2479bc2e942835c0ab833c49",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ulr08elnvl/out/v1/04205bb252a34a199b0c31f8ea587b5c/cenc.mpd?|drmScheme=clearkey&drmLicense=75618c52b15ad78906145f950e5bc90c:dbbdd2ad2479bc2e942835c0ab833c49"
+        },
+        {
+          "name": "TAMASHA PRO AQ ",
+          "url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/BANvsSAF-SVOD-abr/playlist.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/BANvsSAF-SVOD-abr/playlist.m3u8"
+        },
+        {
+          "name": "T SPORTS FHD",
+          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://103.209.196.22:84/feed1001/index.m3u8"
+        },
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.55/hls/IMMMAAAQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.55/hls/IMMMAAAQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
         }
       ]
     },
