@@ -1,5 +1,5 @@
 {
-  "last_updated": "12/12/2026, 03:13:38 PM",
+  "last_updated": "12/12/2026, 03:18:42 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 174,
   "matches": [
@@ -755,6 +755,13 @@
           "type": "M3U8",
           "key": null,
           "formatted_url": "https://y.kkkooora1.com/cdn/live3/master.m3u8"
+        },
+        {
+          "name": "BeIN Arabic FHD",
+          "url": "https://ameditv.ai.studio/api/proxy?url=https://bs-pull-hls.jacocdn.com/jaco/5375428052516864.m3u8?key=1797344794-227a37964f9a7d46f98a69a1450293da|referer=https://1.shootinggames1.com/&origin=https://1.shootinggames1.com",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://ameditv.ai.studio/api/proxy?url=https://bs-pull-hls.jacocdn.com/jaco/5375428052516864.m3u8?key=1797344794-227a37964f9a7d46f98a69a1450293da|referer=https://1.shootinggames1.com/&origin=https://1.shootinggames1.com"
         },
         {
           "name": "HD STREAM",
