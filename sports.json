@@ -1,7 +1,7 @@
 {
-  "last_updated": "12/12/2026, 05:02:50 AM",
+  "last_updated": "12/12/2026, 05:08:22 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 103,
+  "total": 183,
   "matches": [
     {
       "category": "Snooker",
@@ -679,6 +679,13 @@
       "streams": []
     },
     {
+      "category": "Hockey",
+      "title": "Finland vs Sweden",
+      "time": "🔴 TODAY · 06:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
       "category": "Football",
       "title": "Cagliari vs Venezia",
       "time": "🔴 TODAY · 07:30 PM",
@@ -696,6 +703,20 @@
     {
       "category": "Football",
       "title": "Inter Kashi FC vs NorthEast United FC",
+      "time": "🔴 TODAY · 07:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "France vs Poland",
+      "time": "🔴 TODAY · 07:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Slovakia vs Latvia",
       "time": "🔴 TODAY · 07:30 PM",
       "is_today": true,
       "streams": []
@@ -1068,6 +1089,13 @@
       "streams": []
     },
     {
+      "category": "Hockey",
+      "title": "Switzerland vs Czechia",
+      "time": "🔴 TODAY · 10:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
       "category": "Football",
       "title": "Manchester City vs Chelsea",
       "time": "🔴 TODAY · 11:00 PM",
@@ -1170,6 +1198,27 @@
       "streams": []
     },
     {
+      "category": "Hockey",
+      "title": "Hungary vs Ukraine",
+      "time": "🔴 TODAY · 11:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Boston Bruins vs New Jersey Devils",
+      "time": "🔴 TODAY · 11:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Columbus Blue Jackets vs Montréal Canadiens",
+      "time": "🔴 TODAY · 11:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
       "category": "Football",
       "title": "SG Dynamo Dresden vs Energie Cottbus",
       "time": "13/12/2026 · 01:00 AM",
@@ -1240,6 +1289,27 @@
       "streams": []
     },
     {
+      "category": "Hockey",
+      "title": "Minnesota Wild vs Winnipeg Jets",
+      "time": "13/12/2026 · 02:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Tampa Bay Lightning vs Pittsburgh Penguins",
+      "time": "13/12/2026 · 02:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Memphis Grizzlies vs Milwaukee Bucks",
+      "time": "13/12/2026 · 03:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
       "category": "Football",
       "title": "New England Revolution vs Charlotte FC",
       "time": "13/12/2026 · 05:00 AM",
@@ -1254,9 +1324,121 @@
       "streams": []
     },
     {
+      "category": "Basketball",
+      "title": "Washington Wizards vs Charlotte Hornets",
+      "time": "13/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Buffalo Sabres vs Anaheim Ducks",
+      "time": "13/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Toronto Maple Leafs vs Vegas Golden Knights",
+      "time": "13/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Ottawa Senators vs Edmonton Oilers",
+      "time": "13/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Detroit Red Wings vs Florida Panthers",
+      "time": "13/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Chicago Blackhawks vs Utah Mammoth",
+      "time": "13/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Philadelphia 76ers vs Orlando Magic",
+      "time": "13/12/2026 · 06:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Cleveland Cavaliers vs Golden State Warriors",
+      "time": "13/12/2026 · 06:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Dallas Stars vs St. Louis Blues",
+      "time": "13/12/2026 · 06:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Miami Heat vs New York Knicks",
+      "time": "13/12/2026 · 07:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
       "category": "Football",
       "title": "Vancouver Whitecaps vs St.Louis City",
       "time": "13/12/2026 · 07:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Phoenix Suns vs Minnesota Timberwolves",
+      "time": "13/12/2026 · 07:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Colorado Avalanche vs Washington Capitals",
+      "time": "13/12/2026 · 07:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Utah Jazz vs Denver Nuggets",
+      "time": "13/12/2026 · 08:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Portland Trail Blazers vs Atlanta Hawks",
+      "time": "13/12/2026 · 08:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Los Angeles Kings vs Vancouver Canucks",
+      "time": "13/12/2026 · 08:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Seattle Kraken vs Nashville Predators",
+      "time": "13/12/2026 · 08:30 AM",
       "is_today": false,
       "streams": []
     },
@@ -1276,6 +1458,13 @@
       ]
     },
     {
+      "category": "Football",
+      "title": "Western Sydney Wanderers vs Wellington Phoenix",
+      "time": "13/12/2026 · 01:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
       "category": "Cricket",
       "title": "India vs Sri Lanka",
       "time": "13/12/2026 · 02:00 PM",
@@ -1285,6 +1474,13 @@
     {
       "category": "Football",
       "title": "Bandırmaspor vs Kayserispor",
+      "time": "13/12/2026 · 04:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Kocaelispor vs Gençlerbirliği",
       "time": "13/12/2026 · 04:00 PM",
       "is_today": false,
       "streams": []
@@ -1324,6 +1520,34 @@
           "formatted_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
         }
       ]
+    },
+    {
+      "category": "Football",
+      "title": "Mumbai City FC vs East Bengal FC",
+      "time": "13/12/2026 · 05:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "St. Johnstone vs Rangers",
+      "time": "13/12/2026 · 05:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Manchester United vs Brighton",
+      "time": "13/12/2026 · 05:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Crystal Palace vs Manchester City",
+      "time": "13/12/2026 · 05:30 PM",
+      "is_today": false,
+      "streams": []
     },
     {
       "category": "Football",
@@ -1418,8 +1642,344 @@
     },
     {
       "category": "Football",
+      "title": "Göztepe vs Konyaspor",
+      "time": "13/12/2026 · 06:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Eibar vs Sporting Gijón",
+      "time": "13/12/2026 · 06:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Çaykur Rizespor vs Başakşehir FK",
+      "time": "13/12/2026 · 06:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
       "title": "FC Groningen vs Feyenoord",
       "time": "13/12/2026 · 07:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "FC Groningen vs Feyenoord",
+      "time": "13/12/2026 · 07:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Sunderland vs Nottingham Forest",
+      "time": "13/12/2026 · 07:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Birmingham City W.F.C. vs Liverpool FC",
+      "time": "13/12/2026 · 07:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "West Ham vs Aston Villa",
+      "time": "13/12/2026 · 07:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Arsenal vs Bournemouth",
+      "time": "13/12/2026 · 07:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Churchill Brothers SC vs FC Goa",
+      "time": "13/12/2026 · 07:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Lincoln City vs Norwich City",
+      "time": "13/12/2026 · 07:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Inter vs Torino",
+      "time": "13/12/2026 · 07:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Brighton & Hove Albion vs Everton",
+      "time": "13/12/2026 · 07:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Lorient vs LOSC Lille",
+      "time": "13/12/2026 · 07:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "1. FSV Mainz 05 vs SC Freiburg",
+      "time": "13/12/2026 · 08:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Celtic vs Hibernian",
+      "time": "13/12/2026 · 08:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Heart of Midlothian vs Motherwell",
+      "time": "13/12/2026 · 08:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Granada vs Girona FC",
+      "time": "13/12/2026 · 08:45 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Deportivo de A Coruña vs Athletic Club",
+      "time": "13/12/2026 · 08:45 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Moreirense vs Famalicão",
+      "time": "13/12/2026 · 09:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Casa Pia vs CD Nacional",
+      "time": "13/12/2026 · 09:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "AZ Alkmaar vs NEC Nijmegen",
+      "time": "13/12/2026 · 09:15 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "SK Brann vs Aalesunds FK",
+      "time": "13/12/2026 · 09:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Bodø/Glimt vs Sarpsborg 08",
+      "time": "13/12/2026 · 09:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Sarıyer vs Bursaspor",
+      "time": "13/12/2026 · 09:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Fenerbahçe vs Trabzonspor",
+      "time": "13/12/2026 · 09:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Viking FK vs HamKam",
+      "time": "13/12/2026 · 09:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Spain U17 vs Italy U17",
+      "time": "13/12/2026 · 09:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Lillestrøm SK vs Tromsø IL",
+      "time": "13/12/2026 · 09:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Stade Rennais vs AS Monaco",
+      "time": "13/12/2026 · 09:45 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "TSG Hoffenheim vs FC Bayern München",
+      "time": "13/12/2026 · 10:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Coventry City vs Aston Villa",
+      "time": "13/12/2026 · 10:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "AEK Athens vs NPS Volos",
+      "time": "13/12/2026 · 10:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Parma vs Fiorentina",
+      "time": "13/12/2026 · 10:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "SK Slavia Praha vs FC Slovan Liberec",
+      "time": "13/12/2026 · 10:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Córdoba vs CD Castellón",
+      "time": "13/12/2026 · 11:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Real Sociedad vs Getafe",
+      "time": "13/12/2026 · 11:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Mallorca vs Burgos Club de Fútbol",
+      "time": "13/12/2026 · 11:00 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Vitória SC vs FC Alverca",
+      "time": "13/12/2026 · 11:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "SV Werder Bremen vs Bayer 04 Leverkusen",
+      "time": "14/12/2026 · 12:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "AFC Ajax vs SC Cambuur",
+      "time": "14/12/2026 · 12:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Crystal Palace vs Manchester United",
+      "time": "14/12/2026 · 12:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Olympique Lyonnais vs Olympique de Marseille",
+      "time": "14/12/2026 · 01:15 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "SSC Napoli vs AC Milan",
+      "time": "14/12/2026 · 01:15 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Real Madrid vs Osasuna",
+      "time": "14/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Real Valladolid vs CD Tenerife",
+      "time": "14/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "FC Porto vs CF Estrela Amadora",
+      "time": "14/12/2026 · 02:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "USA vs Jamaica",
+      "time": "14/12/2026 · 02:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "CD Guadalajara vs Cruz Azul",
+      "time": "14/12/2026 · 07:35 AM",
       "is_today": false,
       "streams": []
     },
