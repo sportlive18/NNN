@@ -1,5 +1,5 @@
 {
-  "last_updated": "12/12/2026, 01:08:25 PM",
+  "last_updated": "12/12/2026, 01:13:30 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 181,
   "matches": [
@@ -878,6 +878,13 @@
       "time": "🔴 TODAY · 06:30 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "PREMIER RUGBY AQ ",
+          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1/d663c09f7d744d55a1c4110a926baa5c/cenc.mpd",
+          "type": "MPD",
+          "key": "941897bbc20f9d7b130aee8e246b3f25:f9552c2c90b7a192c71867c2b0baf3a4",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1/d663c09f7d744d55a1c4110a926baa5c/cenc.mpd?|drmScheme=clearkey&drmLicense=941897bbc20f9d7b130aee8e246b3f25:f9552c2c90b7a192c71867c2b0baf3a4"
+        },
         {
           "name": "SD STREAM",
           "url": "http://193.47.62.44/hls/AAAAQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
