@@ -1,5 +1,5 @@
 {
-  "last_updated": "12/12/2026, 12:48:11 PM",
+  "last_updated": "12/12/2026, 12:53:23 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 181,
   "matches": [
@@ -691,6 +691,20 @@
       "time": "🔴 TODAY · 06:00 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "FAST HD",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel12.flv|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel12.flv|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+        },
+        {
+          "name": "FAST SERVER HD",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel12.flv|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel12.flv|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+        },
         {
           "name": "SD STREAM",
           "url": "http://193.47.62.44/hls/JYYYAAAQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
