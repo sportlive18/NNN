@@ -1,7 +1,7 @@
 {
-  "last_updated": "12/12/2026, 01:13:30 PM",
+  "last_updated": "12/12/2026, 01:18:33 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 181,
+  "total": 187,
   "matches": [
     {
       "category": "Snooker",
@@ -910,6 +910,50 @@
       ]
     },
     {
+      "category": "Rugby",
+      "title": "Ulster Rugby vs Aviron Bayonnais",
+      "time": "🔴 TODAY · 06:30 PM",
+      "is_today": true,
+      "streams": [
+        {
+          "name": "PREMIER SPORTS AQ ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "type": "MPD",
+          "key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd?|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+        },
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.44/hls/AAAAQQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.44/hls/AAAAQQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
+    },
+    {
+      "category": "Rugby",
+      "title": "Ospreys vs Harlequin FC",
+      "time": "🔴 TODAY · 06:30 PM",
+      "is_today": true,
+      "streams": [
+        {
+          "name": "PREMIER SPORTS AQ ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "type": "MPD",
+          "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd?|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+        },
+        {
+          "name": "SD STREAM",
+          "url": "http://193.47.62.44/hls/AAAAQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.44/hls/AAAAQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        }
+      ]
+    },
+    {
       "category": "Football",
       "title": "Cagliari vs Venezia",
       "time": "🔴 TODAY · 07:30 PM",
@@ -1219,6 +1263,20 @@
       "streams": []
     },
     {
+      "category": "Rugby",
+      "title": "Montpellier Hérault Rugby vs Vodacom Bulls XV",
+      "time": "🔴 TODAY · 08:45 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Rugby",
+      "title": "Leicester Tigers vs ASM Clermont Auvergne",
+      "time": "🔴 TODAY · 08:45 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
       "category": "Football",
       "title": "Estoril Praia vs Santa Clara",
       "time": "🔴 TODAY · 09:00 PM",
@@ -1498,6 +1556,20 @@
           "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd?|drmScheme=clearkey&drmLicense=8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297"
         }
       ]
+    },
+    {
+      "category": "Rugby",
+      "title": "Sharks vs Scarlets",
+      "time": "🔴 TODAY · 11:00 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Rugby",
+      "title": "Benetton Treviso vs Lyon Olympique Universitaire",
+      "time": "🔴 TODAY · 11:00 PM",
+      "is_today": true,
+      "streams": []
     },
     {
       "category": "Football",
