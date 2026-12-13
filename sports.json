@@ -1,5 +1,5 @@
 {
-  "last_updated": "13/12/2026, 08:37:19 AM",
+  "last_updated": "13/12/2026, 08:42:53 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 102,
   "matches": [
@@ -505,18 +505,11 @@
           "formatted_url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/9epv04igpq/out/v1/e1e1db689e4945d78117bc6d963e99ed/cenc.mpd?|drmScheme=clearkey&drmLicense=caac544e858d2997b432c5e1d7c05bf6:d1b486cad7e1c6297d92efc26fd3be64"
         },
         {
-          "name": "PRIME VIDEO - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xkv4b28uc6/out/v1/6bddb3a3196140bc800addfbaaecc046/cenc.mpd",
-          "type": "MPD",
-          "key": "7cd419c242bf6215cd6e83c98a608e7f:31808649515951925a518201ac074106",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xkv4b28uc6/out/v1/6bddb3a3196140bc800addfbaaecc046/cenc.mpd?|drmScheme=clearkey&drmLicense=7cd419c242bf6215cd6e83c98a608e7f:31808649515951925a518201ac074106"
-        },
-        {
           "name": "SONYLIV ENG - AQ",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797108794~acl=/*~id=24989807340118093951548478403095~hmac=53b3f8619bb54690ab4eb8d011d7ae801ecc1644f77d0e139bf933c2697a4e0d",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797193617~acl=/*~id=97629229172593732273909191453842~hmac=63214a882a6642f4d470e0fcc0162610bda8e2e01015fdf98abafa0cb9d88148",
           "type": "M3U8",
           "key": null,
-          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797108794~acl=/*~id=24989807340118093951548478403095~hmac=53b3f8619bb54690ab4eb8d011d7ae801ecc1644f77d0e139bf933c2697a4e0d"
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797193617~acl=/*~id=97629229172593732273909191453842~hmac=63214a882a6642f4d470e0fcc0162610bda8e2e01015fdf98abafa0cb9d88148"
         },
         {
           "name": "STARZPLAY - AQ",
