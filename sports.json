@@ -1,7 +1,7 @@
 {
-  "last_updated": "13/12/2026, 04:17:05 PM",
+  "last_updated": "13/12/2026, 04:22:02 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 98,
+  "total": 87,
   "matches": [
     {
       "category": "Snooker",
@@ -659,344 +659,6 @@
       ]
     },
     {
-      "category": "Football",
-      "title": "Arsenal vs Bournemouth",
-      "time": "🔴 TODAY · 07:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "FUBO SPORTS - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
-          "type": "MPD",
-          "key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd?|drmScheme=clearkey&drmLicense=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
-        },
-        {
-          "name": "SKY SPORT  - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "type": "MPD",
-          "key": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
-        },
-        {
-          "name": "MYCO - AQ",
-          "url": "https://ml-pull-rtmp-pk1.myco.io/EPLBONGO5/hls/index.m3u8|referer=https://myco.io/",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://ml-pull-rtmp-pk1.myco.io/EPLBONGO5/hls/index.m3u8|referer=https://myco.io/"
-        },
-        {
-          "name": "PLAYZ TV LIVE ",
-          "url": "https://chatgpt.hereisman.net/playlist/62515/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": "https://chatgpt.hereisman.net/playlist/62515/load-playlist-multi?|Referer=https://gooz.aapmains.net"
-        },
-        {
-          "name": "HD SERVER",
-          "url": "https://hdl4.hzzdkj.cn/live/82872931.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://hdl4.hzzdkj.cn/live/82872931.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
-        },
-        {
-          "name": "BeIN Arabic HD ",
-          "url": "https://y.kkkooora1.com/cdn/live3/master.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://y.kkkooora1.com/cdn/live3/master.m3u8"
-        },
-        {
-          "name": "LOW SERVER",
-          "url": "http://193.47.62.55/hls/KIIIAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.55/hls/KIIIAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "Sunderland vs Nottingham Forest",
-      "time": "🔴 TODAY · 07:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "FUBO SPORTS - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/was60g8xja/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd",
-          "type": "MPD",
-          "key": "9948014a9945a9c57d97e0b421fb1b16:ee4f6c89be91ea53a1bb00a7593d5fe3",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/was60g8xja/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd?|drmScheme=clearkey&drmLicense=9948014a9945a9c57d97e0b421fb1b16:ee4f6c89be91ea53a1bb00a7593d5fe3"
-        },
-        {
-          "name": "SKY SPORT PL - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s2r7qtpwwh/out/v1/cb9c8a4389b148889a2d4fc0e1b7b490/cenc.mpd",
-          "type": "MPD",
-          "key": "73dbf4db53f3b3ab2ee5d31e8a52d188:b600d9fde1f441554a0f981dced9b1d1",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s2r7qtpwwh/out/v1/cb9c8a4389b148889a2d4fc0e1b7b490/cenc.mpd?|drmScheme=clearkey&drmLicense=73dbf4db53f3b3ab2ee5d31e8a52d188:b600d9fde1f441554a0f981dced9b1d1"
-        },
-        {
-          "name": "PLAYZ TV Live",
-          "url": "https://chatgpt.hereisman.net/playlist/62512/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": "https://chatgpt.hereisman.net/playlist/62512/load-playlist-multi?|Referer=https://gooz.aapmains.net"
-        },
-        {
-          "name": "HD SERVER",
-          "url": "https://hdl4.hzzdkj.cn/live/09459915.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://hdl4.hzzdkj.cn/live/09459915.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
-        },
-        {
-          "name": "LOW SERVER",
-          "url": "http://193.47.62.50/hls/KIIIA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.50/hls/KIIIA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "Birmingham City W.F.C. vs Liverpool FC",
-      "time": "🔴 TODAY · 07:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "SPORTDIGITAL AQ",
-          "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8"
-        },
-        {
-          "name": "CBS SPORTS ",
-          "url": "https://candyshop.st/live3/tv401902849/index.m3u8?st=fz3_iaXRQG5FjUvQnRcG0g&e=1797181215|Referer=https://in-streams.click/livetv/hls.php?stream=tv401902849&Origin=https://candyshop.st&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://candyshop.st/live3/tv401902849/index.m3u8?st=fz3_iaXRQG5FjUvQnRcG0g&e=1797181215|Referer=https://in-streams.click/livetv/hls.php?stream=tv401902849&Origin=https://candyshop.st&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "FAST HD",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel7.flv|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel7/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel7.flv|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel7/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "FAST SERVER HD",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel7.flv|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel7/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel7.flv|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel7/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "West Ham vs Aston Villa",
-      "time": "🔴 TODAY · 07:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "FAST HD",
-          "url": "https://live1.quickscoreboardz.com/live/channel25.flv?wsSecret=a0add211b23b0ddf2f3b8a061b914fed&wsABSTime=1797208655|referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel25/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": "https://live1.quickscoreboardz.com/live/channel25.flv?wsSecret=a0add211b23b0ddf2f3b8a061b914fed&wsABSTime=1797208655|referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel25/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "FAST SERVER HD",
-          "url": "https://live1.quickscoreboardz.com/live/channel25.flv?wsSecret=a0add211b23b0ddf2f3b8a061b914fed&wsABSTime=1797208655|referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel25/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": "https://live1.quickscoreboardz.com/live/channel25.flv?wsSecret=a0add211b23b0ddf2f3b8a061b914fed&wsABSTime=1797208655|referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel25/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "Churchill Brothers SC vs FC Goa",
-      "time": "🔴 TODAY · 07:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "SONYLIV ENG - AQ",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797210611~acl=/*~id=41984327643772753219654093270801~hmac=569cc1900676a00aa39e5249aad911044f27a29c9c74cb1bb0a34a8f4eab91b0",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797210611~acl=/*~id=41984327643772753219654093270801~hmac=569cc1900676a00aa39e5249aad911044f27a29c9c74cb1bb0a34a8f4eab91b0"
-        },
-        {
-          "name": "SONYLIV HIN - AQ",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797210611~acl=/*~id=41984327643772753219654093270801~hmac=569cc1900676a00aa39e5249aad911044f27a29c9c74cb1bb0a34a8f4eab91b0",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797210611~acl=/*~id=41984327643772753219654093270801~hmac=569cc1900676a00aa39e5249aad911044f27a29c9c74cb1bb0a34a8f4eab91b0"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "Lincoln City vs Norwich City",
-      "time": "🔴 TODAY · 07:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "PARAMOUNT+ - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pceyt6e4wl/out/v1/4410aae3e27240b09eec9b04649e36e7/cenc.mpd",
-          "type": "MPD",
-          "key": "ce216f75b7798dab8c4b9d52fd3c63d0:c48f1f62c0c8da39abfb0de649b2f119",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pceyt6e4wl/out/v1/4410aae3e27240b09eec9b04649e36e7/cenc.mpd?|drmScheme=clearkey&drmLicense=ce216f75b7798dab8c4b9d52fd3c63d0:c48f1f62c0c8da39abfb0de649b2f119"
-        },
-        {
-          "name": "FAST HD",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel8.flv|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel8/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel8.flv|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel8/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "Inter vs Torino",
-      "time": "🔴 TODAY · 07:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "DAZN SPORTS - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ffehwfojym/out/v1/3ea2f6ee0cc14c0ca04bfa6c92e58383/cenc.mpd",
-          "type": "MPD",
-          "key": "fab39519a30687864a28cbfbc7e20c13:1143b221e46ace27848da333f0f4d815",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ffehwfojym/out/v1/3ea2f6ee0cc14c0ca04bfa6c92e58383/cenc.mpd?|drmScheme=clearkey&drmLicense=fab39519a30687864a28cbfbc7e20c13:1143b221e46ace27848da333f0f4d815"
-        },
-        {
-          "name": "PARAMOUNT+ - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zra9ixdkft/out/v1/121cba5861694dfda85bede318fe2d5c/cenc.mpd",
-          "type": "MPD",
-          "key": "07ca2c70eb61552f52d81c66be338bb6:e110adcdee00d26021cf8c2d1768cead",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zra9ixdkft/out/v1/121cba5861694dfda85bede318fe2d5c/cenc.mpd?|drmScheme=clearkey&drmLicense=07ca2c70eb61552f52d81c66be338bb6:e110adcdee00d26021cf8c2d1768cead"
-        },
-        {
-          "name": "FUBO SPORTS - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mpx6sdjzgd/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd",
-          "type": "MPD",
-          "key": "2296ea457bb33a8a3695079864b1a01d:fd44fea7fe8801d09cf516ea650feedf",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mpx6sdjzgd/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd?|drmScheme=clearkey&drmLicense=2296ea457bb33a8a3695079864b1a01d:fd44fea7fe8801d09cf516ea650feedf"
-        },
-        {
-          "name": "Sport CZ - AQ",
-          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-          "type": "MPD",
-          "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-          "formatted_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "name": "PlayZTV Live",
-          "url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/62514\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/62514\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "HD stream ",
-          "url": "https://hdl4.hzzdkj.cn/live/50717287.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://hdl4.hzzdkj.cn/live/50717287.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "Brighton & Hove Albion vs Everton",
-      "time": "🔴 TODAY · 07:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "FUBO SPORTS - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a40z9xbod2/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd",
-          "type": "MPD",
-          "key": "fe2c5f277f82fd7e1d709d967cff0e31:f51c6f367fb2233863051c57417b0e28",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a40z9xbod2/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd?|drmScheme=clearkey&drmLicense=fe2c5f277f82fd7e1d709d967cff0e31:f51c6f367fb2233863051c57417b0e28"
-        },
-        {
-          "name": "Sky Sport Mix - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "type": "MPD",
-          "key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
-        },
-        {
-          "name": "SKY SPORTS PL - AQ",
-          "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https"
-        },
-        {
-          "name": "PlayZTV Live",
-          "url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/62513\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/62513\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "HD STREAM",
-          "url": "https://hdl4.hzzdkj.cn/live/95148614.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://hdl4.hzzdkj.cn/live/95148614.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "Lorient vs LOSC Lille",
-      "time": "🔴 TODAY · 07:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "DAZN SPORTS - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/siot80z6ie/out/v1/499cf806c05e409fb51d4a58c0872e4d/cenc.mpd",
-          "type": "MPD",
-          "key": "04fd714c7749d37d7c5c7f46e8118426:7a566ffd1a5839506f0796c627edbde8",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/siot80z6ie/out/v1/499cf806c05e409fb51d4a58c0872e4d/cenc.mpd?|drmScheme=clearkey&drmLicense=04fd714c7749d37d7c5c7f46e8118426:7a566ffd1a5839506f0796c627edbde8"
-        },
-        {
-          "name": "LIGUE1+ - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
-          "type": "MPD",
-          "key": "7dd0e534ce517ad281bfa15319c3a6ac:1506e8621c17bfec3948abd4272daec2",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=7dd0e534ce517ad281bfa15319c3a6ac:1506e8621c17bfec3948abd4272daec2"
-        },
-        {
-          "name": "beIN SPORTS - AQ",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
-          "type": "MPD",
-          "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe",
-          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
-        },
-        {
-          "name": "beIN SPANISH - AQ",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "type": "MPD",
-          "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
-          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
-        },
-        {
-          "name": "LOW SERVER ",
-          "url": "http://193.47.62.44/hls/K111.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.44/hls/K111.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
-        }
-      ]
-    },
-    {
       "category": "Cricket",
       "title": "ILT T20 vs ILT T20",
       "time": "🔴 TODAY · 08:00 PM",
@@ -1310,13 +972,6 @@
     },
     {
       "category": "Football",
-      "title": "Viking FK vs HamKam",
-      "time": "🔴 TODAY · 09:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
       "title": "Spain U17 vs Italy U17",
       "time": "🔴 TODAY · 09:30 PM",
       "is_today": true,
@@ -1353,24 +1008,54 @@
     },
     {
       "category": "Football",
-      "title": "Lillestrøm SK vs Tromsø IL",
-      "time": "🔴 TODAY · 09:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
       "title": "Stade Rennais vs AS Monaco",
       "time": "🔴 TODAY · 09:45 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mxtws4jbki/out/v1/cf08db31113c4586aa9801117d0e2cc4/cenc.mpd",
+          "type": "MPD",
+          "key": "38db10cb93308d22eefc7b5939236469:7bf1361462245ec6d3d4bd670d660b9a",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mxtws4jbki/out/v1/cf08db31113c4586aa9801117d0e2cc4/cenc.mpd?|drmScheme=clearkey&drmLicense=38db10cb93308d22eefc7b5939236469:7bf1361462245ec6d3d4bd670d660b9a"
+        },
+        {
+          "name": "LIGUE1+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd",
+          "type": "MPD",
+          "key": "7dd0e534ce517ad281bfa15319c3a6ac:1506e8621c17bfec3948abd4272daec2",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd?|drmScheme=clearkey&drmLicense=7dd0e534ce517ad281bfa15319c3a6ac:1506e8621c17bfec3948abd4272daec2"
+        },
+        {
+          "name": "beIN SPORTS - AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "type": "MPD",
+          "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
+        },
+        {
+          "name": "LOW SERVER ",
+          "url": "http://193.47.62.44/hls/LQQQAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.44/hls/LQQQAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
+        }
+      ]
     },
     {
       "category": "Football",
       "title": "TSG Hoffenheim vs FC Bayern München",
       "time": "🔴 TODAY · 10:00 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PlayZTV Live",
+          "url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/62527\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/62527\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -1384,6 +1069,13 @@
           "type": "M3U8",
           "key": null,
           "formatted_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https"
+        },
+        {
+          "name": "PlayZTV Live",
+          "url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/62528\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/62528\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
         }
       ]
     },
