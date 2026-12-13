@@ -1,5 +1,5 @@
 {
-  "last_updated": "13/12/2026, 10:46:25 PM",
+  "last_updated": "13/12/2026, 10:51:15 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 42,
   "matches": [
@@ -469,6 +469,13 @@
       "time": "🔴 TODAY · 02:35 AM",
       "is_today": true,
       "streams": [
+        {
+          "name": "NFL GAMEPASS AQ ",
+          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/sgueyscyve/out/v1/628e44bb0a8444c3b9e0558b9efbaaa7/cenc.mpd",
+          "type": "MPD",
+          "key": "6a9410183f437250888386bad9e50780:3b32c32af7f9a74a41baa13270acfbf0",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/sgueyscyve/out/v1/628e44bb0a8444c3b9e0558b9efbaaa7/cenc.mpd?|drmScheme=clearkey&drmLicense=6a9410183f437250888386bad9e50780:3b32c32af7f9a74a41baa13270acfbf0"
+        },
         {
           "name": "USA TV LIVE ",
           "url": "https://chatgpt.hereisman.net/playlist/62590/load-playlist?|Referer=https://gooz.aapmains.net",
