@@ -1,7 +1,7 @@
 {
-  "last_updated": "13/12/2026, 10:52:06 AM",
+  "last_updated": "13/12/2026, 10:57:08 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 99,
+  "total": 97,
   "matches": [
     {
       "category": "Snooker",
@@ -625,7 +625,15 @@
       "title": "St. Johnstone vs Rangers",
       "time": "🔴 TODAY · 05:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "PREMIER SPORTS - AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "type": "MPD",
+          "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd?|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -639,7 +647,15 @@
       "title": "Crystal Palace vs Manchester City",
       "time": "🔴 TODAY · 05:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SPORTDIGITAL AQ",
+          "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -700,13 +716,6 @@
     },
     {
       "category": "Football",
-      "title": "Göztepe vs Konyaspor",
-      "time": "🔴 TODAY · 06:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
       "title": "Çaykur Rizespor vs Başakşehir FK",
       "time": "🔴 TODAY · 06:30 PM",
       "is_today": true,
@@ -750,17 +759,18 @@
     },
     {
       "category": "Football",
-      "title": "Çaykur Rizespor vs Başakşehir FK",
-      "time": "🔴 TODAY · 06:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
       "title": "FC Groningen vs Feyenoord",
       "time": "🔴 TODAY · 07:00 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SPORTDIGITAL FUSSBALL 2 AQ",
+          "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -774,7 +784,15 @@
       "title": "Birmingham City W.F.C. vs Liverpool FC",
       "time": "🔴 TODAY · 07:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SPORTDIGITAL AQ",
+          "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -809,7 +827,15 @@
       "title": "Inter vs Torino",
       "time": "🔴 TODAY · 07:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "Sport CZ - AQ",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "type": "MPD",
+          "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+          "formatted_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -894,7 +920,15 @@
       "title": "AZ Alkmaar vs NEC Nijmegen",
       "time": "🔴 TODAY · 09:15 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SPORTDIGITAL FUSSBALL 2 AQ",
+          "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8"
+        }
+      ]
     },
     {
       "category": "Football",
