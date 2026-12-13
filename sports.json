@@ -1,5 +1,5 @@
 {
-  "last_updated": "13/12/2026, 08:11:33 PM",
+  "last_updated": "13/12/2026, 08:16:20 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 39,
   "matches": [
@@ -247,7 +247,7 @@
       "is_today": true,
       "streams": [
         {
-          "name": "DAZN SPORTS - AQ",
+          "name": "DAZN Multi Audio",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bugtmfquov/out/v1/9fd7da04ebc74982a8a33bf80775b68a/cenc.mpd",
           "type": "MPD",
           "key": "95c88f171283084c27bcada5cccb462e:eb8dec84db3785ba9c8637603dcd8759",
@@ -266,13 +266,6 @@
           "type": "MPD",
           "key": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281",
           "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd?|drmScheme=clearkey&drmLicense=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281"
-        },
-        {
-          "name": "TSN SPORTS - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "type": "MPD",
-          "key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
         },
         {
           "name": "D Sports ES - AQ",
