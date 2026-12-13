@@ -1,5 +1,5 @@
 {
-  "last_updated": "13/12/2026, 08:36:10 PM",
+  "last_updated": "13/12/2026, 08:41:14 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 39,
   "matches": [
@@ -390,6 +390,13 @@
       "time": "🔴 TODAY · 02:00 AM",
       "is_today": true,
       "streams": [
+        {
+          "name": "PlayZ TV Live",
+          "url": "https://chatgpt.hereisman.net/playlist/62579/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://chatgpt.hereisman.net/playlist/62579/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net"
+        },
         {
           "name": "FAST HD",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
