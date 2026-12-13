@@ -1,5 +1,5 @@
 {
-  "last_updated": "13/12/2026, 03:06:50 PM",
+  "last_updated": "13/12/2026, 03:12:17 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 103,
   "matches": [
@@ -1123,7 +1123,15 @@
       "title": "Deportivo de A Coruña vs Athletic Club",
       "time": "🔴 TODAY · 08:45 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lwwlr1pbtl/out/v1/4b69b5a09ad54339b58e627b65a4959d/cenc.mpd",
+          "type": "MPD",
+          "key": "26ce584e3ceecef8f2e1fe77fe424064:85ef14750df5f8aeeb4af47e160425bb",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lwwlr1pbtl/out/v1/4b69b5a09ad54339b58e627b65a4959d/cenc.mpd?|drmScheme=clearkey&drmLicense=26ce584e3ceecef8f2e1fe77fe424064:85ef14750df5f8aeeb4af47e160425bb"
+        }
+      ]
     },
     {
       "category": "Rugby",
