@@ -1,7 +1,7 @@
 {
-  "last_updated": "13/12/2026, 03:22:02 PM",
+  "last_updated": "13/12/2026, 03:27:13 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 103,
+  "total": 102,
   "matches": [
     {
       "category": "Snooker",
@@ -1202,13 +1202,6 @@
     {
       "category": "Football",
       "title": "Bodø/Glimt vs Sarpsborg 08",
-      "time": "🔴 TODAY · 09:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Sarıyer vs Bursaspor",
       "time": "🔴 TODAY · 09:30 PM",
       "is_today": true,
       "streams": []
