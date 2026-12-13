@@ -1,5 +1,5 @@
 {
-  "last_updated": "13/12/2026, 04:42:07 PM",
+  "last_updated": "13/12/2026, 04:47:27 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 88,
   "matches": [
@@ -786,15 +786,7 @@
       "title": "Union Bordeaux Bègles vs Stormers",
       "time": "🔴 TODAY · 08:45 PM",
       "is_today": true,
-      "streams": [
-        {
-          "name": "PREMIER SPORTS AQ ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "type": "MPD",
-          "key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd?|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
-        }
-      ]
+      "streams": []
     },
     {
       "category": "Football",
