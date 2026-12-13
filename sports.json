@@ -1,5 +1,5 @@
 {
-  "last_updated": "13/12/2026, 10:47:25 AM",
+  "last_updated": "13/12/2026, 10:52:06 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 99,
   "matches": [
@@ -583,6 +583,27 @@
       "time": "🔴 TODAY · 05:00 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "SONYLIV ENG - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797201520~acl=/*~id=08592042499868445764829530773493~hmac=7d1509f0db7fbabf30e2eced8acad805ad8d21c858c2f8c0df5938b897002f65",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797201520~acl=/*~id=08592042499868445764829530773493~hmac=7d1509f0db7fbabf30e2eced8acad805ad8d21c858c2f8c0df5938b897002f65"
+        },
+        {
+          "name": "SONYLIV HIN - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797201520~acl=/*~id=08592042499868445764829530773493~hmac=7d1509f0db7fbabf30e2eced8acad805ad8d21c858c2f8c0df5938b897002f65",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797201520~acl=/*~id=08592042499868445764829530773493~hmac=7d1509f0db7fbabf30e2eced8acad805ad8d21c858c2f8c0df5938b897002f65"
+        },
+        {
+          "name": "SONYLIV BEN - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1312/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797201520~acl=/*~id=08592042499868445764829530773493~hmac=7d1509f0db7fbabf30e2eced8acad805ad8d21c858c2f8c0df5938b897002f65",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1312/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797201520~acl=/*~id=08592042499868445764829530773493~hmac=7d1509f0db7fbabf30e2eced8acad805ad8d21c858c2f8c0df5938b897002f65"
+        },
         {
           "name": "FAST HD",
           "url": "https://live1.quickscoreboardz.com/live/channel27.flv?wsSecret=922425bfc91215c2ffdd27b1f6149e90&wsABSTime=1797192356|referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel27/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
