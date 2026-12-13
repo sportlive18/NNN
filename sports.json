@@ -1,5 +1,5 @@
 {
-  "last_updated": "13/12/2026, 09:52:04 AM",
+  "last_updated": "13/12/2026, 09:57:06 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 102,
   "matches": [
@@ -485,10 +485,17 @@
       "streams": [
         {
           "name": "WILLOW - AQ",
-          "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/ednjgeihx4/out/v1/0d8b57fc7359403694bb1c2d547c8e33/cenc.mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/se2hvexco9/out/v1/05c532d3a7f745c1a9af567ef0021ea9/cenc.mpd",
           "type": "MPD",
-          "key": "02d20c0add3f8dc8abdd08377a79396b:e363556baa45d1c898613bf498cee805",
-          "formatted_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/ednjgeihx4/out/v1/0d8b57fc7359403694bb1c2d547c8e33/cenc.mpd?|drmScheme=clearkey&drmLicense=02d20c0add3f8dc8abdd08377a79396b:e363556baa45d1c898613bf498cee805"
+          "key": "870bf7b72cd31d6999a048e47e24c3a9:2024e0ba79b49c22a435221e735f3020",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/se2hvexco9/out/v1/05c532d3a7f745c1a9af567ef0021ea9/cenc.mpd?|drmScheme=clearkey&drmLicense=870bf7b72cd31d6999a048e47e24c3a9:2024e0ba79b49c22a435221e735f3020"
+        },
+        {
+          "name": "WILLOW S2",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/se2hvexco9/out/v1/05c532d3a7f745c1a9af567ef0021ea9/cenc.mpd",
+          "type": "MPD",
+          "key": "870bf7b72cd31d6999a048e47e24c3a9:2024e0ba79b49c22a435221e735f3020",
+          "formatted_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/se2hvexco9/out/v1/05c532d3a7f745c1a9af567ef0021ea9/cenc.mpd?|drmScheme=clearkey&drmLicense=870bf7b72cd31d6999a048e47e24c3a9:2024e0ba79b49c22a435221e735f3020"
         },
         {
           "name": "TNT SPORTS - AQ",
@@ -538,13 +545,6 @@
           "type": "MPD",
           "key": "d5859726f4804398b37aa6eb9d571a4f:11c43967054ad1765d919f854889912f",
           "formatted_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd?|drmScheme=clearkey&drmLicense=d5859726f4804398b37aa6eb9d571a4f:11c43967054ad1765d919f854889912f"
-        },
-        {
-          "name": "FANCODE [IND]",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4251075_english_hls_caea77925577668_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251075_english_hls_caea77925577668_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
         }
       ]
     },
