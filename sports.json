@@ -1,7 +1,7 @@
 {
-  "last_updated": "13/12/2026, 12:07:35 PM",
+  "last_updated": "13/12/2026, 12:12:38 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 106,
+  "total": 109,
   "matches": [
     {
       "category": "Snooker",
@@ -785,6 +785,21 @@
       "streams": []
     },
     {
+      "category": "Rugby",
+      "title": "Exeter Chiefs vs Connacht Rugby",
+      "time": "🔴 TODAY · 06:30 PM",
+      "is_today": true,
+      "streams": [
+        {
+          "name": "PREMIER SPORTS AQ ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "type": "MPD",
+          "key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd?|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+        }
+      ]
+    },
+    {
       "category": "Football",
       "title": "FC Groningen vs Feyenoord",
       "time": "🔴 TODAY · 07:00 PM",
@@ -927,6 +942,21 @@
       "time": "🔴 TODAY · 08:45 PM",
       "is_today": true,
       "streams": []
+    },
+    {
+      "category": "Rugby",
+      "title": "Union Bordeaux Bègles vs Stormers",
+      "time": "🔴 TODAY · 08:45 PM",
+      "is_today": true,
+      "streams": [
+        {
+          "name": "PREMIER SPORTS AQ ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "type": "MPD",
+          "key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd?|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -1213,6 +1243,21 @@
       "time": "🔴 TODAY · 11:00 PM",
       "is_today": true,
       "streams": []
+    },
+    {
+      "category": "Rugby",
+      "title": "Racing 92 vs Gloucester Rugby",
+      "time": "🔴 TODAY · 11:00 PM",
+      "is_today": true,
+      "streams": [
+        {
+          "name": "PREMIER SPORTS AQ ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "type": "MPD",
+          "key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd?|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+        }
+      ]
     },
     {
       "category": "Football",
