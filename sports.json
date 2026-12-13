@@ -1,7 +1,7 @@
 {
-  "last_updated": "13/12/2026, 01:57:16 PM",
+  "last_updated": "13/12/2026, 02:02:27 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 107,
+  "total": 106,
   "matches": [
     {
       "category": "Snooker",
@@ -753,13 +753,6 @@
       ]
     },
     {
-      "category": "Football",
-      "title": "Göztepe vs Konyaspor",
-      "time": "🔴 TODAY · 06:30 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
       "category": "Rugby",
       "title": "Exeter Chiefs vs Connacht Rugby",
       "time": "🔴 TODAY · 06:30 PM",
@@ -816,6 +809,20 @@
       "time": "🔴 TODAY · 07:30 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "FUBO SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
+          "type": "MPD",
+          "key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd?|drmScheme=clearkey&drmLicense=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
+        },
+        {
+          "name": "MYCO - AQ",
+          "url": "https://ml-pull-rtmp-pk1.myco.io/EPLBONGO5/hls/index.m3u8|referer=https://myco.io/",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://ml-pull-rtmp-pk1.myco.io/EPLBONGO5/hls/index.m3u8|referer=https://myco.io/"
+        },
         {
           "name": "PLAYZ TV LIVE ",
           "url": "https://chatgpt.hereisman.net/playlist/62515/load-playlist-multi?|Referer=https://gooz.aapmains.net",
@@ -948,6 +955,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "PARAMOUNT+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pceyt6e4wl/out/v1/4410aae3e27240b09eec9b04649e36e7/cenc.mpd",
+          "type": "MPD",
+          "key": "ce216f75b7798dab8c4b9d52fd3c63d0:c48f1f62c0c8da39abfb0de649b2f119",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pceyt6e4wl/out/v1/4410aae3e27240b09eec9b04649e36e7/cenc.mpd?|drmScheme=clearkey&drmLicense=ce216f75b7798dab8c4b9d52fd3c63d0:c48f1f62c0c8da39abfb0de649b2f119"
+        },
+        {
           "name": "FAST HD",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel8.flv|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel8/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
           "type": "DIRECT",
@@ -962,6 +976,27 @@
       "time": "🔴 TODAY · 07:30 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ffehwfojym/out/v1/3ea2f6ee0cc14c0ca04bfa6c92e58383/cenc.mpd",
+          "type": "MPD",
+          "key": "fab39519a30687864a28cbfbc7e20c13:1143b221e46ace27848da333f0f4d815",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ffehwfojym/out/v1/3ea2f6ee0cc14c0ca04bfa6c92e58383/cenc.mpd?|drmScheme=clearkey&drmLicense=fab39519a30687864a28cbfbc7e20c13:1143b221e46ace27848da333f0f4d815"
+        },
+        {
+          "name": "PARAMOUNT+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zra9ixdkft/out/v1/121cba5861694dfda85bede318fe2d5c/cenc.mpd",
+          "type": "MPD",
+          "key": "07ca2c70eb61552f52d81c66be338bb6:e110adcdee00d26021cf8c2d1768cead",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zra9ixdkft/out/v1/121cba5861694dfda85bede318fe2d5c/cenc.mpd?|drmScheme=clearkey&drmLicense=07ca2c70eb61552f52d81c66be338bb6:e110adcdee00d26021cf8c2d1768cead"
+        },
+        {
+          "name": "FUBO SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mpx6sdjzgd/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd",
+          "type": "MPD",
+          "key": "2296ea457bb33a8a3695079864b1a01d:fd44fea7fe8801d09cf516ea650feedf",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mpx6sdjzgd/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd?|drmScheme=clearkey&drmLicense=2296ea457bb33a8a3695079864b1a01d:fd44fea7fe8801d09cf516ea650feedf"
+        },
         {
           "name": "Sport CZ - AQ",
           "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
@@ -991,6 +1026,13 @@
       "time": "🔴 TODAY · 07:30 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "FUBO SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a40z9xbod2/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd",
+          "type": "MPD",
+          "key": "fe2c5f277f82fd7e1d709d967cff0e31:f51c6f367fb2233863051c57417b0e28",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a40z9xbod2/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd?|drmScheme=clearkey&drmLicense=fe2c5f277f82fd7e1d709d967cff0e31:f51c6f367fb2233863051c57417b0e28"
+        },
         {
           "name": "Sky Sport Mix - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
@@ -1026,14 +1068,30 @@
       "title": "Lorient vs LOSC Lille",
       "time": "🔴 TODAY · 07:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/siot80z6ie/out/v1/499cf806c05e409fb51d4a58c0872e4d/cenc.mpd",
+          "type": "MPD",
+          "key": "04fd714c7749d37d7c5c7f46e8118426:7a566ffd1a5839506f0796c627edbde8",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/siot80z6ie/out/v1/499cf806c05e409fb51d4a58c0872e4d/cenc.mpd?|drmScheme=clearkey&drmLicense=04fd714c7749d37d7c5c7f46e8118426:7a566ffd1a5839506f0796c627edbde8"
+        }
+      ]
     },
     {
       "category": "Football",
       "title": "1. FSV Mainz 05 vs SC Freiburg",
       "time": "🔴 TODAY · 08:00 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qhbrwxn9qi/out/v1/4b8326cfa1a548099972363efddeb65a/cenc.mpd",
+          "type": "MPD",
+          "key": "48654a95c803306a89311c6dc564f32b:db07d08f25524f945e4d93bea192568a",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qhbrwxn9qi/out/v1/4b8326cfa1a548099972363efddeb65a/cenc.mpd?|drmScheme=clearkey&drmLicense=48654a95c803306a89311c6dc564f32b:db07d08f25524f945e4d93bea192568a"
+        }
+      ]
     },
     {
       "category": "Football",
