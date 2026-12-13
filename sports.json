@@ -1,7 +1,7 @@
 {
-  "last_updated": "13/12/2026, 10:57:08 AM",
+  "last_updated": "13/12/2026, 11:02:50 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 97,
+  "total": 106,
   "matches": [
     {
       "category": "Snooker",
@@ -1134,7 +1134,15 @@
       "title": "Parma vs Fiorentina",
       "time": "🔴 TODAY · 10:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "Sport CZ - AQ",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "type": "MPD",
+          "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+          "formatted_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -1250,6 +1258,13 @@
       "streams": []
     },
     {
+      "category": "Hockey",
+      "title": "Carolina Hurricanes vs Boston Bruins",
+      "time": "🔴 TODAY · 11:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
       "category": "Football",
       "title": "SV Werder Bremen vs Bayer 04 Leverkusen",
       "time": "14/12/2026 · 12:00 AM",
@@ -1329,6 +1344,13 @@
       "streams": []
     },
     {
+      "category": "Basketball",
+      "title": "Brooklyn Nets vs Boston Celtics",
+      "time": "14/12/2026 · 01:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
       "category": "Football",
       "title": "FC Porto vs CF Estrela Amadora",
       "time": "14/12/2026 · 02:00 AM",
@@ -1338,6 +1360,13 @@
     {
       "category": "Football",
       "title": "USA vs Jamaica",
+      "time": "14/12/2026 · 02:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Oklahoma City Thunder vs Toronto Raptors",
       "time": "14/12/2026 · 02:00 AM",
       "is_today": false,
       "streams": []
@@ -1364,9 +1393,51 @@
       "streams": []
     },
     {
+      "category": "Basketball",
+      "title": "Indiana Pacers vs Detroit Pistons",
+      "time": "14/12/2026 · 03:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Chicago Bulls vs Houston Rockets",
+      "time": "14/12/2026 · 04:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "San Antonio Spurs vs Los Angeles Clippers",
+      "time": "14/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "Toronto Maple Leafs vs Anaheim Ducks",
+      "time": "14/12/2026 · 05:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "St. Louis Blues vs Tampa Bay Lightning",
+      "time": "14/12/2026 · 06:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
       "category": "American Football",
       "title": "Green Bay Packers vs Buffalo Bills",
       "time": "14/12/2026 · 06:50 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Sacramento Kings vs New Orleans Pelicans",
+      "time": "14/12/2026 · 07:30 AM",
       "is_today": false,
       "streams": []
     },
