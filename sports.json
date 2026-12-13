@@ -1,5 +1,5 @@
 {
-  "last_updated": "13/12/2026, 06:07:14 PM",
+  "last_updated": "13/12/2026, 06:11:52 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 72,
   "matches": [
@@ -930,6 +930,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "NFL GAMEPASS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/evjbfmabv0/out/v1/fe468908009e421a954445939ecaf241/cenc.mpd",
+          "type": "MPD",
+          "key": "9cd6f6e2e8e5dc5b973e2951baab1856:096e8bb0a85b3f26d84e7cf1d13ddd54",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/evjbfmabv0/out/v1/fe468908009e421a954445939ecaf241/cenc.mpd?|drmScheme=clearkey&drmLicense=9cd6f6e2e8e5dc5b973e2951baab1856:096e8bb0a85b3f26d84e7cf1d13ddd54"
+        },
+        {
           "name": "PlayZ TV Live",
           "url": "https://chatgpt.hereisman.net/playlist/62520/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
           "type": "DIRECT",
@@ -952,6 +959,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "NFL GAMEPASS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xg7yxljp9g/out/v1/862a94703f554493a62f62b1fef7fe47/cenc.mpd",
+          "type": "MPD",
+          "key": "7ad8a35ea08517a8a89f9b604fa03c2f:cc37649bfc0be232aca299ab63f39858",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xg7yxljp9g/out/v1/862a94703f554493a62f62b1fef7fe47/cenc.mpd?|drmScheme=clearkey&drmLicense=7ad8a35ea08517a8a89f9b604fa03c2f:cc37649bfc0be232aca299ab63f39858"
+        },
+        {
           "name": "PlayZ TV Live",
           "url": "https://chatgpt.hereisman.net/playlist/62556/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
           "type": "DIRECT",
@@ -973,6 +987,13 @@
       "time": "🔴 TODAY · 11:30 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "NFL GAMEPASS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kdnn4mxg08/out/v1/0f077a04d28e4fdbb59d63f52f605cfe/cenc.mpd",
+          "type": "MPD",
+          "key": "06aee5c80d7dfdadcdf94a559e1f056b:bbffc77f3c6392a750a71826aaa4f848",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kdnn4mxg08/out/v1/0f077a04d28e4fdbb59d63f52f605cfe/cenc.mpd?|drmScheme=clearkey&drmLicense=06aee5c80d7dfdadcdf94a559e1f056b:bbffc77f3c6392a750a71826aaa4f848"
+        },
         {
           "name": "Sky Top Event- AQ",
           "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
@@ -1003,6 +1024,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "NFL GAMEPASS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/irwuzfonkl/out/v1/34f60e5e27a74a06a59f9b57d4709b65/cenc.mpd",
+          "type": "MPD",
+          "key": "12973630be977ee06e14daecbe16fb60:07284f7db0e8c9dd5372ee15639cda84",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/irwuzfonkl/out/v1/34f60e5e27a74a06a59f9b57d4709b65/cenc.mpd?|drmScheme=clearkey&drmLicense=12973630be977ee06e14daecbe16fb60:07284f7db0e8c9dd5372ee15639cda84"
+        },
+        {
           "name": "PlayZ TV Live",
           "url": "https://chatgpt.hereisman.net/playlist/62553/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
           "type": "DIRECT",
@@ -1024,6 +1052,13 @@
       "time": "🔴 TODAY · 11:30 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "NFL GAMEPASS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xlquwnae3l/out/v1/db1ee9d7937042fdb8567a885eb6f19b/cenc.mpd",
+          "type": "MPD",
+          "key": "a7f67e9922b892e924d8aa7789c1f767:251092171f2f520f482507ace48c86f8",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xlquwnae3l/out/v1/db1ee9d7937042fdb8567a885eb6f19b/cenc.mpd?|drmScheme=clearkey&drmLicense=a7f67e9922b892e924d8aa7789c1f767:251092171f2f520f482507ace48c86f8"
+        },
         {
           "name": "PLAYZ TV Live",
           "url": "https://chatgpt.hereisman.net/playlist/62557/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
@@ -1047,6 +1082,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "NFL GAMEPASS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mffq23gaiq/out/v1/a0372529fac14a418d305ef2dea4bf1c/cenc.mpd",
+          "type": "MPD",
+          "key": "9766670a09ef7ea03da0a29d39179d1b:7ca0ca197f319ef0e8db5e8cdfec6ef9",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mffq23gaiq/out/v1/a0372529fac14a418d305ef2dea4bf1c/cenc.mpd?|drmScheme=clearkey&drmLicense=9766670a09ef7ea03da0a29d39179d1b:7ca0ca197f319ef0e8db5e8cdfec6ef9"
+        },
+        {
           "name": "PlayZ TV Live",
           "url": "https://chatgpt.hereisman.net/playlist/62558/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
           "type": "DIRECT",
@@ -1061,6 +1103,13 @@
       "time": "🔴 TODAY · 11:30 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "NFL GAMEPASS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/o7vnlbribv/out/v1/cb3a85fc3e0244f9b87f2f392d141322/cenc.mpd",
+          "type": "MPD",
+          "key": "e73a91a3d28b474b8cc399c1b8abb051:31878b564db1ff42be902cdbc37f7b82",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/o7vnlbribv/out/v1/cb3a85fc3e0244f9b87f2f392d141322/cenc.mpd?|drmScheme=clearkey&drmLicense=e73a91a3d28b474b8cc399c1b8abb051:31878b564db1ff42be902cdbc37f7b82"
+        },
         {
           "name": "PlayZ TV Live",
           "url": "https://chatgpt.hereisman.net/playlist/62559/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
@@ -1083,6 +1132,13 @@
       "time": "🔴 TODAY · 11:30 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "NFL GAMEPASS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qeu1maqhqq/out/v1/ece8595f289442db8853278e5dca37b3/cenc.mpd",
+          "type": "MPD",
+          "key": "1a429b2f69872102ccd2ac67b9fa8330:38d31476ec7bea97ac6819a704a77ac1",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qeu1maqhqq/out/v1/ece8595f289442db8853278e5dca37b3/cenc.mpd?|drmScheme=clearkey&drmLicense=1a429b2f69872102ccd2ac67b9fa8330:38d31476ec7bea97ac6819a704a77ac1"
+        },
         {
           "name": "TSN SPORTS - AQ",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
@@ -1112,6 +1168,13 @@
       "time": "🔴 TODAY · 11:30 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "NFL GAMEPASS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xnco1m7h3u/out/v1/3216e1031303482e80d943875d83e46d/cenc.mpd",
+          "type": "MPD",
+          "key": "99b508809eb455349780d418515e0c2c:48b4a10abd7137815f108597d6b39514",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xnco1m7h3u/out/v1/3216e1031303482e80d943875d83e46d/cenc.mpd?|drmScheme=clearkey&drmLicense=99b508809eb455349780d418515e0c2c:48b4a10abd7137815f108597d6b39514"
+        },
         {
           "name": "PlayZ TV Live",
           "url": "https://chatgpt.hereisman.net/playlist/62555/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
