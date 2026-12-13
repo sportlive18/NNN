@@ -1,5 +1,5 @@
 {
-  "last_updated": "13/12/2026, 12:37:48 PM",
+  "last_updated": "13/12/2026, 12:42:18 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 109,
   "matches": [
@@ -219,56 +219,6 @@
       ]
     },
     {
-      "category": "Cricket",
-      "title": "Indonesia  vs Thailand",
-      "time": "🔴 TODAY · 10:30 AM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "WILLOW - AQ",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd",
-          "type": "MPD",
-          "key": "91dc514239d76de65f22329317fe8107:c162eb55b9beded4b20f2e4a106dc3c6",
-          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd?|drmScheme=clearkey&drmLicense=91dc514239d76de65f22329317fe8107:c162eb55b9beded4b20f2e4a106dc3c6"
-        },
-        {
-          "name": "STARZPLAY - AQ",
-          "url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
-          "type": "MPD",
-          "key": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
-          "formatted_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd?|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
-        },
-        {
-          "name": "SONYLIV ENG - AQ",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797181532~acl=/*~id=23748445279041799285471686401112~hmac=78b50b1d8095dc528c9b6e313c6c7d3291aeafb57fa734ec4980be82c7948db0",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797181532~acl=/*~id=23748445279041799285471686401112~hmac=78b50b1d8095dc528c9b6e313c6c7d3291aeafb57fa734ec4980be82c7948db0"
-        },
-        {
-          "name": "WILLOW- ALT",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd",
-          "type": "MPD",
-          "key": "91dc514239d76de65f22329317fe8107:c162eb55b9beded4b20f2e4a106dc3c6",
-          "formatted_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd?|drmScheme=clearkey&drmLicense=91dc514239d76de65f22329317fe8107:c162eb55b9beded4b20f2e4a106dc3c6"
-        },
-        {
-          "name": "TEN CRICKET HD",
-          "url": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8"
-        },
-        {
-          "name": "T SPORTS HD",
-          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://103.209.196.22:84/feed1001/index.m3u8"
-        }
-      ]
-    },
-    {
       "category": "Football",
       "title": "Western Sydney Wanderers vs Wellington Phoenix",
       "time": "🔴 TODAY · 01:30 PM",
@@ -351,63 +301,6 @@
           "type": "M3U8",
           "key": null,
           "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251161_english_hls_fdc063b21b37783_1ta-di_h264/index.m3u8"
-        }
-      ]
-    },
-    {
-      "category": "Cricket",
-      "title": "India Women vs Pakistan Women",
-      "time": "🔴 TODAY · 02:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "WILLOW - AQ",
-          "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/m152en5mpx/out/v1/10556e939aa44e1281387d7fded9c877/cenc.mpd",
-          "type": "MPD",
-          "key": "deb1d71ed614d261758c847d0a65b560:6a691f10560a67abf8bd96f0a9ec6d15",
-          "formatted_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/m152en5mpx/out/v1/10556e939aa44e1281387d7fded9c877/cenc.mpd?|drmScheme=clearkey&drmLicense=deb1d71ed614d261758c847d0a65b560:6a691f10560a67abf8bd96f0a9ec6d15"
-        },
-        {
-          "name": "SONYLIV PPV AQ ",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/onlldtssvf/out/v1/007edd7e30984336b8eb8419125d801e/cenc.mpd|User-agent=Mozilla/5.0 (Linux; Android 16; CPH2631 Build/BP2A.250605.015; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/157.0.8103.50 Mobile Safari/537.36",
-          "type": "MPD",
-          "key": "861286bc02bb85935fb0d96ff59ac390:bfa3c890f897256a5890ce7ed8445e1f",
-          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/onlldtssvf/out/v1/007edd7e30984336b8eb8419125d801e/cenc.mpd|User-agent=Mozilla/5.0 (Linux; Android 16; CPH2631 Build/BP2A.250605.015; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/157.0.8103.50 Mobile Safari/537.36?|drmScheme=clearkey&drmLicense=861286bc02bb85935fb0d96ff59ac390:bfa3c890f897256a5890ce7ed8445e1f"
-        },
-        {
-          "name": "SONYLIV ENG - AQ",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797193617~acl=/*~id=97629229172593732273909191453842~hmac=63214a882a6642f4d470e0fcc0162610bda8e2e01015fdf98abafa0cb9d88148",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797193617~acl=/*~id=97629229172593732273909191453842~hmac=63214a882a6642f4d470e0fcc0162610bda8e2e01015fdf98abafa0cb9d88148"
-        },
-        {
-          "name": "STARZPLAY - AQ",
-          "url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
-          "type": "MPD",
-          "key": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
-          "formatted_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd?|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
-        },
-        {
-          "name": "WILLOW- ALT",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vnejacyhu2/out/v1/e223c14e22c948368031143a8232f0b9/cenc.mpd",
-          "type": "MPD",
-          "key": "b1ce622f57aa08981a0f5af227038bb2:424a5f0cfa1876d9304f7fce6751b469",
-          "formatted_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vnejacyhu2/out/v1/e223c14e22c948368031143a8232f0b9/cenc.mpd?|drmScheme=clearkey&drmLicense=b1ce622f57aa08981a0f5af227038bb2:424a5f0cfa1876d9304f7fce6751b469"
-        },
-        {
-          "name": "TEN CRICKET HD",
-          "url": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8"
-        },
-        {
-          "name": "T SPORTS HD",
-          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://103.209.196.22:84/feed1001/index.m3u8"
         }
       ]
     },
@@ -1565,6 +1458,113 @@
       "time": "14/12/2026 · 07:35 AM",
       "is_today": false,
       "streams": []
+    },
+    {
+      "category": "Cricket",
+      "title": "Sri Lanka W vs UAE",
+      "time": "14/12/2026 · 10:30 AM",
+      "is_today": false,
+      "streams": [
+        {
+          "name": "WILLOW - AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd",
+          "type": "MPD",
+          "key": "91dc514239d76de65f22329317fe8107:c162eb55b9beded4b20f2e4a106dc3c6",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd?|drmScheme=clearkey&drmLicense=91dc514239d76de65f22329317fe8107:c162eb55b9beded4b20f2e4a106dc3c6"
+        },
+        {
+          "name": "STARZPLAY - AQ",
+          "url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
+          "type": "MPD",
+          "key": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
+          "formatted_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd?|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
+        },
+        {
+          "name": "SONYLIV ENG - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797181532~acl=/*~id=23748445279041799285471686401112~hmac=78b50b1d8095dc528c9b6e313c6c7d3291aeafb57fa734ec4980be82c7948db0",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797181532~acl=/*~id=23748445279041799285471686401112~hmac=78b50b1d8095dc528c9b6e313c6c7d3291aeafb57fa734ec4980be82c7948db0"
+        },
+        {
+          "name": "WILLOW- ALT",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd",
+          "type": "MPD",
+          "key": "91dc514239d76de65f22329317fe8107:c162eb55b9beded4b20f2e4a106dc3c6",
+          "formatted_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd?|drmScheme=clearkey&drmLicense=91dc514239d76de65f22329317fe8107:c162eb55b9beded4b20f2e4a106dc3c6"
+        },
+        {
+          "name": "TEN CRICKET HD",
+          "url": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8"
+        },
+        {
+          "name": "T SPORTS HD",
+          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://103.209.196.22:84/feed1001/index.m3u8"
+        }
+      ]
+    },
+    {
+      "category": "Cricket",
+      "title": "Bangladesh W vs Nepal w",
+      "time": "14/12/2026 · 02:30 PM",
+      "is_today": false,
+      "streams": [
+        {
+          "name": "WILLOW - AQ",
+          "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/m152en5mpx/out/v1/10556e939aa44e1281387d7fded9c877/cenc.mpd",
+          "type": "MPD",
+          "key": "deb1d71ed614d261758c847d0a65b560:6a691f10560a67abf8bd96f0a9ec6d15",
+          "formatted_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/m152en5mpx/out/v1/10556e939aa44e1281387d7fded9c877/cenc.mpd?|drmScheme=clearkey&drmLicense=deb1d71ed614d261758c847d0a65b560:6a691f10560a67abf8bd96f0a9ec6d15"
+        },
+        {
+          "name": "SONYLIV PPV AQ ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/onlldtssvf/out/v1/007edd7e30984336b8eb8419125d801e/cenc.mpd|User-agent=Mozilla/5.0 (Linux; Android 16; CPH2631 Build/BP2A.250605.015; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/157.0.8103.50 Mobile Safari/537.36",
+          "type": "MPD",
+          "key": "861286bc02bb85935fb0d96ff59ac390:bfa3c890f897256a5890ce7ed8445e1f",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/onlldtssvf/out/v1/007edd7e30984336b8eb8419125d801e/cenc.mpd|User-agent=Mozilla/5.0 (Linux; Android 16; CPH2631 Build/BP2A.250605.015; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/157.0.8103.50 Mobile Safari/537.36?|drmScheme=clearkey&drmLicense=861286bc02bb85935fb0d96ff59ac390:bfa3c890f897256a5890ce7ed8445e1f"
+        },
+        {
+          "name": "SONYLIV ENG - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797193617~acl=/*~id=97629229172593732273909191453842~hmac=63214a882a6642f4d470e0fcc0162610bda8e2e01015fdf98abafa0cb9d88148",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797193617~acl=/*~id=97629229172593732273909191453842~hmac=63214a882a6642f4d470e0fcc0162610bda8e2e01015fdf98abafa0cb9d88148"
+        },
+        {
+          "name": "STARZPLAY - AQ",
+          "url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
+          "type": "MPD",
+          "key": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
+          "formatted_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd?|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
+        },
+        {
+          "name": "WILLOW- ALT",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vnejacyhu2/out/v1/e223c14e22c948368031143a8232f0b9/cenc.mpd",
+          "type": "MPD",
+          "key": "b1ce622f57aa08981a0f5af227038bb2:424a5f0cfa1876d9304f7fce6751b469",
+          "formatted_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vnejacyhu2/out/v1/e223c14e22c948368031143a8232f0b9/cenc.mpd?|drmScheme=clearkey&drmLicense=b1ce622f57aa08981a0f5af227038bb2:424a5f0cfa1876d9304f7fce6751b469"
+        },
+        {
+          "name": "TEN CRICKET HD",
+          "url": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8"
+        },
+        {
+          "name": "T SPORTS HD",
+          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://103.209.196.22:84/feed1001/index.m3u8"
+        }
+      ]
     },
     {
       "category": "Wwe",
