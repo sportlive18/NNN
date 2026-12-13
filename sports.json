@@ -1,5 +1,5 @@
 {
-  "last_updated": "13/12/2026, 01:12:15 PM",
+  "last_updated": "13/12/2026, 01:17:45 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 109,
   "matches": [
@@ -802,14 +802,37 @@
       "title": "Churchill Brothers SC vs FC Goa",
       "time": "🔴 TODAY · 07:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SONYLIV ENG - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797210611~acl=/*~id=41984327643772753219654093270801~hmac=569cc1900676a00aa39e5249aad911044f27a29c9c74cb1bb0a34a8f4eab91b0",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797210611~acl=/*~id=41984327643772753219654093270801~hmac=569cc1900676a00aa39e5249aad911044f27a29c9c74cb1bb0a34a8f4eab91b0"
+        },
+        {
+          "name": "SONYLIV HIN - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797210611~acl=/*~id=41984327643772753219654093270801~hmac=569cc1900676a00aa39e5249aad911044f27a29c9c74cb1bb0a34a8f4eab91b0",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797210611~acl=/*~id=41984327643772753219654093270801~hmac=569cc1900676a00aa39e5249aad911044f27a29c9c74cb1bb0a34a8f4eab91b0"
+        }
+      ]
     },
     {
       "category": "Football",
       "title": "Lincoln City vs Norwich City",
       "time": "🔴 TODAY · 07:30 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "FAST HD",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel8.flv|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel8/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel8.flv|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel8/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -817,6 +840,13 @@
       "time": "🔴 TODAY · 07:30 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "PlayZTV Live",
+          "url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/62514\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/62514\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
         {
           "name": "Sport CZ - AQ",
           "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
