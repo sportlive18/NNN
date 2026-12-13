@@ -1,5 +1,5 @@
 {
-  "last_updated": "13/12/2026, 11:07:13 AM",
+  "last_updated": "13/12/2026, 11:12:36 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 106,
   "matches": [
@@ -229,28 +229,6 @@
           "type": "M3U8",
           "key": null,
           "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251262_english_hls_65c9f9cf6118195_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
-        }
-      ]
-    },
-    {
-      "category": "Cricket",
-      "title": "United Arab Emirates vs Italy",
-      "time": "🔴 TODAY · 08:45 AM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "PlayZ TV Live",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797175848~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=1cf6a974705ad416968b2b58f4e1e006424f4f405d6d2d3109d2133cc524a501/manifest.mpd?vcfilter=12776533-11ea-4b30-a433-6f7aef816105|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
-          "type": "MPD",
-          "key": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
-          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797175848~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=1cf6a974705ad416968b2b58f4e1e006424f4f405d6d2d3109d2133cc524a501/manifest.mpd?vcfilter=12776533-11ea-4b30-a433-6f7aef816105|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
-        },
-        {
-          "name": "FANCODE [IND]",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4251189_english_hls_46393ef5dc78778_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251189_english_hls_46393ef5dc78778_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
         }
       ]
     },
@@ -1402,6 +1380,13 @@
     {
       "category": "Basketball",
       "title": "Chicago Bulls vs Houston Rockets",
+      "time": "14/12/2026 · 04:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Hockey",
+      "title": "New York Rangers vs Columbus Blue Jackets",
       "time": "14/12/2026 · 04:30 AM",
       "is_today": false,
       "streams": []
