@@ -1,5 +1,5 @@
 {
-  "last_updated": "13/12/2026, 03:12:17 PM",
+  "last_updated": "13/12/2026, 03:17:06 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 103,
   "matches": [
@@ -1116,7 +1116,15 @@
       "title": "Granada vs Girona FC",
       "time": "🔴 TODAY · 08:45 PM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": ".....",
+          "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "type": "MPD",
+          "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
+          "formatted_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd?|drmScheme=clearkey&drmLicense=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
+        }
+      ]
     },
     {
       "category": "Football",
@@ -1130,6 +1138,13 @@
           "type": "MPD",
           "key": "26ce584e3ceecef8f2e1fe77fe424064:85ef14750df5f8aeeb4af47e160425bb",
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lwwlr1pbtl/out/v1/4b69b5a09ad54339b58e627b65a4959d/cenc.mpd?|drmScheme=clearkey&drmLicense=26ce584e3ceecef8f2e1fe77fe424064:85ef14750df5f8aeeb4af47e160425bb"
+        },
+        {
+          "name": "ESPN DEPORTES HD",
+          "url": "https://chatgpt.hereisman.net/playlist/62524/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https://chatgpt.hereisman.net/playlist/62524/load-playlist-multi?|Referer=https://gooz.aapmains.net"
         }
       ]
     },
