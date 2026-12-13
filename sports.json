@@ -1,5 +1,5 @@
 {
-  "last_updated": "13/12/2026, 07:11:58 AM",
+  "last_updated": "13/12/2026, 07:17:34 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 103,
   "matches": [
@@ -340,10 +340,10 @@
       "streams": [
         {
           "name": "PlayZ TV Live",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797159654~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=a74bc610fc6a7a8e12e8f7153cbb576a25b769dba58872a6f41c4b0bf8aaf952/manifest.mpd?vcfilter=649469e0-eb65-4601-9b43-5ec923b610e4|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797174327~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=a103438d8169918374603a5593b4946d27c08c0139865a5a78fa2bf23d4995b3/manifest.mpd?vcfilter=4952a1d6-05cd-4e45-86c6-178f562744e6|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
           "type": "MPD",
           "key": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
-          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797159654~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=a74bc610fc6a7a8e12e8f7153cbb576a25b769dba58872a6f41c4b0bf8aaf952/manifest.mpd?vcfilter=649469e0-eb65-4601-9b43-5ec923b610e4|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
+          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797174327~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=a103438d8169918374603a5593b4946d27c08c0139865a5a78fa2bf23d4995b3/manifest.mpd?vcfilter=4952a1d6-05cd-4e45-86c6-178f562744e6|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
         },
         {
           "name": "FANCODE [IND]",
