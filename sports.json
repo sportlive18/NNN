@@ -1,7 +1,7 @@
 {
-  "last_updated": "13/12/2026, 10:51:15 PM",
+  "last_updated": "13/12/2026, 10:56:25 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 42,
+  "total": 43,
   "matches": [
     {
       "category": "Football",
@@ -729,6 +729,13 @@
           "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd?|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
         },
         {
+          "name": "FOX DEPORTES S2 AQ ",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f1gyvtth01/out/v1/646922421f4a438abb242471b59ae929/cenc.mpd",
+          "type": "MPD",
+          "key": "c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f1gyvtth01/out/v1/646922421f4a438abb242471b59ae929/cenc.mpd?|drmScheme=clearkey&drmLicense=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb"
+        },
+        {
           "name": "FAST HD",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel13.flv|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
           "type": "DIRECT",
@@ -933,6 +940,28 @@
           "type": "MPD",
           "key": "d5859726f4804398b37aa6eb9d571a4f:11c43967054ad1765d919f854889912f",
           "formatted_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd?|drmScheme=clearkey&drmLicense=d5859726f4804398b37aa6eb9d571a4f:11c43967054ad1765d919f854889912f"
+        }
+      ]
+    },
+    {
+      "category": "Football",
+      "title": "Gaziantep FK vs Beşiktaş JK",
+      "time": "🔴 TODAY · 10:30 PM",
+      "is_today": true,
+      "streams": [
+        {
+          "name": "BEIN SPORTS EN AQ ",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/jag9aprhl1/out/v1/4728f4ca0eea4370a93e6eec5e507032/cenc.mpd",
+          "type": "MPD",
+          "key": "82192fe015584150e99f67cf605dfca3:e82e6d8608d26a612b7e0ae3e4d838a9",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/jag9aprhl1/out/v1/4728f4ca0eea4370a93e6eec5e507032/cenc.mpd?|drmScheme=clearkey&drmLicense=82192fe015584150e99f67cf605dfca3:e82e6d8608d26a612b7e0ae3e4d838a9"
+        },
+        {
+          "name": "BEIN SPORTS ES AQ ",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jgpmchud1x/out/v1/c3c9d258905845a9b2cf5d432cb13b3a/cenc.mpd",
+          "type": "MPD",
+          "key": "96618e4a6be297c3b5bbcdeec366eca8:530cef5663b61a6c106ce5b45dfe95c8",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jgpmchud1x/out/v1/c3c9d258905845a9b2cf5d432cb13b3a/cenc.mpd?|drmScheme=clearkey&drmLicense=96618e4a6be297c3b5bbcdeec366eca8:530cef5663b61a6c106ce5b45dfe95c8"
         }
       ]
     },
