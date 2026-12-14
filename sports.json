@@ -1,5 +1,5 @@
 {
-  "last_updated": "14/12/2026, 07:56:58 PM",
+  "last_updated": "14/12/2026, 08:02:02 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 75,
   "matches": [
@@ -117,6 +117,13 @@
       "time": "🔴 TODAY · 01:00 AM",
       "is_today": true,
       "streams": [
+        {
+          "name": "DAZN AQ ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nd1fee2y2g/out/v1/1b15df605da5404192362d571b3b63c2/cenc.mpd",
+          "type": "MPD",
+          "key": "ea58d81cbef81531b149e14b88d6edbc:8618f1979fb46d4a78b250a81da3e3ec",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nd1fee2y2g/out/v1/1b15df605da5404192362d571b3b63c2/cenc.mpd?|drmScheme=clearkey&drmLicense=ea58d81cbef81531b149e14b88d6edbc:8618f1979fb46d4a78b250a81da3e3ec"
+        },
         {
           "name": "PlayZ TV LIVE",
           "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
@@ -246,11 +253,11 @@
       "is_today": true,
       "streams": [
         {
-          "name": "Sky Top Event- AQ",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "name": "FUBO SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
           "type": "MPD",
-          "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+          "key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd?|drmScheme=clearkey&drmLicense=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
         },
         {
           "name": "SKY SPORTS PL DE AQ ",
@@ -279,6 +286,27 @@
           "type": "M3U8",
           "key": null,
           "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8"
+        },
+        {
+          "name": "USA NETWORK HD ",
+          "url": "https://chatgpt.hereisman.net/playlist/62628/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https://chatgpt.hereisman.net/playlist/62628/load-playlist-multi?|Referer=https://gooz.aapmains.net"
+        },
+        {
+          "name": "HD SERVER ",
+          "url": "https://hdl4.hzzdkj.cn/live/54462271.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://hdl4.hzzdkj.cn/live/54462271.m3u8"
+        },
+        {
+          "name": "LOW SERVER ",
+          "url": "http://193.47.62.44/hls/VTTT.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.44/hls/VTTT.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
         }
       ]
     },
@@ -288,6 +316,13 @@
       "time": "🔴 TODAY · 01:30 AM",
       "is_today": true,
       "streams": [
+        {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/byyqyqnkya/out/v1/f9c3724fdc27439f8900e23847d36237/cenc.mpd",
+          "type": "MPD",
+          "key": "5c6f028f926042c7e2b1bf941617a77f:f0c9ba7e229545e8faf12eb2152f5a67",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/byyqyqnkya/out/v1/f9c3724fdc27439f8900e23847d36237/cenc.mpd?|drmScheme=clearkey&drmLicense=5c6f028f926042c7e2b1bf941617a77f:f0c9ba7e229545e8faf12eb2152f5a67"
+        },
         {
           "name": "beIN SPORTS - AQ",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
@@ -301,6 +336,13 @@
           "type": "MPD",
           "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
           "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd?|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+        },
+        {
+          "name": "FANCODE - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "type": "MPD",
+          "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
         },
         {
           "name": "D Sports ES - AQ",
@@ -329,6 +371,27 @@
           "type": "MPD",
           "key": "{\"keys\":[{\"k\":\"-QcRqskbUYXe9iClGV7nXw\",\"kid\":\"K9DrPijBNuyrI9vBW9uHQQ\",\"kty\":\"oct\"}],\"type\":\"temporary\"}",
           "formatted_url": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247720_english_845220/ad-drm-h264/master.mpd?|drmScheme=clearkey&drmLicense={\"keys\":[{\"k\":\"-QcRqskbUYXe9iClGV7nXw\",\"kid\":\"K9DrPijBNuyrI9vBW9uHQQ\",\"kty\":\"oct\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "ESPN DEPORTES HD ",
+          "url": "https://chatgpt.hereisman.net/playlist/62626/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https://chatgpt.hereisman.net/playlist/62626/load-playlist-multi?|Referer=https://gooz.aapmains.net"
+        },
+        {
+          "name": "HD SERVER ",
+          "url": "https://hdl4.hzzdkj.cn/live/89148898.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://hdl4.hzzdkj.cn/live/89148898.m3u8"
+        },
+        {
+          "name": "LOW SERVER ",
+          "url": "http://193.47.62.59/hls/ycccaaaaqqq.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.59/hls/ycccaaaaqqq.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
         }
       ]
     },
