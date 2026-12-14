@@ -1,7 +1,7 @@
 {
-  "last_updated": "14/12/2026, 09:17:03 AM",
+  "last_updated": "14/12/2026, 09:21:54 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 79,
+  "total": 78,
   "matches": [
     {
       "category": "Darts",
@@ -135,28 +135,6 @@
     },
     {
       "category": "Cricket",
-      "title": "Jersey vs Namibia",
-      "time": "🔴 TODAY · 08:45 AM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "PlayZ TV Live",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797258930~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=9706597f6628ed3f0591eefc79eb6c4aa56689838987aebb17aa2645be9e4c4e/manifest.mpd?vcfilter=cbaa940b-6bfb-465d-b9e2-47c85dd54a89|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
-          "type": "MPD",
-          "key": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
-          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797258930~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=9706597f6628ed3f0591eefc79eb6c4aa56689838987aebb17aa2645be9e4c4e/manifest.mpd?vcfilter=cbaa940b-6bfb-465d-b9e2-47c85dd54a89|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
-        },
-        {
-          "name": "FANCODE [IND]",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4251190_english_hls_56fdf5ad2663639_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251190_english_hls_56fdf5ad2663639_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
-        }
-      ]
-    },
-    {
-      "category": "Cricket",
       "title": "Nepal vs Canada",
       "time": "🔴 TODAY · 08:45 AM",
       "is_today": true,
@@ -220,10 +198,10 @@
         },
         {
           "name": "WILLOW- ALT",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/k1xaein7ce/out/v1/0637e31a55074dc3bb585913925d6f91/cenc.mpd",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f3btivcclg/out/v1/d0edbcf9ffe34f0fb68682bcc5ada417/cenc.mpd",
           "type": "MPD",
-          "key": "7adfc46274647c124f2e6be4f25c200a:b7811cdef969d99998f9fa7e31d026bc",
-          "formatted_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/k1xaein7ce/out/v1/0637e31a55074dc3bb585913925d6f91/cenc.mpd?|drmScheme=clearkey&drmLicense=7adfc46274647c124f2e6be4f25c200a:b7811cdef969d99998f9fa7e31d026bc"
+          "key": "aad0fb5060ec696783a742dfc7144812:b92db48dc6c2e30ff3a8b3bb4587e51d",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f3btivcclg/out/v1/d0edbcf9ffe34f0fb68682bcc5ada417/cenc.mpd?|drmScheme=clearkey&drmLicense=aad0fb5060ec696783a742dfc7144812:b92db48dc6c2e30ff3a8b3bb4587e51d"
         }
       ]
     },
