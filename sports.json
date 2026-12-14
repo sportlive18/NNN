@@ -1,7 +1,7 @@
 {
-  "last_updated": "14/12/2026, 05:52:01 PM",
+  "last_updated": "14/12/2026, 05:57:09 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 79,
+  "total": 85,
   "matches": [
     {
       "category": "American Football",
@@ -708,6 +708,34 @@
     },
     {
       "category": "Cricket",
+      "title": "New Zealand Women vs Bangladesh Women",
+      "time": "15/12/2026 · 08:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Cricket",
+      "title": "United Arab Emirates vs Kuwait",
+      "time": "15/12/2026 · 08:45 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Cricket",
+      "title": "Uganda vs Italy",
+      "time": "15/12/2026 · 08:45 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Cricket",
+      "title": "Sri Lanka Women vs Australia Women",
+      "time": "15/12/2026 · 10:00 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Cricket",
       "title": "India w vs Thailand W",
       "time": "15/12/2026 · 10:30 AM",
       "is_today": false,
@@ -1044,6 +1072,13 @@
     },
     {
       "category": "Cricket",
+      "title": "South Africa Women vs India Women",
+      "time": "16/12/2026 · 01:30 PM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Cricket",
       "title": "India vs Sri Lanka",
       "time": "16/12/2026 · 02:00 PM",
       "is_today": false,
@@ -1344,6 +1379,13 @@
           "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4250959_english_hls_beed0e211696300_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
         }
       ]
+    },
+    {
+      "category": "Cricket",
+      "title": "Australia vs New Zealand",
+      "time": "17/12/2026 · 06:00 AM",
+      "is_today": false,
+      "streams": []
     },
     {
       "category": "Wwe",
