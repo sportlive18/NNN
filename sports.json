@@ -1,29 +1,14 @@
 {
-  "last_updated": "14/12/2026, 05:12:04 AM",
+  "last_updated": "14/12/2026, 05:17:09 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 82,
+  "total": 79,
   "matches": [
     {
       "category": "Darts",
       "title": "Darts vs Darts",
       "time": "🔴 TODAY · 12:30 AM",
       "is_today": true,
-      "streams": [
-        {
-          "name": "SPORT 1 DE AQ ",
-          "url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
-          "type": "MPD",
-          "key": "98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0",
-          "formatted_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd?|drmScheme=clearkey&drmLicense=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0"
-        },
-        {
-          "name": "NOVA SPORT CZ AQ ",
-          "url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
-          "type": "MPD",
-          "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-          "formatted_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        }
-      ]
+      "streams": []
     },
     {
       "category": "American Football",
@@ -958,27 +943,6 @@
     {
       "category": "Football",
       "title": "Rayo Majadahonda vs Osasuna",
-      "time": "17/12/2026 · 01:30 AM",
-      "is_today": false,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "FC Bayern München vs Fútbol Club Barcelona",
-      "time": "17/12/2026 · 01:30 AM",
-      "is_today": false,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Inter vs Arsenal",
-      "time": "17/12/2026 · 01:30 AM",
-      "is_today": false,
-      "streams": []
-    },
-    {
-      "category": "Football",
-      "title": "Servette FC Chênois Féminin vs Paris FC",
       "time": "17/12/2026 · 01:30 AM",
       "is_today": false,
       "streams": []
