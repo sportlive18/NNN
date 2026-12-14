@@ -1,5 +1,5 @@
 {
-  "last_updated": "14/12/2026, 07:46:44 PM",
+  "last_updated": "14/12/2026, 07:51:45 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 75,
   "matches": [
@@ -154,11 +154,39 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lzmwl0yjod/out/v1/91527db270a04d9ab79daf45d184557f/cenc.mpd",
+          "type": "MPD",
+          "key": "828052c2ef7402be2b045dcec9517cc2:52a25c68d100d59160045519b51ae9d9",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lzmwl0yjod/out/v1/91527db270a04d9ab79daf45d184557f/cenc.mpd?|drmScheme=clearkey&drmLicense=828052c2ef7402be2b045dcec9517cc2:52a25c68d100d59160045519b51ae9d9"
+        },
+        {
+          "name": "PARAMOUNT+ - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pamv9ewky3/out/v1/79b0e625e0c843cab449f143e125a53a/cenc.mpd",
+          "type": "MPD",
+          "key": "6186b00335d1dc747ff49251ffe68e6d:5c6850c33641ac4912152cd3708738d5",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pamv9ewky3/out/v1/79b0e625e0c843cab449f143e125a53a/cenc.mpd?|drmScheme=clearkey&drmLicense=6186b00335d1dc747ff49251ffe68e6d:5c6850c33641ac4912152cd3708738d5"
+        },
+        {
+          "name": "FUBO SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gueetkenta/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd",
+          "type": "MPD",
+          "key": "8b384a4f065b3c327741a1be77ae8717:00f647de9243711164e08387dc20b0fd",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gueetkenta/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd?|drmScheme=clearkey&drmLicense=8b384a4f065b3c327741a1be77ae8717:00f647de9243711164e08387dc20b0fd"
+        },
+        {
           "name": "beIN SPORTS - AQ",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
           "type": "MPD",
           "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
           "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd?|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "name": "DAZN ITALIA - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xfykd4i8ls/out/v1/1e6c66cb17b24af89c7543166ae9ba0a/cenc.mpd",
+          "type": "MPD",
+          "key": "63fe93781b3f9e8b9ee2436f27d15fb1:ae7d359596a518a5c65c783dc4f6bcfc",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xfykd4i8ls/out/v1/1e6c66cb17b24af89c7543166ae9ba0a/cenc.mpd?|drmScheme=clearkey&drmLicense=63fe93781b3f9e8b9ee2436f27d15fb1:ae7d359596a518a5c65c783dc4f6bcfc"
         },
         {
           "name": "CBS SPORTS - AQ",
@@ -196,18 +224,18 @@
           "formatted_url": "https://live1.quickscoreboardz.com/live/channel15.flv?wsSecret=54c4239dce8fd9163443250907b5a333&wsABSTime=1797316513|referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
         },
         {
+          "name": "HD STREAM",
+          "url": "https://hdl4.hzzdkj.cn/live/97291238.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://hdl4.hzzdkj.cn/live/97291238.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        },
+        {
           "name": "SD STREAM",
           "url": "http://193.47.62.59/hls/ycccaaaaq.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "type": "M3U8",
           "key": null,
           "formatted_url": "http://193.47.62.59/hls/ycccaaaaq.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "SD STREAM",
-          "url": "https://hdl4.hzzdkj.cn/live/97291238.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://hdl4.hzzdkj.cn/live/97291238.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
         }
       ]
     },
@@ -282,11 +310,25 @@
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
         },
         {
+          "name": "ESPN DEPORTES - AQ",
+          "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "type": "MPD",
+          "key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+          "formatted_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd?|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
+        },
+        {
           "name": "SETANTA SPORTS RU AQ ",
           "url": "https://hoast-plm.shop/playztv/links.php?id=setanta2.m3u8",
           "type": "M3U8",
           "key": null,
           "formatted_url": "https://hoast-plm.shop/playztv/links.php?id=setanta2.m3u8"
+        },
+        {
+          "name": "FANCODE AQ (IND) ",
+          "url": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247720_english_845220/ad-drm-h264/master.mpd",
+          "type": "MPD",
+          "key": "{\"keys\":[{\"k\":\"-QcRqskbUYXe9iClGV7nXw\",\"kid\":\"K9DrPijBNuyrI9vBW9uHQQ\",\"kty\":\"oct\"}],\"type\":\"temporary\"}",
+          "formatted_url": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247720_english_845220/ad-drm-h264/master.mpd?|drmScheme=clearkey&drmLicense={\"keys\":[{\"k\":\"-QcRqskbUYXe9iClGV7nXw\",\"kid\":\"K9DrPijBNuyrI9vBW9uHQQ\",\"kty\":\"oct\"}],\"type\":\"temporary\"}"
         }
       ]
     },
