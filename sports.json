@@ -1,5 +1,5 @@
 {
-  "last_updated": "14/12/2026, 08:26:49 AM",
+  "last_updated": "14/12/2026, 08:32:07 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 79,
   "matches": [
@@ -138,22 +138,7 @@
       "title": "Jersey vs Namibia",
       "time": "🔴 TODAY · 08:45 AM",
       "is_today": true,
-      "streams": [
-        {
-          "name": "PlayZ TV Live",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797258930~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=9706597f6628ed3f0591eefc79eb6c4aa56689838987aebb17aa2645be9e4c4e/manifest.mpd?vcfilter=cbaa940b-6bfb-465d-b9e2-47c85dd54a89|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
-          "type": "MPD",
-          "key": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
-          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797258930~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=9706597f6628ed3f0591eefc79eb6c4aa56689838987aebb17aa2645be9e4c4e/manifest.mpd?vcfilter=cbaa940b-6bfb-465d-b9e2-47c85dd54a89|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
-        },
-        {
-          "name": "FANCODE [IND]",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4251190_english_hls_56fdf5ad2663639_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://in-mc-vod.fancode.com/mumbai/4251190_english_hls_56fdf5ad2663639_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
-        }
-      ]
+      "streams": []
     },
     {
       "category": "Cricket",
