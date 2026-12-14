@@ -1,7 +1,7 @@
 {
-  "last_updated": "14/12/2026, 03:56:54 PM",
+  "last_updated": "14/12/2026, 04:01:49 PM",
   "telegram": "https://t.me/sportlink10",
-  "total": 78,
+  "total": 77,
   "matches": [
     {
       "category": "Darts",
@@ -166,63 +166,6 @@
           "type": "MPD",
           "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
           "formatted_url": "https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd|user-agent=Mozilla/5.0?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        }
-      ]
-    },
-    {
-      "category": "Football",
-      "title": "Kerala Blasters vs Punjab FC",
-      "time": "🔴 TODAY · 07:30 PM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "SONYLIV PPV AQ ",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ayxnixtgfb/out/v1/5b7a8d9cf22e4af09ef23af79c426878/cenc.mpd",
-          "type": "MPD",
-          "key": "0d4c08c31cab84a52ea97d566c592d92:092397088194925cba58551325ab2bff",
-          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ayxnixtgfb/out/v1/5b7a8d9cf22e4af09ef23af79c426878/cenc.mpd?|drmScheme=clearkey&drmLicense=0d4c08c31cab84a52ea97d566c592d92:092397088194925cba58551325ab2bff"
-        },
-        {
-          "name": "SONYLIV ENG - AQ",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/footlive1412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797296587~acl=/*~id=78988711821895309116022654810906~hmac=a18a8c9a3c7291f48fea3588c3c7f74ba56ac014c91d42ab428ca21154b9035f",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/footlive1412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797296587~acl=/*~id=78988711821895309116022654810906~hmac=a18a8c9a3c7291f48fea3588c3c7f74ba56ac014c91d42ab428ca21154b9035f"
-        },
-        {
-          "name": "SONYLIV HIN - AQ",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive1412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797296587~acl=/*~id=78988711821895309116022654810906~hmac=a18a8c9a3c7291f48fea3588c3c7f74ba56ac014c91d42ab428ca21154b9035f",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive1412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797296587~acl=/*~id=78988711821895309116022654810906~hmac=a18a8c9a3c7291f48fea3588c3c7f74ba56ac014c91d42ab428ca21154b9035f"
-        },
-        {
-          "name": "SONYLIV MAL - AQ",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/footlive1412/MAL/std_lrh-800300010.m3u8?hdnea=exp=1797296587~acl=/*~id=78988711821895309116022654810906~hmac=a18a8c9a3c7291f48fea3588c3c7f74ba56ac014c91d42ab428ca21154b9035f",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/footlive1412/MAL/std_lrh-800300010.m3u8?hdnea=exp=1797296587~acl=/*~id=78988711821895309116022654810906~hmac=a18a8c9a3c7291f48fea3588c3c7f74ba56ac014c91d42ab428ca21154b9035f"
-        },
-        {
-          "name": "FAST HD",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel18.flv|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel18.flv|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "SD STREAM",
-          "url": "http://193.47.62.41/hls/VEEEAAAQQQQA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "type": "M3U8",
-          "key": null,
-          "formatted_url": "http://193.47.62.41/hls/VEEEAAAQQQQA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        },
-        {
-          "name": "HD SERVER",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel18.flv|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": "https://live3979.zundrixmediapipeline.com/live/channel18.flv|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
         }
       ]
     },
