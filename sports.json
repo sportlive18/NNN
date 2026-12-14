@@ -1,5 +1,5 @@
 {
-  "last_updated": "14/12/2026, 06:41:57 AM",
+  "last_updated": "14/12/2026, 06:46:45 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 79,
   "matches": [
@@ -141,10 +141,10 @@
       "streams": [
         {
           "name": "PlayZ TV Live",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797246335~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=fa7328f9c60d81e599a7fcb2bee3d78195f61c5f04bfffd20ef4d73c741d560f/manifest.mpd?vcfilter=b4bc04e3-7ae6-4da6-a83f-3b0a46475450|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797258930~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=9706597f6628ed3f0591eefc79eb6c4aa56689838987aebb17aa2645be9e4c4e/manifest.mpd?vcfilter=cbaa940b-6bfb-465d-b9e2-47c85dd54a89|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
           "type": "MPD",
           "key": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
-          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797246335~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=fa7328f9c60d81e599a7fcb2bee3d78195f61c5f04bfffd20ef4d73c741d560f/manifest.mpd?vcfilter=b4bc04e3-7ae6-4da6-a83f-3b0a46475450|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
+          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797258930~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=9706597f6628ed3f0591eefc79eb6c4aa56689838987aebb17aa2645be9e4c4e/manifest.mpd?vcfilter=cbaa940b-6bfb-465d-b9e2-47c85dd54a89|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
         },
         {
           "name": "FANCODE [IND]",
@@ -163,17 +163,17 @@
       "streams": [
         {
           "name": "ICC TV EN",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797246334~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=f60a393e265746fd2cae7bfddf640b9e6a9fb48888143019a7e23e031cc58aaa/manifest.mpd?vcfilter=2ed87968-ab76-4f9e-ae44-7357aae4209d|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797258929~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=d1dce3e4fbc451e6817f55088538daed05c2a296da9229145912f30be4f0c9a6/manifest.mpd?vcfilter=c7e717a7-e1dc-4a1f-859c-7045ce8e9928|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
           "type": "MPD",
           "key": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
-          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797246334~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=f60a393e265746fd2cae7bfddf640b9e6a9fb48888143019a7e23e031cc58aaa/manifest.mpd?vcfilter=2ed87968-ab76-4f9e-ae44-7357aae4209d|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
+          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797258929~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=d1dce3e4fbc451e6817f55088538daed05c2a296da9229145912f30be4f0c9a6/manifest.mpd?vcfilter=c7e717a7-e1dc-4a1f-859c-7045ce8e9928|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
         },
         {
           "name": "ICC TV NEP",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1797246337~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=7371cad5494480595f063bb204702a659f53babe0acbfd11a39ea4d8118cf808/manifest.mpd?vcfilter=7e942b83-003c-4925-9326-f6bbe485d3e7|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1797258931~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=725c349c722df23783de591bbef80c7f46f85acde9ed40929ade0ec4f2710602/manifest.mpd?vcfilter=9ade87ab-5d51-4f74-8b23-b4ca3a00c1e9|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
           "type": "MPD",
           "key": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
-          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1797246337~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=7371cad5494480595f063bb204702a659f53babe0acbfd11a39ea4d8118cf808/manifest.mpd?vcfilter=7e942b83-003c-4925-9326-f6bbe485d3e7|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
+          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1797258931~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=725c349c722df23783de591bbef80c7f46f85acde9ed40929ade0ec4f2710602/manifest.mpd?vcfilter=9ade87ab-5d51-4f74-8b23-b4ca3a00c1e9|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
         },
         {
           "name": "FANCODE [IND]",
