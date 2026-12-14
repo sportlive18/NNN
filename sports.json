@@ -1,5 +1,5 @@
 {
-  "last_updated": "14/12/2026, 08:46:48 AM",
+  "last_updated": "14/12/2026, 08:51:58 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 79,
   "matches": [
@@ -248,25 +248,11 @@
       "is_today": true,
       "streams": [
         {
-          "name": "WILLOW - AQ",
-          "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/m152en5mpx/out/v1/10556e939aa44e1281387d7fded9c877/cenc.mpd",
-          "type": "MPD",
-          "key": "deb1d71ed614d261758c847d0a65b560:6a691f10560a67abf8bd96f0a9ec6d15",
-          "formatted_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/m152en5mpx/out/v1/10556e939aa44e1281387d7fded9c877/cenc.mpd?|drmScheme=clearkey&drmLicense=deb1d71ed614d261758c847d0a65b560:6a691f10560a67abf8bd96f0a9ec6d15"
-        },
-        {
-          "name": "SONYLIV PPV AQ ",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/onlldtssvf/out/v1/007edd7e30984336b8eb8419125d801e/cenc.mpd|User-agent=Mozilla/5.0 (Linux; Android 16; CPH2631 Build/BP2A.250605.015; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/157.0.8103.50 Mobile Safari/537.36",
-          "type": "MPD",
-          "key": "861286bc02bb85935fb0d96ff59ac390:bfa3c890f897256a5890ce7ed8445e1f",
-          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/onlldtssvf/out/v1/007edd7e30984336b8eb8419125d801e/cenc.mpd|User-agent=Mozilla/5.0 (Linux; Android 16; CPH2631 Build/BP2A.250605.015; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/157.0.8103.50 Mobile Safari/537.36?|drmScheme=clearkey&drmLicense=861286bc02bb85935fb0d96ff59ac390:bfa3c890f897256a5890ce7ed8445e1f"
-        },
-        {
           "name": "SONYLIV ENG - AQ",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797193617~acl=/*~id=97629229172593732273909191453842~hmac=63214a882a6642f4d470e0fcc0162610bda8e2e01015fdf98abafa0cb9d88148",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797280839~acl=/*~id=24459271594394412666075719056253~hmac=0b0dd49e66d73fbd894d019504975cc35c8384b96570e184acc5d47cd05bf639",
           "type": "M3U8",
           "key": null,
-          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797193617~acl=/*~id=97629229172593732273909191453842~hmac=63214a882a6642f4d470e0fcc0162610bda8e2e01015fdf98abafa0cb9d88148"
+          "formatted_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797280839~acl=/*~id=24459271594394412666075719056253~hmac=0b0dd49e66d73fbd894d019504975cc35c8384b96570e184acc5d47cd05bf639"
         },
         {
           "name": "STARZPLAY - AQ",
