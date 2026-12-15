@@ -1,5 +1,5 @@
 {
-  "last_updated": "15/12/2026, 08:16:35 PM",
+  "last_updated": "15/12/2026, 08:21:56 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 65,
   "matches": [
@@ -227,6 +227,13 @@
       "is_today": true,
       "streams": [
         {
+          "name": "DAZN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7uamn2vx4y/out/v1/34c1d065ea004f1e9b76b682d961de12/cenc.mpd",
+          "type": "MPD",
+          "key": "965e84da492b849eb6a58bb4458b4757:b347a4177712d1b8c77939203012e4e6",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7uamn2vx4y/out/v1/34c1d065ea004f1e9b76b682d961de12/cenc.mpd?|drmScheme=clearkey&drmLicense=965e84da492b849eb6a58bb4458b4757:b347a4177712d1b8c77939203012e4e6"
+        },
+        {
           "name": "PARAMOUNT+ - AQ",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fprczoglxo/out/v1/23efc1e05cf84aeebbd5156bacf83fbf/cenc.mpd",
           "type": "MPD",
@@ -333,6 +340,13 @@
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tjmqhe0orj/out/v1/ef2e008f372e4ee4ba61a8040ae1a5d7/cenc.mpd?|drmScheme=clearkey&drmLicense=79393b2a1456a6fd374898c7a6866294:8ad8654ed8796f94918509fbfc2cd733"
         },
         {
+          "name": "SHAHID AR/EN - AQ",
+          "url": "https://shahid-sports-1-enc.edgenextcdn.net/out/v1/0169cfa282614ebe97ef0201da87bb04/index.mpd",
+          "type": "MPD",
+          "key": "ab081a704aad41829b1123b09b6ecafd:dd51609092fff15e68b91debf5d591f9",
+          "formatted_url": "https://shahid-sports-1-enc.edgenextcdn.net/out/v1/0169cfa282614ebe97ef0201da87bb04/index.mpd?|drmScheme=clearkey&drmLicense=ab081a704aad41829b1123b09b6ecafd:dd51609092fff15e68b91debf5d591f9"
+        },
+        {
           "name": "ESPN DEPORTES - AQ",
           "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
           "type": "MPD",
@@ -345,6 +359,27 @@
           "type": "DIRECT",
           "key": null,
           "formatted_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/62675\\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
+        {
+          "name": "BeIN Arabic HD ",
+          "url": "https://y.kkkooora1.com/cdn/live3/master.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://y.kkkooora1.com/cdn/live3/master.m3u8"
+        },
+        {
+          "name": "HD SERVER",
+          "url": "https://hdl4.hzzdkj.cn/live/89148898.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://hdl4.hzzdkj.cn/live/89148898.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
+        },
+        {
+          "name": "LOW SERVER",
+          "url": "http://193.47.62.55/hls/KRRRA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "http://193.47.62.55/hls/KRRRA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc"
         }
       ]
     },
@@ -374,6 +409,13 @@
           "type": "MPD",
           "key": "710e667229ad748adcb86b98d8b82169:4ba55f69bb80b49567b561788bde3b7c",
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fw21hw16wn/out/v1/e4bc1d6725fc4b4ca7a78df3488f5f7f/cenc.mpd?|drmScheme=clearkey&drmLicense=710e667229ad748adcb86b98d8b82169:4ba55f69bb80b49567b561788bde3b7c"
+        },
+        {
+          "name": "SHAHID AR/EN - AQ",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-action/8ea6ca1108d03e03da5e61372354f5c8/index.mpd",
+          "type": "MPD",
+          "key": "73d6c44e70d24e09a1c4735bb6e2f696:22f2237a1722bf4d4623346a3ea08b7c",
+          "formatted_url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-action/8ea6ca1108d03e03da5e61372354f5c8/index.mpd?|drmScheme=clearkey&drmLicense=73d6c44e70d24e09a1c4735bb6e2f696:22f2237a1722bf4d4623346a3ea08b7c"
         },
         {
           "name": "D Sports ES - AQ",
