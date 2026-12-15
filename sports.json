@@ -1,5 +1,5 @@
 {
-  "last_updated": "15/12/2026, 04:41:44 AM",
+  "last_updated": "15/12/2026, 04:46:46 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 68,
   "matches": [
@@ -869,7 +869,15 @@
       "title": "Sri Lanka Women vs Australia Women",
       "time": "🔴 TODAY · 10:00 AM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "FANCODE - AQ ",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "type": "MPD",
+          "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd?|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+        }
+      ]
     },
     {
       "category": "Cricket",
@@ -879,10 +887,10 @@
       "streams": [
         {
           "name": "WILLOW - AQ",
-          "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/jcjmdnkrqe/out/v1/688e67968dc249d9a492e7cbbd7aa6e5/cenc.mpd",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nkzdfjtdar/out/v1/d2b05ccba4e24be686167037a3630f02/cenc.mpd",
           "type": "MPD",
-          "key": "885f78660110060c866e1e6eb8e431ba:f8857fe9780d80973d5a06ec816bf10a",
-          "formatted_url": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/jcjmdnkrqe/out/v1/688e67968dc249d9a492e7cbbd7aa6e5/cenc.mpd?|drmScheme=clearkey&drmLicense=885f78660110060c866e1e6eb8e431ba:f8857fe9780d80973d5a06ec816bf10a"
+          "key": "c39a14df6405a215f4c01f4871dfd12f:28e4916664bcb3ab6f5726c24ba5f879",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nkzdfjtdar/out/v1/d2b05ccba4e24be686167037a3630f02/cenc.mpd?|drmScheme=clearkey&drmLicense=c39a14df6405a215f4c01f4871dfd12f:28e4916664bcb3ab6f5726c24ba5f879"
         },
         {
           "name": "STARZPLAY - AQ",
