@@ -1,7 +1,7 @@
 {
-  "last_updated": "15/12/2026, 10:16:20 AM",
+  "last_updated": "15/12/2026, 10:21:55 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 55,
+  "total": 57,
   "matches": [
     {
       "category": "Snooker",
@@ -291,6 +291,13 @@
           "formatted_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8|referer=https://tapmad.com/"
         },
         {
+          "name": "TEN SPORTS HD",
+          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
+        },
+        {
           "name": "WILLOW S2 - AQ",
           "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd",
           "type": "MPD",
@@ -506,6 +513,20 @@
           "formatted_url": "https://admin2.formaturamaxi.com.br/wwe.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA=\"Chromium\";v=\"143\", \"Not?A_Brand\";v=\"8\"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform=\"Android\"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site"
         }
       ]
+    },
+    {
+      "category": "Basketball",
+      "title": "Cleveland Cavaliers vs San Antonio Spurs",
+      "time": "16/12/2026 · 06:30 AM",
+      "is_today": false,
+      "streams": []
+    },
+    {
+      "category": "Basketball",
+      "title": "Portland Trail Blazers vs Denver Nuggets",
+      "time": "16/12/2026 · 09:30 AM",
+      "is_today": false,
+      "streams": []
     },
     {
       "category": "Cricket",
