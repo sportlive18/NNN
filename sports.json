@@ -1,5 +1,5 @@
 {
-  "last_updated": "15/12/2026, 01:26:48 PM",
+  "last_updated": "15/12/2026, 01:31:45 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 66,
   "matches": [
@@ -275,6 +275,13 @@
       "time": "🔴 TODAY · 06:00 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "DAZN DE AQ ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mg3e5oj0b4/out/v1/be71d672b200448dbd1e5c76bba8c0f0/cenc.mpd",
+          "type": "MPD",
+          "key": "4cf8d7af431208f526d404e5945b1650:60bd9b1ae68b805aa706071bc2166ab1",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mg3e5oj0b4/out/v1/be71d672b200448dbd1e5c76bba8c0f0/cenc.mpd?|drmScheme=clearkey&drmLicense=4cf8d7af431208f526d404e5945b1650:60bd9b1ae68b805aa706071bc2166ab1"
+        },
         {
           "name": "SPORT 1 DE AQ ",
           "url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
