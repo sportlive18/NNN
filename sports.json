@@ -1,5 +1,5 @@
 {
-  "last_updated": "15/12/2026, 08:56:31 AM",
+  "last_updated": "15/12/2026, 09:02:02 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 55,
   "matches": [
@@ -194,7 +194,7 @@
     },
     {
       "category": "Cricket",
-      "title": "India w vs Thailand W",
+      "title": "India w vs Indonesia w",
       "time": "🔴 TODAY · 10:30 AM",
       "is_today": true,
       "streams": [
@@ -323,7 +323,7 @@
     },
     {
       "category": "Cricket",
-      "title": "Pakistan W vs Thailand W",
+      "title": "Pakistan W vs Indonesia w",
       "time": "🔴 TODAY · 02:30 PM",
       "is_today": true,
       "streams": [
@@ -336,10 +336,10 @@
         },
         {
           "name": "SONYLIV PPV AQ ",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zzdwmpwirk/out/v1/4120e6d84fa14dc7a2d32c3a9638303d/cenc.mpd|User-agent=Mozilla/5.0 (Linux; Android 16; CPH2631 Build/BP2A.250605.015; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/157.0.8103.50 Mobile Safari/537.36",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5ffwznjxox/out/v1/faa77568579b4657a98d3854b3a90a89/cenc.mpd",
           "type": "MPD",
-          "key": "e1abdd8bba16767bd0a733e7ebb0f6b3:0349bf0a3733ef9bd8ed7fb4dc769c25",
-          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zzdwmpwirk/out/v1/4120e6d84fa14dc7a2d32c3a9638303d/cenc.mpd|User-agent=Mozilla/5.0 (Linux; Android 16; CPH2631 Build/BP2A.250605.015; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/157.0.8103.50 Mobile Safari/537.36?|drmScheme=clearkey&drmLicense=e1abdd8bba16767bd0a733e7ebb0f6b3:0349bf0a3733ef9bd8ed7fb4dc769c25"
+          "key": "e005ed5f3466ef49508dffb3e24e29fc:892a85a105561f88db246319a622ca75",
+          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5ffwznjxox/out/v1/faa77568579b4657a98d3854b3a90a89/cenc.mpd?|drmScheme=clearkey&drmLicense=e005ed5f3466ef49508dffb3e24e29fc:892a85a105561f88db246319a622ca75"
         },
         {
           "name": "STARZPLAY - AQ",
@@ -357,10 +357,10 @@
         },
         {
           "name": "WILLOW- ALT",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f3btivcclg/out/v1/d0edbcf9ffe34f0fb68682bcc5ada417/cenc.mpd",
+          "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zqt4jogw3u/out/v1/01cab7ccc1c944cea4e0eb983b040e4c/cenc.mpd|User-agent=Mozilla/5.0 (Linux; Android 16; CPH2631 Build/BP2A.250605.015; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/157.0.8103.50 Mobile Safari/537.36",
           "type": "MPD",
-          "key": "aad0fb5060ec696783a742dfc7144812:b92db48dc6c2e30ff3a8b3bb4587e51d",
-          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f3btivcclg/out/v1/d0edbcf9ffe34f0fb68682bcc5ada417/cenc.mpd?|drmScheme=clearkey&drmLicense=aad0fb5060ec696783a742dfc7144812:b92db48dc6c2e30ff3a8b3bb4587e51d"
+          "key": "c39a14df6405a215f4c01f4871dfd12f:28e4916664bcb3ab6f5726c24ba5f879",
+          "formatted_url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zqt4jogw3u/out/v1/01cab7ccc1c944cea4e0eb983b040e4c/cenc.mpd|User-agent=Mozilla/5.0 (Linux; Android 16; CPH2631 Build/BP2A.250605.015; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/157.0.8103.50 Mobile Safari/537.36?|drmScheme=clearkey&drmLicense=c39a14df6405a215f4c01f4871dfd12f:28e4916664bcb3ab6f5726c24ba5f879"
         }
       ]
     },
