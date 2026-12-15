@@ -1,5 +1,5 @@
 {
-  "last_updated": "15/12/2026, 03:41:44 PM",
+  "last_updated": "15/12/2026, 03:47:03 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 66,
   "matches": [
@@ -347,6 +347,13 @@
       "time": "🔴 TODAY · 08:20 PM",
       "is_today": true,
       "streams": [
+        {
+          "name": "FOX DEPORTES - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+          "type": "MPD",
+          "key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd?|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
+        },
         {
           "name": "FAST HD",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel1.flv|referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
