@@ -1,5 +1,5 @@
 {
-  "last_updated": "15/12/2026, 09:56:52 PM",
+  "last_updated": "15/12/2026, 10:01:59 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 61,
   "matches": [
@@ -415,7 +415,15 @@
       "title": "Buffalo Sabres vs Calgary Flames",
       "time": "🔴 TODAY · 05:30 AM",
       "is_today": true,
-      "streams": []
+      "streams": [
+        {
+          "name": "SPORT 1 CZ AQ ",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "type": "MPD",
+          "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+          "formatted_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd?|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        }
+      ]
     },
     {
       "category": "Hockey",
