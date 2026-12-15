@@ -1,5 +1,5 @@
 {
-  "last_updated": "15/12/2026, 07:16:24 AM",
+  "last_updated": "15/12/2026, 07:21:28 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 55,
   "matches": [
@@ -155,10 +155,10 @@
       "streams": [
         {
           "name": "PlayZ TV Live",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797332454~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=636bcc62c9906ea4530f4c1496c00a523afbf385c83eaed65daaa26d6e9dc84b/manifest.mpd?vcfilter=a8086292-284d-4a72-bac6-01a9175d27bf|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797346860~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=669d84a4870e3e31b3ace65bf20c71b1592177184727417900cfd864da19c4fc/manifest.mpd?vcfilter=e8bf1ba2-b04b-4076-a214-4c677a9e1264|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
           "type": "MPD",
           "key": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
-          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797332454~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=636bcc62c9906ea4530f4c1496c00a523afbf385c83eaed65daaa26d6e9dc84b/manifest.mpd?vcfilter=a8086292-284d-4a72-bac6-01a9175d27bf|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
+          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797346860~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=669d84a4870e3e31b3ace65bf20c71b1592177184727417900cfd864da19c4fc/manifest.mpd?vcfilter=e8bf1ba2-b04b-4076-a214-4c677a9e1264|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
         }
       ]
     },
@@ -170,10 +170,10 @@
       "streams": [
         {
           "name": "PlayZ TV Live",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797332451~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=c19dc61761d3e4957ee79f242599137025330797d0af1ffce65e8214201e60b8/manifest.mpd?vcfilter=35c16eb8-fa01-4285-b87d-2c8d8bc01791|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797346858~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=2c4eac993eb3751747201c0054049bc93d739ee4f1129b0b32957b4fc4555350/manifest.mpd?vcfilter=e15f8415-70f4-4995-ad69-b35dd2229baf|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
           "type": "MPD",
           "key": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
-          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797332451~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=c19dc61761d3e4957ee79f242599137025330797d0af1ffce65e8214201e60b8/manifest.mpd?vcfilter=35c16eb8-fa01-4285-b87d-2c8d8bc01791|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
+          "formatted_url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797346858~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=2c4eac993eb3751747201c0054049bc93d739ee4f1129b0b32957b4fc4555350/manifest.mpd?vcfilter=e15f8415-70f4-4995-ad69-b35dd2229baf|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36?|drmScheme=clearkey&drmLicense=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
         }
       ]
     },
@@ -228,10 +228,10 @@
         },
         {
           "name": "WILLOW- ALT",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bzajfrfrqp/out/v1/e67f9a6f987441a69551089ef7481e7c/cenc.mpd",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vjdeicid4o/out/v1/71d787ce8e60488b96c9d54eada58983/cenc.mpd",
           "type": "MPD",
-          "key": "f1f656241daf94e6535469aebe1ab72d:1061ff7a77af855579694c198817da45",
-          "formatted_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bzajfrfrqp/out/v1/e67f9a6f987441a69551089ef7481e7c/cenc.mpd?|drmScheme=clearkey&drmLicense=f1f656241daf94e6535469aebe1ab72d:1061ff7a77af855579694c198817da45"
+          "key": "dffdb41b1a34d143dfb32f135aa78df3:734cf116a4a74c0ea9da24003d93a799",
+          "formatted_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vjdeicid4o/out/v1/71d787ce8e60488b96c9d54eada58983/cenc.mpd?|drmScheme=clearkey&drmLicense=dffdb41b1a34d143dfb32f135aa78df3:734cf116a4a74c0ea9da24003d93a799"
         },
         {
           "name": "TEN CRICKET HD",
