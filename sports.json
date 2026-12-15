@@ -1,5 +1,5 @@
 {
-  "last_updated": "15/12/2026, 08:32:07 PM",
+  "last_updated": "15/12/2026, 08:37:00 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 65,
   "matches": [
@@ -409,6 +409,13 @@
           "type": "MPD",
           "key": "710e667229ad748adcb86b98d8b82169:4ba55f69bb80b49567b561788bde3b7c",
           "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fw21hw16wn/out/v1/e4bc1d6725fc4b4ca7a78df3488f5f7f/cenc.mpd?|drmScheme=clearkey&drmLicense=710e667229ad748adcb86b98d8b82169:4ba55f69bb80b49567b561788bde3b7c"
+        },
+        {
+          "name": "ITALIA SPORTS ",
+          "url": "https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd",
+          "type": "MPD",
+          "key": "00f9f3c0783536b8ee91704e23b78016:bfd04d6f544c9cc4d35cb13ab6778587",
+          "formatted_url": "https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd?|drmScheme=clearkey&drmLicense=00f9f3c0783536b8ee91704e23b78016:bfd04d6f544c9cc4d35cb13ab6778587"
         },
         {
           "name": "SHAHID AR/EN - AQ",
