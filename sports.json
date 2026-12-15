@@ -1,5 +1,5 @@
 {
-  "last_updated": "15/12/2026, 01:31:45 PM",
+  "last_updated": "15/12/2026, 01:36:43 PM",
   "telegram": "https://t.me/sportlink10",
   "total": 66,
   "matches": [
@@ -345,13 +345,6 @@
       "category": "Football",
       "title": "Al-Hazem vs Al-Qadsiah",
       "time": "🔴 TODAY · 08:20 PM",
-      "is_today": true,
-      "streams": []
-    },
-    {
-      "category": "Mixed Martial Arts",
-      "title": "ARAS vs FLORES",
-      "time": "🔴 TODAY · 10:30 PM",
       "is_today": true,
       "streams": []
     },
@@ -1128,6 +1121,13 @@
           "formatted_url": "https://skygo-playz-links.vercel.app/skynz7.mpd?|drmScheme=clearkey&drmLicense=df2d9b6fca9b4f3697bda9614398b991:d10a74b6649741bf8e2687c03f955c90"
         }
       ]
+    },
+    {
+      "category": "Mixed Martial Arts",
+      "title": "JOTKO vs MURADOV",
+      "time": "29/12/2026 · 10:30 PM",
+      "is_today": false,
+      "streams": []
     }
   ]
 }
