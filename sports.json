@@ -1,5 +1,5 @@
 {
-  "last_updated": "16/12/2026, 04:46:26 AM",
+  "last_updated": "16/12/2026, 04:51:20 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 47,
   "matches": [
@@ -292,11 +292,18 @@
       "is_today": true,
       "streams": [
         {
-          "name": "PlayZ TV",
-          "url": " ",
-          "type": "DIRECT",
-          "key": null,
-          "formatted_url": " "
+          "name": "SS HINDI - IN",
+          "url": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?|Cookie=hdntl=exp=1797465662~acl=%2f*~id=be3e503281e6753c460b113fbce8db5f~data=hdntl~hmac=6e0a805c438e19f027b25235c25228c85d1f6cf467918a872d7c0705ae6f7668&User-Agent=Hotstar%3Bin.startv.hotstar%2F25.02.24.8.11169+%28Android%2F15%29",
+          "type": "MPD",
+          "key": "b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774",
+          "formatted_url": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?|Cookie=hdntl=exp=1797465662~acl=%2f*~id=be3e503281e6753c460b113fbce8db5f~data=hdntl~hmac=6e0a805c438e19f027b25235c25228c85d1f6cf467918a872d7c0705ae6f7668&User-Agent=Hotstar%3Bin.startv.hotstar%2F25.02.24.8.11169+%28Android%2F15%29?|drmScheme=clearkey&drmLicense=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774"
+        },
+        {
+          "name": "SS SPORTS EN - IN",
+          "url": "https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd?|Cookie=hdntl=exp=1797465662~acl=%2f*~id=be3e503281e6753c460b113fbce8db5f~data=hdntl~hmac=6e0a805c438e19f027b25235c25228c85d1f6cf467918a872d7c0705ae6f7668&User-Agent=Hotstar%3Bin.startv.hotstar%2F25.02.24.8.11169+%28Android%2F15%29",
+          "type": "MPD",
+          "key": "e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a",
+          "formatted_url": "https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd?|Cookie=hdntl=exp=1797465662~acl=%2f*~id=be3e503281e6753c460b113fbce8db5f~data=hdntl~hmac=6e0a805c438e19f027b25235c25228c85d1f6cf467918a872d7c0705ae6f7668&User-Agent=Hotstar%3Bin.startv.hotstar%2F25.02.24.8.11169+%28Android%2F15%29?|drmScheme=clearkey&drmLicense=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a"
         }
       ]
     },
