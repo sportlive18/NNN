@@ -1,7 +1,7 @@
 {
-  "last_updated": "16/12/2026, 05:21:14 AM",
+  "last_updated": "16/12/2026, 05:26:34 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 47,
+  "total": 50,
   "matches": [
     {
       "category": "Snooker",
@@ -608,7 +608,28 @@
     },
     {
       "category": "Football",
+      "title": "Al-Fateh vs Al-Kholood",
+      "time": "🔴 TODAY · 08:00 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Al-Shabab vs Neom SC",
+      "time": "🔴 TODAY · 08:15 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
       "title": "Paris Saint-Germain vs Mamelodi Sundowns",
+      "time": "🔴 TODAY · 09:30 PM",
+      "is_today": true,
+      "streams": []
+    },
+    {
+      "category": "Football",
+      "title": "Al-Fayha vs Al-Nassr",
       "time": "🔴 TODAY · 09:30 PM",
       "is_today": true,
       "streams": []
