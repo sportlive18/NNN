@@ -1,5 +1,5 @@
 {
-  "last_updated": "16/12/2026, 05:31:36 AM",
+  "last_updated": "16/12/2026, 05:36:20 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 50,
   "matches": [
@@ -285,6 +285,20 @@
       "is_today": true,
       "streams": [
         {
+          "name": "WILLOW AQ ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd",
+          "type": "MPD",
+          "key": "8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c",
+          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd?|drmScheme=clearkey&drmLicense=8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c"
+        },
+        {
+          "name": "WILLOW S2 - AQ",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd",
+          "type": "MPD",
+          "key": "8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c",
+          "formatted_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd?|drmScheme=clearkey&drmLicense=8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c"
+        },
+        {
           "name": "HOTSTAR EN - IN",
           "url": "https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd|Cookie=hdntl=exp=1797435264~acl=%2f*~id=fa30de8744d2374ca225ecc67ab62472~data=hdntl~hmac=b425615e6e5cc6d3653ab4d64ffe2beeb1ad1c7cd2db6c204ba0d65a4a98ff49&User-Agent=Virat&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com",
           "type": "MPD",
@@ -318,6 +332,20 @@
           "type": "MPD",
           "key": "eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065",
           "formatted_url": "https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd|Cookie=hdntl=exp=1797435264~acl=%2f*~id=fa30de8744d2374ca225ecc67ab62472~data=hdntl~hmac=b425615e6e5cc6d3653ab4d64ffe2beeb1ad1c7cd2db6c204ba0d65a4a98ff49&User-Agent=Virat&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com?|drmScheme=clearkey&drmLicense=eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065"
+        },
+        {
+          "name": "STAR ENGLISH HD",
+          "url": "https://spchown.bondsplive.site/852142/logosp.webp??|Referer=https://xlz.domainkqt.cc/",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https://spchown.bondsplive.site/852142/logosp.webp??|Referer=https://xlz.domainkqt.cc/"
+        },
+        {
+          "name": "STAR HINDI HD",
+          "url": "https://spchown.bondsplive.site/852143/logosp.webp??|Referer=https://xlz.domainkqt.cc/",
+          "type": "DIRECT",
+          "key": null,
+          "formatted_url": "https://spchown.bondsplive.site/852143/logosp.webp??|Referer=https://xlz.domainkqt.cc/"
         }
       ]
     },
