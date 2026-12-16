@@ -1,5 +1,5 @@
 {
-  "last_updated": "16/12/2026, 04:41:13 AM",
+  "last_updated": "16/12/2026, 04:46:26 AM",
   "telegram": "https://t.me/sportlink10",
   "total": 47,
   "matches": [
@@ -243,10 +243,10 @@
         },
         {
           "name": "SONYLIV PPV AQ ",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5ffwznjxox/out/v1/faa77568579b4657a98d3854b3a90a89/cenc.mpd",
-          "type": "MPD",
-          "key": "e005ed5f3466ef49508dffb3e24e29fc:892a85a105561f88db246319a622ca75",
-          "formatted_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5ffwznjxox/out/v1/faa77568579b4657a98d3854b3a90a89/cenc.mpd?|drmScheme=clearkey&drmLicense=e005ed5f3466ef49508dffb3e24e29fc:892a85a105561f88db246319a622ca75"
+          "url": "https://dai.google.com/linear/hls/event/_wNibTTjRKGbTJkQbT7_mQ/master.m3u8",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://dai.google.com/linear/hls/event/_wNibTTjRKGbTJkQbT7_mQ/master.m3u8"
         },
         {
           "name": "STARZPLAY - AQ",
