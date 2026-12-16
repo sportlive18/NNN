@@ -1,7 +1,7 @@
 {
-  "last_updated": "16/12/2026, 05:01:33 AM",
+  "last_updated": "16/12/2026, 05:06:30 AM",
   "telegram": "https://t.me/sportlink10",
-  "total": 48,
+  "total": 47,
   "matches": [
     {
       "category": "Snooker",
@@ -138,21 +138,6 @@
           "type": "MPD",
           "key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
           "formatted_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd?|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        }
-      ]
-    },
-    {
-      "category": "Hockey",
-      "title": "St. Louis Blues vs Winnipeg Jets",
-      "time": "🔴 TODAY · 06:30 AM",
-      "is_today": true,
-      "streams": [
-        {
-          "name": "TSN SPORTS - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "type": "MPD",
-          "key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
-          "formatted_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd?|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
         }
       ]
     },
@@ -299,6 +284,13 @@
       "time": "🔴 TODAY · 10:30 AM",
       "is_today": true,
       "streams": [
+        {
+          "name": "SKY CRICKET AQ ",
+          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
+          "type": "M3U8",
+          "key": null,
+          "formatted_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https"
+        },
         {
           "name": "SS HINDI - IN",
           "url": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?|Cookie=hdntl=exp=1797465662~acl=%2f*~id=be3e503281e6753c460b113fbce8db5f~data=hdntl~hmac=6e0a805c438e19f027b25235c25228c85d1f6cf467918a872d7c0705ae6f7668&User-Agent=Hotstar%3Bin.startv.hotstar%2F25.02.24.8.11169+%28Android%2F15%29",
